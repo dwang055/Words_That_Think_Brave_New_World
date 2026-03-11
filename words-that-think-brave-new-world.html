@@ -1,0 +1,2998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Words That Think · Brave New World Vocabulary</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<meta name="description" content="Master 100 advanced vocabulary words from Aldous Huxley's Brave New World, with bilingual English-Chinese definitions, original quotes, and AI-generated example sentences.">
+<meta name="theme-color" content="#06131a">
+<style>
+:root {
+  --bg:       #06131a;
+  --panel:    #0b1b24;
+  --panel2:   #0e2230;
+  --stroke:   #7ad0e0;
+  --text:     #e7fbff;
+  --muted:    #9fd6df;
+  --muted2:   #4a6e78;
+  --bad:      #ff5c7a;
+  --good:     #6ef7c8;
+  --gold:     #f0c040;
+  --gold2:    #ffe080;
+  --s35:      rgba(122,208,224,.35);
+  --s60:      rgba(122,208,224,.60);
+  --s20:      rgba(122,208,224,.20);
+  --o15:      rgba(0,0,0,.15);
+  --o25:      rgba(0,0,0,.25);
+  --panel-a:  rgba(11,27,36,.90);
+  --good15:   rgba(110,247,200,.15);
+  --good60:   rgba(110,247,200,.60);
+  --bad12:    rgba(255,92,122,.12);
+  --bad55:    rgba(255,92,122,.55);
+  --gold10:   rgba(240,192,64,.10);
+  --gold50:   rgba(240,192,64,.50);
+}
+*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: radial-gradient(900px 600px at 50% 0%, var(--panel2) 0%, var(--bg) 65%);
+  color: var(--text);
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+button { font-family: inherit; color: var(--text); cursor: pointer; }
+.wrapper { max-width: 680px; margin: 0 auto; padding: 0 14px; }
+.app-header {
+  text-align: center;
+  padding: 32px 10px 22px;
+  border-bottom: 1px solid var(--s20);
+}
+.app-header h1 {
+  font-family: Georgia, 'Times New Roman', 'Songti SC', serif;
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  font-weight: 700;
+  color: var(--good);
+  letter-spacing: .01em;
+  text-shadow: 0 0 30px rgba(110,247,200,.25);
+  line-height: 1.15;
+}
+.app-header .tagline {
+  margin-top: 8px;
+  font-size: clamp(0.85rem, 3vw, 1rem);
+  color: var(--muted);
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+.app-header .book-credit {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--muted2);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.header-star-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.header-badge {
+  background: var(--panel-a);
+  border: 1px solid var(--s35);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.header-badge:hover { background: rgba(122,208,224,.08); border-color: var(--s60); }
+.header-badge.active { background: var(--good15); border-color: var(--good60); color: var(--good); }
+.group-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  background: var(--panel);
+  border: 1px solid var(--s35);
+  border-radius: 16px;
+  padding: 10px 14px;
+}
+.group-nav-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+}
+.group-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--muted2);
+  font-weight: 700;
+}
+.group-num {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--good);
+  letter-spacing: .02em;
+}
+.group-dots {
+  display: flex;
+  gap: 5px;
+  margin-top: 3px;
+}
+.group-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--muted2);
+  transition: background .2s, transform .2s;
+}
+.group-dot.active { background: var(--good); transform: scale(1.3); }
+.group-dot.done { background: var(--s60); }
+.nav-pill {
+  background: rgba(122,208,224,.08);
+  border: 1px solid var(--s35);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--muted);
+  transition: all .15s;
+  white-space: nowrap;
+}
+.nav-pill:hover:not(:disabled) { background: rgba(122,208,224,.15); border-color: var(--s60); color: var(--text); }
+.nav-pill:disabled { opacity: .35; pointer-events: none; }
+.word-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 0 2px;
+}
+.word-nav-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  justify-content: center;
+}
+.word-counter {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+.word-counter span { color: var(--text); }
+.icon-btn {
+  background: rgba(122,208,224,.08);
+  border: 1px solid var(--s35);
+  border-radius: 50%;
+  width: 36px; height: 36px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  transition: all .15s;
+  color: var(--muted);
+}
+.icon-btn:hover { background: rgba(122,208,224,.15); border-color: var(--s60); color: var(--text); }
+.icon-btn.starred { color: var(--gold); border-color: var(--gold50); background: var(--gold10); }
+.icon-btn:disabled { opacity: .3; pointer-events: none; }
+.word-card {
+  margin-top: 10px;
+  background: linear-gradient(160deg, rgba(14,34,48,.85), rgba(11,27,36,.95));
+  border: 1px solid var(--s35);
+  border-radius: 22px;
+  overflow: hidden;
+  transition: border-color .2s;
+}
+.word-card-top {
+  padding: 20px 20px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--s20);
+}
+.word-left { display: flex; flex-direction: column; gap: 4px; }
+.word-display {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(1.7rem, 6vw, 2.2rem);
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: .02em;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(240,192,64,.2);
+}
+.pron-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pron-text {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: .03em;
+}
+.speak-btn {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--good);
+  transition: all .15s;
+}
+.speak-btn:hover { background: rgba(110,247,200,.25); }
+.chapter-badge {
+  background: rgba(122,208,224,.08);
+  border: 1px solid var(--s35);
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  white-space: nowrap;
+  align-self: flex-start;
+}
+.definition-block {
+  padding: 14px 20px 16px;
+  border-bottom: 1px solid var(--s20);
+}
+.def-en {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: rgba(231,251,255,.9);
+}
+.def-zh {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-top: 4px;
+  font-weight: 500;
+}
+.sentence-tab-row {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--s20);
+}
+.sent-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted2);
+  transition: all .15s;
+  text-align: center;
+}
+.sent-tab:hover { color: var(--muted); background: rgba(122,208,224,.04); }
+.sent-tab.active {
+  color: var(--good);
+  border-bottom-color: var(--good);
+  background: rgba(110,247,200,.04);
+}
+.sentence-content {
+  padding: 18px 20px 20px;
+}
+.sent-en {
+  font-family: Georgia, 'Times New Roman', 'Songti SC', serif;
+  font-size: clamp(0.9rem, 3vw, 1rem);
+  line-height: 1.85;
+  color: rgba(231,251,255,.88);
+  font-style: italic;
+}
+.sent-zh {
+  font-size: 0.88rem;
+  line-height: 1.9;
+  color: var(--muted);
+  margin-top: 12px;
+  font-weight: 400;
+  padding-top: 12px;
+  border-top: 1px solid var(--s20);
+}
+.sent-en .hl {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--gold2);
+  background: rgba(240,192,64,.08);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.sent-source {
+  margin-top: 10px;
+  font-size: 0.7rem;
+  color: var(--muted2);
+  text-align: right;
+  letter-spacing: .04em;
+}
+.quiz-phase-label {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted2);
+  margin-bottom: 10px;
+}
+.quiz-section {
+  margin-top: 14px;
+  background: var(--panel);
+  border: 1px solid var(--s35);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.quiz-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  cursor: pointer;
+  user-select: none;
+  transition: background .15s;
+}
+.quiz-header:hover { background: rgba(122,208,224,.05); }
+.quiz-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.quiz-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.quiz-subtitle {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  margin-top: 1px;
+}
+.quiz-score-badge {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--good);
+  display: none;
+}
+.quiz-toggle-icon { font-size: 0.85rem; color: var(--muted2); transition: transform .2s; }
+.quiz-toggle-icon.open { transform: rotate(180deg); }
+.quiz-body {
+  display: none;
+  padding: 0 18px 18px;
+  border-top: 1px solid var(--s20);
+}
+.quiz-body.open { display: block; }
+.quiz-progress-bar {
+  height: 4px;
+  background: rgba(122,208,224,.12);
+  border-radius: 999px;
+  margin: 14px 0 16px;
+  overflow: hidden;
+}
+.quiz-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--good), #4edfc9);
+  border-radius: 999px;
+  transition: width .3s ease;
+}
+.quiz-q-num {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 10px;
+}
+.quiz-sentence {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: clamp(0.88rem, 2.8vw, 0.96rem);
+  line-height: 1.8;
+  color: rgba(231,251,255,.9);
+  background: rgba(122,208,224,.05);
+  border: 1px solid var(--s20);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.blank { color: var(--gold); font-style: normal; font-weight: 700; letter-spacing: .1em; }
+.quiz-choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.choice-btn {
+  background: rgba(122,208,224,.06);
+  border: 1px solid var(--s35);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: left;
+  transition: all .15s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.choice-btn:hover:not(:disabled) { background: rgba(122,208,224,.12); border-color: var(--s60); }
+.choice-btn .choice-label {
+  background: var(--s35);
+  border-radius: 4px;
+  width: 20px; height: 20px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+.choice-btn.correct { background: var(--good15); border-color: var(--good60); color: var(--good); }
+.choice-btn.wrong   { background: var(--bad12);  border-color: var(--bad55);  color: var(--bad); }
+.choice-btn:disabled { pointer-events: none; opacity: .7; }
+.quiz-feedback {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: none;
+}
+.quiz-feedback.correct-fb { background: var(--good15); color: var(--good); border: 1px solid var(--good60); }
+.quiz-feedback.wrong-fb   { background: var(--bad12);  color: var(--bad);  border: 1px solid var(--bad55); }
+.quiz-next-btn {
+  background: rgba(122,208,224,.1);
+  border: 1px solid var(--s60);
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text);
+  display: none;
+  transition: background .15s;
+}
+.quiz-next-btn:hover { background: rgba(122,208,224,.18); }
+.quiz-result {
+  display: none;
+  text-align: center;
+  padding: 16px 0 4px;
+}
+.quiz-result-score {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--good);
+  line-height: 1;
+}
+.quiz-result-label {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+.quiz-result-btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.quiz-retry-btn {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--good);
+  transition: background .15s;
+}
+.quiz-retry-btn:hover { background: rgba(110,247,200,.25); }
+.quiz-start-area {
+  padding: 16px 0 4px;
+  text-align: center;
+}
+.quiz-start-desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+.quiz-start-btn {
+  background: var(--good15);
+  border: 1px solid var(--good60);
+  border-radius: 999px;
+  padding: 10px 28px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--good);
+  transition: background .15s;
+}
+.quiz-start-btn:hover { background: rgba(110,247,200,.25); }
+.quiz-skip-btn {
+  background: none;
+  border: none;
+  color: var(--muted2);
+  font-size: 0.78rem;
+  margin-left: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.starred-section {
+  margin-top: 14px;
+  background: var(--panel);
+  border: 1px solid var(--s35);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.starred-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  cursor: pointer;
+  user-select: none;
+  transition: background .15s;
+}
+.starred-header:hover { background: rgba(240,192,64,.04); }
+.starred-header-left { display: flex; align-items: center; gap: 10px; }
+.starred-title { font-size: 0.9rem; font-weight: 800; color: var(--text); }
+.starred-count {
+  background: var(--gold10);
+  border: 1px solid var(--gold50);
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+.starred-body { display: none; padding: 0 18px 18px; border-top: 1px solid var(--s20); }
+.starred-body.open { display: block; }
+.starred-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 14px;
+}
+.starred-chip {
+  background: var(--gold10);
+  border: 1px solid var(--gold50);
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold);
+  cursor: pointer;
+  transition: all .15s;
+}
+.starred-chip:hover { background: rgba(240,192,64,.18); }
+.starred-empty {
+  padding-top: 14px;
+  font-size: 0.85rem;
+  color: var(--muted2);
+  font-style: italic;
+  text-align: center;
+}
+.my-sentences-block {
+  padding: 16px 20px 18px;
+  border-top: 1px solid var(--s20);
+}
+.my-sent-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.my-sent-title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+.my-sent-counter {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted2);
+  background: var(--o25);
+  border: 1px solid var(--s20);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+.my-sent-counter.full { color: var(--gold); border-color: var(--gold50); background: var(--gold10); }
+.my-sent-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+.my-sent-input {
+  flex: 1;
+  background: rgba(122,208,224,.06);
+  border: 1px solid var(--s35);
+  border-radius: 12px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.88rem;
+  padding: 9px 13px;
+  outline: none;
+  transition: border-color .15s;
+  min-width: 0;
+}
+.my-sent-input:focus { border-color: var(--s60); background: rgba(122,208,224,.09); }
+.my-sent-input::placeholder { color: var(--muted2); }
+.my-sent-save-btn {
+  background: rgba(122,208,224,.1);
+  border: 1px solid var(--s60);
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--stroke);
+  white-space: nowrap;
+  transition: background .15s;
+  flex-shrink: 0;
+}
+.my-sent-save-btn:hover { background: rgba(122,208,224,.2); }
+.my-sent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 10px;
+}
+.my-sent-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: rgba(122,208,224,.05);
+  border: 1px solid var(--s20);
+  border-radius: 10px;
+  padding: 9px 12px;
+}
+.my-sent-num {
+  font-size: 0.68rem;
+  font-weight: 900;
+  color: var(--muted2);
+  background: var(--s20);
+  border-radius: 4px;
+  padding: 2px 6px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.my-sent-text {
+  flex: 1;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(231,251,255,.85);
+}
+.my-sent-del {
+  background: none;
+  border: none;
+  color: var(--muted2);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 3px;
+  flex-shrink: 0;
+  opacity: .6;
+  transition: color .15s, opacity .15s;
+}
+.my-sent-del:hover { color: var(--bad); opacity: 1; }
+.starred-quiz-divider {
+  height: 1px;
+  background: var(--s20);
+  margin: 14px 0;
+}
+.sq-start-area { text-align: center; padding-bottom: 4px; }
+.sq-desc {
+  font-size: 0.82rem;
+  color: var(--muted2);
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+.sq-unlock-hint {
+  font-size: 0.75rem;
+  color: var(--muted2);
+  font-style: italic;
+}
+footer {
+  margin-top: 36px;
+  padding: 20px 14px 28px;
+  border-top: 1px solid var(--s20);
+  text-align: center;
+}
+.footer-author {
+  font-size: 0.8rem;
+  color: var(--muted2);
+  line-height: 1.9;
+}
+.footer-author a { color: var(--muted); text-decoration: none; }
+.footer-author a:hover { color: var(--stroke); }
+.footer-quote {
+  margin-top: 12px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 0.82rem;
+  color: var(--muted2);
+  max-width: 440px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+#toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background: rgba(11,27,36,.96);
+  border: 1px solid var(--s60);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s, transform .2s;
+  white-space: nowrap;
+  z-index: 9999;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+#toast.gold { border-color: var(--gold50); color: var(--gold); }
+#toast.good { border-color: var(--good60); color: var(--good); }
+@media (max-width: 480px) {
+  .word-card-top { flex-wrap: wrap; }
+  .quiz-choices { grid-template-columns: 1fr; }
+  .group-dots { display: none; }
+  .nav-pill { padding: 7px 12px; font-size: 0.8rem; }
+}
+.synan-block {
+  padding: 10px 20px 14px;
+  border-bottom: 1px solid var(--s20);
+  display: flex; gap: 14px; flex-wrap: wrap;
+}
+.synan-group { flex: 1; min-width: 0; }
+.synan-label {
+  font-size: 0.65rem; font-weight: 900; text-transform: uppercase;
+  letter-spacing: .1em; margin-bottom: 5px;
+}
+.synan-label.syn { color: var(--good); }
+.synan-label.ant { color: var(--bad); }
+.synan-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.synan-chip {
+  font-size: 0.75rem; font-weight: 600; padding: 3px 9px;
+  border-radius: 999px;
+}
+.synan-chip.syn { background: rgba(110,247,200,.1); border: 1px solid rgba(110,247,200,.35); color: var(--good); }
+.synan-chip.ant { background: rgba(255,92,122,.08); border: 1px solid rgba(255,92,122,.3);  color: var(--bad); }
+.spell-content { padding: 18px 20px 22px; }
+.spell-sentence {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: clamp(0.9rem, 3vw, 1rem);
+  line-height: 1.85;
+  color: rgba(231,251,255,.88);
+  margin-bottom: 18px;
+}
+.spell-sentence .hl { font-style: normal; font-weight: 700; color: var(--gold2); }
+.spell-boxes {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  justify-content: center; margin-bottom: 18px;
+}
+.spell-box {
+  width: 34px; height: 40px;
+  border: 2px solid var(--s35);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; font-weight: 800; text-transform: lowercase;
+  background: rgba(122,208,224,.05);
+  transition: border-color .15s, background .15s;
+  flex-shrink: 0;
+}
+.spell-box.filled   { border-color: var(--s60); background: rgba(122,208,224,.1); color: var(--text); }
+.spell-box.correct  { border-color: var(--good); background: rgba(110,247,200,.15); color: var(--good); }
+.spell-box.wrong    { border-color: var(--bad);  background: rgba(255,92,122,.12);  color: var(--bad); }
+.spell-box.cursor   { border-color: var(--gold); animation: spell-blink .9s ease infinite; }
+@keyframes spell-blink { 0%,100% { border-color: var(--gold); } 50% { border-color: transparent; } }
+.spell-input-row {
+  display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.spell-input {
+  background: rgba(122,208,224,.06); border: 1px solid var(--s35);
+  border-radius: 12px; color: var(--text); font-family: inherit;
+  font-size: 1rem; font-weight: 700; padding: 9px 14px; outline: none;
+  width: 180px; text-align: center; letter-spacing: .12em;
+  transition: border-color .15s;
+}
+.spell-input:focus { border-color: var(--s60); }
+.spell-input::placeholder { color: var(--muted2); font-weight: 400; letter-spacing: 0; }
+.spell-check-btn {
+  background: var(--good15); border: 1px solid var(--good60);
+  border-radius: 12px; padding: 9px 18px;
+  font-size: .88rem; font-weight: 800; color: var(--good);
+  transition: background .15s;
+}
+.spell-check-btn:hover { background: rgba(110,247,200,.25); }
+.spell-reveal-btn {
+  background: none; border: none; color: var(--muted2);
+  font-size: .78rem; text-decoration: underline; cursor: pointer;
+  display: block; text-align: center; margin-top: 4px;
+}
+.spell-feedback {
+  text-align: center; font-size: .9rem; font-weight: 800;
+  padding: 10px; border-radius: 10px; margin-top: 4px; display: none;
+}
+.spell-feedback.ok  { background: var(--good15); color: var(--good); border: 1px solid var(--good60); }
+.spell-feedback.err { background: var(--bad12);  color: var(--bad);  border: 1px solid var(--bad55); }
+.spell-hint-row { text-align: center; margin-bottom: 10px; }
+.spell-hint-text { font-size: .78rem; color: var(--muted2); font-style: italic; }
+</style>
+</head>
+<body>
+
+<div id="toast"></div>
+
+<div class="wrapper">
+  <div class="app-header">
+    <h1>Words That Think</h1>
+    <div class="tagline">Increase your vocabulary. Strengthen your thought.</div>
+    <div class="book-credit">100 words &middot; 100 sentences &middot; Aldous Huxley's Brave New World</div>
+    <div class="header-star-row">
+      <button class="header-badge" id="starredToggleBtn">⭐ Starred Words (<span id="starredCountHeader">0</span>)</button>
+    </div>
+  </div>
+
+  <div class="group-nav">
+    <button class="nav-pill" id="prevGroupBtn">← Prev</button>
+    <div class="group-nav-center">
+      <div class="group-label">Group</div>
+      <div class="group-num" id="groupNumDisplay">1 / 10</div>
+      <div class="group-dots" id="groupDots"></div>
+    </div>
+    <button class="nav-pill" id="nextGroupBtn">Next →</button>
+  </div>
+
+  <div class="word-nav">
+    <button class="nav-pill" id="prevWordBtn">←</button>
+    <div class="word-nav-center">
+      <div class="word-counter">Word <span id="wordNumDisplay">1</span> / <span id="groupSizeDisplay">10</span></div>
+      <button class="icon-btn" id="starBtn" title="Star this word">☆</button>
+      <button class="icon-btn" id="speakBtn" title="Hear pronunciation">🔊</button>
+    </div>
+    <button class="nav-pill" id="nextWordBtn">Next →</button>
+  </div>
+
+  <div class="word-card" id="wordCard">
+    <div class="word-card-top">
+      <div class="word-left">
+        <div class="word-display" id="wordDisplay">—</div>
+        <div class="pron-row">
+          <span class="pron-text" id="pronDisplay">—</span>
+          <button class="speak-btn" id="speakBtn2">🔊 Hear it</button>
+        </div>
+      </div>
+      <div class="chapter-badge" id="chapterBadge">—</div>
+    </div>
+
+    <div class="definition-block">
+      <div class="def-en" id="defEn">—</div>
+      <div class="def-zh" id="defZh">—</div>
+    </div>
+
+    <div class="synan-block" id="synanBlock">
+      <div class="synan-group">
+        <div class="synan-label syn">Synonyms</div>
+        <div class="synan-chips" id="synChips"></div>
+      </div>
+      <div class="synan-group">
+        <div class="synan-label ant">Antonyms</div>
+        <div class="synan-chips" id="antChips"></div>
+      </div>
+    </div>
+
+    <div class="sentence-tab-row">
+      <button class="sent-tab active" id="tabNovel">📖 From the Novel</button>
+      <button class="sent-tab" id="tabAI">💡 AI Example</button>
+      <button class="sent-tab" id="tabSpell">✏️ Spell It</button>
+    </div>
+
+    <div class="sentence-content" id="sentenceContent">
+      <div class="sent-en" id="sentEn">—</div>
+      <div class="sent-zh" id="sentZh">—</div>
+      <div class="sent-source" id="sentSource">—</div>
+    </div>
+
+    <div class="spell-content" id="spellContent" style="display:none;">
+      <div class="spell-hint-row"><span class="spell-hint-text" id="spellHint">Type the missing word from the AI example sentence.</span></div>
+      <div class="spell-sentence" id="spellSentence">—</div>
+      <div class="spell-boxes" id="spellBoxes"></div>
+      <div class="spell-input-row">
+        <input type="text" class="spell-input" id="spellInput"
+          placeholder="type the word…"
+          autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+        <button class="spell-check-btn" id="spellCheckBtn">Check</button>
+      </div>
+      <button class="spell-reveal-btn" id="spellRevealBtn">Show answer</button>
+      <div class="spell-feedback" id="spellFeedback"></div>
+    </div>
+
+    <div class="my-sentences-block">
+      <div class="my-sent-header">
+        <span class="my-sent-title">✍️ My Sentences</span>
+        <span class="my-sent-counter" id="mySentCounter">0 / 3</span>
+      </div>
+      <div class="my-sent-input-row">
+        <input type="text" class="my-sent-input" id="mySentInput"
+          placeholder="Write your own sentence using this word…"
+          autocomplete="off" autocorrect="off" spellcheck="false">
+        <button class="my-sent-save-btn" id="mySentSaveBtn">Save</button>
+      </div>
+      <div class="my-sent-list" id="mySentList"></div>
+    </div>
+  </div>
+
+  <div class="quiz-section" id="quizSection">
+    <div class="quiz-header" id="quizHeader">
+      <div class="quiz-header-left">
+        <div>
+          <div class="quiz-title">📝 Group Quiz</div>
+          <div class="quiz-subtitle" id="quizSubtitle">Part 1: Choose · Part 2: Spell</div>
+        </div>
+        <div class="quiz-score-badge" id="quizScoreBadge">—</div>
+      </div>
+      <div>
+        <span class="quiz-toggle-icon" id="quizToggleIcon">▾</span>
+      </div>
+    </div>
+    <div class="quiz-body" id="quizBody">
+      <div class="quiz-start-area" id="quizStartArea">
+        <div class="quiz-start-desc" id="quizStartDesc">Test yourself on Group 1. Fill in the blanks using words from this group.</div>
+        <button class="quiz-start-btn" id="quizStartBtn">Start Quiz</button>
+        <button class="quiz-skip-btn" id="quizSkipBtn">Skip</button>
+      </div>
+      <div id="quizQuestionArea" style="display:none;">
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+        <div class="quiz-q-num" id="quizQNum">Question 1 / 10</div>
+
+        <div id="quizPhase1">
+          <div class="quiz-phase-label">📖 Choose the word — Orwell's sentence</div>
+          <div class="quiz-sentence" id="quizSentence">—</div>
+          <div class="quiz-choices" id="quizChoices"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+        </div>
+
+        <div id="quizPhase2" style="display:none;">
+          <div class="quiz-phase-label">💡 Spell the word — AI example sentence</div>
+          <div class="quiz-sentence" id="qSpellSentence">—</div>
+          <div class="spell-boxes" id="qSpellBoxes"></div>
+          <div class="spell-input-row">
+            <input type="text" class="spell-input" id="qSpellInput"
+              placeholder="type the word…"
+              autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+            <button class="spell-check-btn" id="qSpellCheckBtn">Check</button>
+          </div>
+          <button class="spell-reveal-btn" id="qSpellRevealBtn">Show answer</button>
+          <div class="quiz-feedback" id="qSpellFeedback"></div>
+        </div>
+
+        <button class="quiz-next-btn" id="quizNextBtn" style="display:none;">Next →</button>
+      </div>
+      <div class="quiz-result" id="quizResult">
+        <div class="quiz-result-score" id="quizResultScore">—</div>
+        <div class="quiz-result-label" id="quizResultLabel">—</div>
+        <div class="quiz-result-btns">
+          <button class="quiz-retry-btn" id="quizRetryBtn">↻ Retry Quiz</button>
+          <button class="quiz-skip-btn" id="quizCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="starred-section" id="starredSection">
+    <div class="starred-header" id="starredHeader">
+      <div class="starred-header-left">
+        <div class="starred-title">⭐ Starred Words</div>
+        <div class="starred-count" id="starredCount">0</div>
+      </div>
+      <span class="quiz-toggle-icon" id="starredToggleIcon">▾</span>
+    </div>
+    <div class="starred-body" id="starredBody">
+      <div class="starred-list" id="starredList"></div>
+
+      <div class="starred-quiz-wrap" id="starredQuizWrap">
+        <div class="starred-quiz-divider"></div>
+        <div class="sq-start-area" id="sqStartArea">
+          <div class="sq-desc" id="sqDesc">Star 5 or more words to unlock your personal quiz.</div>
+          <button class="quiz-start-btn" id="sqStartBtn" style="display:none;">⭐ Quiz My Starred Words</button>
+          <div class="sq-unlock-hint" id="sqUnlockHint">(<span id="sqStarredCount">0</span> / 5 starred so far)</div>
+        </div>
+        <div id="sqQuestionArea" style="display:none;">
+          <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="sqProgressFill"></div></div>
+          <div class="quiz-q-num" id="sqQNum">Question 1 / ?</div>
+          <div class="quiz-sentence" id="sqSentence">—</div>
+          <div class="quiz-choices" id="sqChoices"></div>
+          <div class="quiz-feedback" id="sqFeedback"></div>
+          <button class="quiz-next-btn" id="sqNextBtn">Next →</button>
+        </div>
+        <div class="quiz-result" id="sqResult" style="display:none;">
+          <div class="quiz-result-score" id="sqResultScore">—</div>
+          <div class="quiz-result-label" id="sqResultLabel">—</div>
+          <div class="quiz-result-btns">
+            <button class="quiz-retry-btn" id="sqRetryBtn">↻ Retry</button>
+            <button class="quiz-skip-btn" id="sqResetBtn">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-author">Words from <em>Brave New World</em> (1932) by Aldous Huxley &middot; Chinese translation: 陈超 译 &middot; For Educational Use &middot; &copy; 2026</div>
+    <div class="footer-quote">&ldquo;You can't consume much if you sit still and read books.&rdquo;<br>&mdash; Aldous Huxley, <em>Brave New World</em></div>
+  </footer>
+</div>
+
+<script>
+// ============================================================
+// PASTE YOUR COMPLETE VOCAB ARRAY HERE (ALL 100 WORDS)
+// ============================================================
+// ============================================================
+const BOOK_CONFIG = {
+  "title": "Words That Think",
+  "bookName": "Brave New World",
+  "author": "Aldous Huxley",
+  "year": "1932",
+  "tagline": "Increase your vocabulary. Strengthen your thought."
+};
+const VOCAB = [
+  {
+    "word": "predestined",
+    "pron": "/ˌpriːˈdɛstɪnd/",
+    "def_en": "determined in advance by divine will or fate; having one's future fixed before birth",
+    "def_zh": "预先注定的；命中注定的",
+    "quote_en": "Each one of us, of course, goes through life inside a bottle. But if we happen to be Alphas, our bottles are, relatively speaking, enormous. We should suffer acutely if we were confined in a smaller space. You cannot pour upper-caste champagne surrogate into lower-caste bottles.",
+    "quote_zh": "当然，我们每个人都在瓶子里度过一生。但如果我们碰巧是阿尔法，我们的瓶子相对来说是巨大的。如果我们被关在更小的空间里，我们会感到极度痛苦。你不能把上等阶级的香槟代用品灌进下等阶级的瓶子里。",
+    "ex_en": "In a society where every soul is predestined to a caste from the moment of fertilization, the very concept of self-determination becomes a dangerous illusion.",
+    "ex_zh": "在一个每个灵魂从受精之时就被预先注定属于某一阶级的社会里，自我决定的概念本身就成了一种危险的幻觉。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "bokanovskified",
+    "pron": "/bɒˈkænɒvskɪfaɪd/",
+    "def_en": "subjected to the Bokanovsky Process; cloned into dozens of identical human beings from a single egg",
+    "def_zh": "经过博卡诺夫斯基程序处理的；一卵多胎克隆的",
+    "quote_en": "Bokanovsky's Process is one of the major instruments of social stability! Men and women of standard types. In uniform batches. The whole of a small factory staffed with the products of a single bokanovskified egg.",
+    "quote_zh": "博卡诺夫斯基程序是社会稳定的主要手段之一！标准类型的男男女女，成批次地整齐划一。整个小工厂的员工都是由一颗经过博卡诺夫斯基程序处理的卵子培育出来的。",
+    "ex_en": "When human beings are bokanovskified into ninety-six identical copies, the very notion of a unique soul becomes not just absurd but seditious.",
+    "ex_zh": "当人类被复制成九十六个一模一样的副本时，独特灵魂的概念不仅变得荒谬，更成了一种煽动性的想法。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "pneumatic",
+    "pron": "/njuːˈmætɪk/",
+    "def_en": "in the novel's slang: physically attractive, plump, and well-formed; filled with air or gas; in general use: relating to air or gas under pressure",
+    "def_zh": "（小说俚语）丰满迷人的；充气的；气动的",
+    "quote_en": "Every one says I'm awfully pneumatic, said Lenina reflectively, patting her own legs.",
+    "quote_zh": "每个人都说我非常迷人，莉宁娜若有所思地说，轻拍着自己的双腿。",
+    "ex_en": "In a world engineered for sensory pleasure, even a compliment on one's body is reduced to a technical specification, as hollow and pneumatic as the society that invented it.",
+    "ex_zh": "在一个为感官享乐而设计的世界里，就连对身体的赞美也被简化为一种技术规格，就像发明它的社会一样空洞而充气。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "hypnopaedia",
+    "pron": "/ˌhɪpnəʊˈpiːdiə/",
+    "def_en": "sleep-teaching; the process of instilling beliefs and behaviors into the subconscious mind during sleep",
+    "def_zh": "睡眠教学法；催眠教育；在睡眠中灌输信念的过程",
+    "quote_en": "Till at last the child's mind is these suggestions, and the sum of the suggestions is the child's mind. And not the child's mind only. The adult's mind too — all his life long. The mind that judges and desires and decides — made up of these suggestions. But all these suggestions are our suggestions! Suggestions from the State.",
+    "quote_zh": "直到最后孩子的心灵就是这些暗示，而这些暗示的总和就是孩子的心灵。而且不仅仅是孩子的心灵，成年人的心灵也是如此——贯穿他整个生命。那个做出判断、产生欲望、做出决定的心灵——就是由这些暗示组成的。但所有这些暗示都是我们的暗示！来自国家的暗示。",
+    "ex_en": "Hypnopaedia does not teach children what to think — it teaches them that they cannot think otherwise, which is a far more thorough and terrifying form of control.",
+    "ex_zh": "催眠教育并不是教孩子们怎么思考——而是教会他们无法以另一种方式思考，这是一种更彻底、更令人恐惧的控制形式。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "surrogate",
+    "pron": "/ˈsʌrəɡət/",
+    "def_en": "a substitute, especially a person or thing acting in place of another; an artificial replacement for something natural",
+    "def_zh": "代替物；替代品；代理人",
+    "quote_en": "Stability, said the Controller, stability. No civilization without social stability. No social stability without individual stability. And everyone belongs to everyone else.",
+    "quote_zh": "稳定，控制者说，稳定。没有社会稳定就没有文明。没有个人稳定就没有社会稳定。而且每个人都属于其他所有人。",
+    "ex_en": "When soma becomes a surrogate for genuine happiness and television a surrogate for genuine connection, the human soul quietly starves beneath a surface of contentment.",
+    "ex_zh": "当索麻成为真正幸福的替代品，电视成为真正连接的替代品时，人类的灵魂就在满足的表象下悄然饥渴枯萎。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "soliloquizing",
+    "pron": "/səˈlɪləkwaɪzɪŋ/",
+    "def_en": "talking to oneself; speaking one's thoughts aloud without addressing a listener",
+    "def_zh": "自言自语；独白；喃喃自语",
+    "quote_en": "Bent over their instruments, three hundred Fertilizers were plunged, as the Director of Hatcheries and Conditioning entered the room, in the scarcely breathing silence, the absent-minded, soliloquizing hum or whistle, of absorbed concentration.",
+    "quote_zh": "三百位受精操作员正俯身操作着仪器，生育与培育中心的主任走进房间时，在几乎听不到呼吸声的安静中是全神贯注之下不经意间发出的自言自语的喃喃声或口哨声。",
+    "ex_en": "The truly free mind is one that can bear to be alone with its own thoughts, soliloquizing in the silence that a noisy society is so desperate to fill.",
+    "ex_zh": "真正自由的心灵能够独处于自己的思想中，在那个喧嚣社会拼命想要填满的寂静里自言自语。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "conditioning",
+    "pron": "/kənˈdɪʃənɪŋ/",
+    "def_en": "the process of training or accustoming a person or animal to behave in a certain way through repeated exposure to stimuli; behavioral programming",
+    "def_zh": "条件反射训练；心理调适；行为塑造",
+    "quote_en": "Alpha children wear grey. They work much harder than we do, because they're so frightfully clever. I'm really awfully glad I'm a Beta, because I don't work so hard.",
+    "quote_zh": "阿尔法级的孩子穿灰色衣服。他们比我们努力得多，因为他们非常聪明。我真的非常庆幸自己是贝塔级，因为我不需要那么努力工作。",
+    "ex_en": "The most insidious form of conditioning is not the one that produces fear, but the one that produces gratitude — making its victims love the very chains that bind them.",
+    "ex_zh": "最隐秘的条件反射训练不是那种产生恐惧的，而是那种产生感激的——让受害者爱上捆绑他们的枷锁。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "inculcate",
+    "pron": "/ɪnˈkʌlkeɪt/",
+    "def_en": "to instill an attitude, idea, or habit by persistent instruction; to teach something by frequent repetition",
+    "def_zh": "反复灌输；谆谆教诲；通过反复教导使牢记",
+    "quote_en": "Not so much like drops of water, though water, it is true, can wear holes in the hardest granite; rather, drops of liquid sealing-wax, drops that adhere, incrust, incorporate themselves with what they fall on.",
+    "quote_zh": "与其说像水滴——尽管水滴确实能在最坚硬的花岗岩上凿出孔洞——不如说是液态封蜡的滴落，这些滴落会黏附、结壳、与它们落在的东西融为一体。",
+    "ex_en": "To inculcate an idea into a child before the age of reason is to build a wall inside the mind — one so perfectly camouflaged that the prisoner never thinks to look for the door.",
+    "ex_zh": "在理性形成之前向孩子灌输某种思想，就是在心灵内部筑起一堵墙——这堵墙伪装得如此完美，以至于囚徒永远不会想到去寻找那扇门。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "decanting",
+    "pron": "/dɪˈkæntɪŋ/",
+    "def_en": "in the novel: the process of 'birth' — removing a human being from its artificial bottle; in general use: pouring liquid from one container to another",
+    "def_zh": "（小说中）脱瓶出生；（一般用法）倾倒；斟酒",
+    "quote_en": "The Director hinted at the gravity of the so-called trauma of decanting, and enumerated the precautions taken to minimize, by a suitable training of the bottled embryo, that dangerous shock.",
+    "quote_zh": "主任暗示了所谓脱瓶出生创伤的严重性，并列举了通过对瓶装胚胎进行适当训练来尽量减少这种危险冲击所采取的各种预防措施。",
+    "ex_en": "Decanting a human life from a bottle rather than a womb is not merely a change of method — it is a declaration that human beings are products, not persons.",
+    "ex_zh": "把人类的生命从瓶子里而非子宫中孕育出来，不仅仅是方法上的改变——这是一个宣言：人类是产品，而非人格体。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "murmured",
+    "pron": "/ˈmɜːməd/",
+    "def_en": "spoke in a low, soft, and indistinct voice; made a low continuous sound",
+    "def_zh": "低声说；喃喃低语；发出低沉的声音",
+    "quote_en": "Consciously she knew, of course, that one conditioned reflex is the same as any other. What the Freemartins lacked, the others were taught not to feel. Murmured in sleep.",
+    "quote_zh": "当然，她在意识上知道，一种条件反射与任何其他反射都是一样的。那些无孕母亲所缺少的，其他人被教导不去感受。在睡眠中低语灌输。",
+    "ex_en": "The most dangerous truths are not shouted in the streets but murmured in the darkness, half-heard and half-remembered, by those who dare to think differently.",
+    "ex_zh": "最危险的真相不是在街头高喊，而是由那些敢于不同思考的人在黑暗中低语，似听非听，似记非记。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "promiscuity",
+    "pron": "/ˌprɒmɪˈskjuːɪti/",
+    "def_en": "having many casual sexual relationships; indiscriminate mingling or mixing",
+    "def_zh": "性行为混乱；随意性；滥交",
+    "quote_en": "Everyone belongs to everyone else, after all. And if you happen to disagree with what the Controllers ordain — well, there's always soma to calm your anger, to reconcile you to your enemies, to make you patient and long-suffering.",
+    "quote_zh": "毕竟，每个人都属于其他所有人。如果你碰巧不同意控制者的安排——好吧，总还有索麻可以平息你的愤怒，让你与敌人和解，让你变得耐心而忍耐。",
+    "ex_en": "By mandating promiscuity and mocking fidelity, the State discovered a perfect technique for preventing the one thing it feared most: two people who belong only to each other.",
+    "ex_zh": "通过强制推行混乱的性关系并嘲笑忠诚，国家找到了防止其最恐惧之事的完美技术：两个只属于彼此的人。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "viviparous",
+    "pron": "/vɪˈvɪpərəs/",
+    "def_en": "bringing forth live young that have developed inside the body of the parent; relating to live birth (as opposed to egg-laying)",
+    "def_zh": "胎生的；胎生动物的；（与卵生相对）",
+    "quote_en": "The Nine Years' War, the great Economic Collapse. There was a choice between World Control and destruction. Between stability and — Our Ford had been the first to reveal the appalling dangers of family life.",
+    "quote_zh": "九年战争，大经济崩溃。在世界控制与毁灭之间有一个选择。在稳定与……我们的福特曾经是第一个揭示家庭生活可怕危险的人。",
+    "ex_en": "The word 'mother' becomes an obscenity in a world that has abolished viviparous birth — for what is more subversive than a love that requires no State permission?",
+    "ex_zh": "在一个废除了胎生的世界里，'母亲'这个词变成了一种猥亵——因为什么比一种不需要国家许可的爱更具颠覆性呢？",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "erotic",
+    "pron": "/ɪˈrɒtɪk/",
+    "def_en": "relating to or tending to arouse sexual desire or excitement",
+    "def_zh": "色情的；情欲的；激起性欲的",
+    "quote_en": "For a very long period before the time of Our Ford, and even for some generations afterwards, erotic play between children had been regarded as abnormal — there was something called Christianity.",
+    "quote_zh": "在我们的福特时代之前很长一段时间，甚至在之后的几代人中，孩子之间的情欲游戏都被认为是不正常的——曾经有一种叫做基督教的东西。",
+    "ex_en": "When erotic desire is engineered by the State and distributed like a utility, it loses the one quality that makes it human: the terrifying, irreplaceable experience of choosing one person above all others.",
+    "ex_zh": "当情欲被国家设计并像公共设施一样分配时，它失去了使其人性化的唯一品质：在所有人中选择一个人的那种令人恐惧、无可替代的体验。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "solidarity",
+    "pron": "/ˌsɒlɪˈdærɪti/",
+    "def_en": "unity or agreement of feeling or action among individuals with a common interest; mutual support within a group",
+    "def_zh": "团结；连带关系；共同体意识",
+    "quote_en": "Ford, we are twelve; oh, make us one, Like drops within the Social River; Oh, make us now together run As swiftly as thy shining Flivver.",
+    "quote_zh": "福特啊，我们十二人；哦，让我们合而为一，像社会之河中的水滴；哦，让我们现在一起奔流，如你那闪亮的小汽车般迅速。",
+    "ex_en": "True solidarity is born from shared suffering and freely chosen loyalty; manufactured solidarity — the kind that arrives in a pill — is merely obedience wearing a costume.",
+    "ex_zh": "真正的团结诞生于共同的苦难和自由选择的忠诚；人为制造的团结——那种装在药丸里的团结——不过是披着外衣的服从。",
+    "chapter": "Chapter 5"
+  },
+  {
+    "word": "benevolent",
+    "pron": "/bəˈnevələnt/",
+    "def_en": "well meaning and kindly; expressing goodwill; disposed to do good",
+    "def_zh": "仁慈的；慈善的；善意的",
+    "quote_en": "The Controllers had everything worked out. Everybody was happy now. That was the prime requisite and the conditioning of O'Brien's speech. Happiness was mandatory.",
+    "quote_zh": "控制者们已经把一切都安排好了。现在每个人都幸福快乐。这是首要条件，也是幸福演讲的前提。幸福是强制性的。",
+    "ex_en": "The most dangerous tyrant is the benevolent one — the ruler who genuinely believes he is saving you from the burden of your own freedom.",
+    "ex_zh": "最危险的暴君是仁慈的那一位——真诚地相信自己正在把你从自由重担中拯救出来的统治者。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "lambent",
+    "pron": "/ˈlæmbənt/",
+    "def_en": "softly bright or radiant; (of wit or humor) lightly brilliant; flickering gently over a surface",
+    "def_zh": "轻轻闪烁的；温柔明亮的；（才思）活跃的",
+    "quote_en": "The light was frozen, dead, a ghost. Only from the yellow barrels of the microscopes did it borrow a certain rich and living substance, lying along the polished tubes like butter, streak after luscious streak in long recession down the work tables.",
+    "quote_zh": "灯光凝滞而死气沉沉，像是一个幽灵。只有在显微镜的黄色镜筒上它才折射出一丝生机，那些显微镜和擦亮的试管放在一起，像一块块美味的黄油，在工作台上摆了长长的一列。",
+    "ex_en": "There is something lambent and irreducible about a human mind genuinely alive to the world — a quality no conditioning, however thorough, can entirely extinguish.",
+    "ex_zh": "一个真正对世界充满活力的人类心灵具有某种温柔闪耀、不可化约的品质——无论多么彻底的条件反射训练都无法完全熄灭这种品质。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "callow",
+    "pron": "/ˈkæləʊ/",
+    "def_en": "inexperienced and immature; (of a young bird) not yet having developed feathers",
+    "def_zh": "幼稚的；没有经验的；乳臭未干的",
+    "quote_en": "A troop of newly arrived students, very young, pink and callow, followed nervously, rather abjectly, at the Director's heels.",
+    "quote_zh": "一群新来的学生可怜兮兮地跟在主任身后，他们都很年轻，朝气蓬勃但阅历尚浅。",
+    "ex_en": "There is a kind of callow confidence that mistakes ignorance for innocence — and it is precisely this quality that every authoritarian system works hard to preserve in its citizens.",
+    "ex_zh": "有一种幼稚的自信将无知误认为天真——而这正是每个威权体制努力在其公民中保持的品质。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "centrifugal",
+    "pron": "/ˌsentrɪˈfjuːɡəl/",
+    "def_en": "moving or tending to move away from a center; relating to the outward force in rotating systems",
+    "def_zh": "离心的；向外扩散的；离心力的",
+    "quote_en": "Slowly, majestically, with a faint humming of machinery, the Conveyors moved forward, thirty-three centimetres an hour. In the red darkness glinted innumerable rubies.",
+    "quote_zh": "缓慢地、庄严地，伴随着机器轻微的嗡嗡声，传送带以每小时三十三厘米的速度向前移动。在红色的黑暗中，无数颗红宝石闪闪发光。",
+    "ex_en": "The centrifugal force of a truly free thought — one that spins outward from received wisdom — is always more than a comfortable society can safely contain.",
+    "ex_zh": "一个真正自由的思想的离心力——那种从既有智慧向外旋转的思想——总是超出一个舒适社会能够安全容纳的范围。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "melancholy",
+    "pron": "/ˈmelənkɒli/",
+    "def_en": "a feeling of pensive sadness, typically with no obvious cause; deeply thoughtful sorrow",
+    "def_zh": "忧郁；悲愁；令人悲伤的",
+    "quote_en": "But Henry's tone was almost, for a moment, melancholy. Do you know what that switchback was? It was some human being finally and definitely disappearing. Going up in a squirt of hot gas.",
+    "quote_zh": "但亨利的语气有那么一刻几乎是忧郁的。你知道那个过山车意味着什么吗？那是某个人最终彻底地消失了。化作一缕热气飞升而去。",
+    "ex_en": "In a world engineered to prevent melancholy, the capacity for sadness becomes the last refuge of those who refuse to forget what it means to be fully human.",
+    "ex_zh": "在一个专为防止忧郁而设计的世界里，悲伤的能力成为那些拒绝忘记何为完整人性的人的最后避难所。",
+    "chapter": "Chapter 5"
+  },
+  {
+    "word": "phosphorescent",
+    "pron": "/ˌfɒsfəˈresnt/",
+    "def_en": "emitting light without combustion or heat; glowing with a pale, luminous light",
+    "def_zh": "磷光的；发磷光的；冷光发光的",
+    "quote_en": "The night was still and warm, the sky phosphorescent with the swarming stars, and in the east the moon rose, an orb of pale gold.",
+    "quote_zh": "夜晚静谧而温暖，天空因繁密的星辰而散发出磷光，东方的月亮升起，是一个苍金色的圆盘。",
+    "ex_en": "The phosphorescent beauty of a natural night sky, undimmed by artificial light, is the kind of wonder that cannot be manufactured, purchased, or conditioned away.",
+    "ex_zh": "自然夜空那磷光般的美丽，不被人工光线所遮蔽，是那种无法被制造、购买或通过条件训练消除的奇迹。",
+    "chapter": "Chapter 7"
+  },
+  {
+    "word": "perfunctory",
+    "pron": "/pəˈfʌŋktəri/",
+    "def_en": "carried out with minimum effort; lacking care, interest, or enthusiasm; done as a routine duty",
+    "def_zh": "敷衍的；马虎的；例行公事的",
+    "quote_en": "He took a perfunctory pleasure in the feel of her hand, and hoped she'd be more sensible about the weekend than she was about this tour.",
+    "quote_zh": "他敷衍地享受着她手的感触，希望她在这个周末的问题上能比这次参观时更理智一些。",
+    "ex_en": "Perfunctory kindness — the kind performed for social approval rather than genuine care — is perhaps the most demoralizing gift one person can give another.",
+    "ex_zh": "敷衍的善意——那种为了社会认可而非真正关怀而表现出来的善意——也许是一个人能给予另一个人最令人沮丧的礼物。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "insouciant",
+    "pron": "/ɪnˈsuːsiənt/",
+    "def_en": "showing a casual lack of concern; carefree; nonchalant",
+    "def_zh": "漫不经心的；无忧无虑的；满不在乎的",
+    "quote_en": "Lenina shook her head. I never think of them, she told him, with a hint of insouciance. There were dozens of them. They didn't matter.",
+    "quote_zh": "莉宁娜摇摇头。我从不想他们，她带着一丝漫不经心地告诉他。他们有很多。他们无关紧要。",
+    "ex_en": "The most terrifying aspect of an insouciant society is not its cruelty but its cheerfulness — the breezy indifference with which it tramples on everything it does not value.",
+    "ex_zh": "一个漫不经心的社会最令人恐惧的方面不是它的残忍，而是它的欢乐——它以轻松的漠然踩踏一切它不重视的事物。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "malcontent",
+    "pron": "/ˈmælkəntent/",
+    "def_en": "a person who is dissatisfied and rebellious; expressing discontent with the existing state of affairs",
+    "def_zh": "不满现状者；心怀不满的；对现状持异议的人",
+    "quote_en": "It was Bernard Marx who was the real malcontent of the story — always wanting something different, something that could not be provided, something that the World State had decided, in its wisdom, was dangerous.",
+    "quote_zh": "伯纳德·马克思才是故事中真正的不满分子——总是想要不同的东西，想要无法被提供的东西，想要世界国以其智慧判定为危险的东西。",
+    "ex_en": "In a world where happiness is compulsory, the malcontent is not simply a complainer — he is the last guardian of the uncomfortable truth that genuine life includes suffering.",
+    "ex_zh": "在一个快乐是强制性的世界里，不满分子不仅仅是一个抱怨者——他是那个令人不舒服的真理的最后守护者：真正的生活包含苦难。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "sardonic",
+    "pron": "/sɑːˈdɒnɪk/",
+    "def_en": "grimly mocking or cynical; characterized by bitter or scornful derision",
+    "def_zh": "讥嘲的；冷嘲热讽的；嘲弄的",
+    "quote_en": "The Savage looked at him. He was a nice-looking boy, he thought. Something almost noble about his face, but marred by a sardonic curve of the lips.",
+    "quote_zh": "野人看着他。他心想，这是个长相不错的男孩。脸上有几分近乎高贵的气质，但被嘴唇上那道冷嘲热讽的弧线毁掉了。",
+    "ex_en": "Sardonic humor is the armor of the powerless — the only weapon left to a person who sees clearly but can change nothing.",
+    "ex_zh": "讽刺的幽默是无权者的盔甲——是那些看得清楚却无力改变任何事情的人所剩下的唯一武器。",
+    "chapter": "Chapter 11"
+  },
+  {
+    "word": "visceral",
+    "pron": "/ˈvɪsərəl/",
+    "def_en": "relating to deep inward feelings rather than intellect; instinctive and gut-level; relating to the viscera (internal organs)",
+    "def_zh": "内脏的；发自内心的；本能的；直觉的",
+    "quote_en": "The Savage recoiled. The smell of the place, the sight of those bodies, the sound of all that wailing — it was too much. He felt a visceral disgust, a rising nausea that was not merely physical.",
+    "quote_zh": "野人退缩了。那地方的气味，那些躯体的样子，那些哭号声——这太难以承受了。他感到一种发自内心的厌恶，一种上涌的恶心，这不仅仅是生理上的。",
+    "ex_en": "When literature is banned, it is often because it produces visceral responses in readers — feelings so raw and immediate that no amount of conditioning can prepare citizens to dismiss them.",
+    "ex_zh": "当文学被禁止时，往往是因为它在读者中产生了发自内心的反应——那种如此原始和即时的感受，无论多少条件训练都无法让公民对其视而不见。",
+    "chapter": "Chapter 14"
+  },
+  {
+    "word": "specious",
+    "pron": "/ˈspiːʃəs/",
+    "def_en": "superficially plausible but actually wrong; misleadingly attractive in appearance",
+    "def_zh": "似是而非的；外表好看而实质有误的；貌似正确的",
+    "quote_en": "The Savage argued, but the Controller's argument was unanswerable on its own terms, and that was precisely what made it so specious — it had the appearance of reason without the substance of truth.",
+    "quote_zh": "野人提出了争辩，但控制者的论证在其自身逻辑框架内无法驳倒，而这正是使其如此似是而非的原因——它具有理性的外表，却缺乏真理的实质。",
+    "ex_en": "The most specious argument for any form of tyranny is always the same: that the people being controlled are happier for it — and cannot be trusted to know otherwise.",
+    "ex_zh": "任何形式的专制统治最似是而非的论点永远是一样的：被控制的人因此而更幸福——而且不可信任他们知道其他的可能。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "voluptuous",
+    "pron": "/vəˈlʌptʃuəs/",
+    "def_en": "relating to or characterized by luxury and sensual pleasure; curvaceously attractive",
+    "def_zh": "奢靡的；放纵感官享乐的；丰腴性感的",
+    "quote_en": "The warm, the richly coloured, the infinitely friendly world of soma-holiday. How kind, how good-looking, how delightfully amusing everyone was! Lenina felt herself sinking into a voluptuous and pleasant sea.",
+    "quote_zh": "温暖、色彩丰富、无限友好的索麻假日世界。每个人是多么亲切，多么好看，多么令人愉快地有趣啊！莉宁娜感到自己正沉入一片奢靡而令人愉快的海洋。",
+    "ex_en": "A civilization that mistakes voluptuous comfort for happiness is like a sleeper who mistakes a dream for waking life — blissfully unaware of the morning that will one day force itself in.",
+    "ex_zh": "一个把奢靡的舒适误认为幸福的文明，就像一个把梦境误认为清醒生活的睡眠者——幸福地不知道那个总有一天会强行闯入的早晨。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "impassive",
+    "pron": "/ɪmˈpæsɪv/",
+    "def_en": "not feeling or showing emotion; calm and impossible to read; expressionless",
+    "def_zh": "面无表情的；冷静的；不动声色的",
+    "quote_en": "Mustapha Mond sat back in his chair, crossed his legs, and looked at the Savage with that mixture of amusement and serious attention that was characteristic of his face. His expression was impassive, but his eyes were alive with thought.",
+    "quote_zh": "穆斯塔法·蒙德靠在椅背上，翘起二郎腿，用那种混合着娱乐与认真关注的特有表情看着野人。他的表情不动声色，但眼神中充满了思考的活力。",
+    "ex_en": "The impassive face of power is perhaps its most frightening feature — the serenity of those who have long since stopped needing to justify themselves to those they rule.",
+    "ex_zh": "权力那不动声色的面孔也许是其最令人恐惧的特征——那些早已不再需要向被统治者证明自己合理性的人的平静。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "inexorable",
+    "pron": "/ɪnˈeksərəbəl/",
+    "def_en": "impossible to stop or prevent; relentless; not to be persuaded or moved by pleading",
+    "def_zh": "不可阻挡的；无情的；无法改变的",
+    "quote_en": "The machine moves, the process goes on, the world turns — and the inexorable wheel of the conditioning centre grinds forward, producing happiness in precisely measured doses.",
+    "quote_zh": "机器运转，程序继续，世界转动——培育中心那无情的车轮继续向前碾去，以精确测量的剂量生产着幸福。",
+    "ex_en": "History is not inevitable, but the momentum of an inexorable system — one that rewards compliance and punishes thought — can feel indistinguishable from fate.",
+    "ex_zh": "历史并非不可避免，但一个无情体制的动力——奖励服从、惩罚思考的体制——可以感觉与命运别无二致。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "impervious",
+    "pron": "/ɪmˈpɜːviəs/",
+    "def_en": "not allowing fluid to pass through; unable to be affected by; not persuadable",
+    "def_zh": "不可渗透的；无动于衷的；不受影响的",
+    "quote_en": "Bernard was impervious to the blandishments of the system. He stood apart, awkward, aware that he was different, unable to stop himself from thinking thoughts that no one else was supposed to think.",
+    "quote_zh": "伯纳德对这套体制的诱惑无动于衷。他孤立地站着，笨拙，意识到自己与众不同，无法阻止自己去想那些没有人应该想的念头。",
+    "ex_en": "To become impervious to propaganda is not a gift but a discipline — the daily, exhausting work of asking whose interests are served by the stories we are told.",
+    "ex_zh": "对宣传变得无动于衷不是一种天赋，而是一种纪律——每天疲惫地追问：我们被告知的故事服务于谁的利益。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "dissimulate",
+    "pron": "/dɪˈsɪmjuleɪt/",
+    "def_en": "to conceal or disguise one's true feelings, motives, or character; to pretend",
+    "def_zh": "掩饰；隐瞒真实感情；装作",
+    "quote_en": "He had learned to dissimulate his emotions, learned to appear to be what everyone else was — cheerful, unthinking, content — even while some deeper part of him remained awake and afraid.",
+    "quote_zh": "他已学会掩饰自己的情感，学会表现得和其他所有人一样——快乐、不加思考、满足——即使他内心更深处的某个部分仍然保持清醒和恐惧。",
+    "ex_en": "The citizen who has learned to dissimulate — to wear the face of happiness over the mind of doubt — has made themselves invisible to the State while preserving the last fragment of their freedom.",
+    "ex_zh": "那个学会掩饰的公民——在疑惑的心灵上戴着幸福的面孔——在对国家保持隐形的同时，保存了自由的最后碎片。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "venerate",
+    "pron": "/ˈvenəreɪt/",
+    "def_en": "to regard with great respect; to revere; to treat with religious devotion",
+    "def_zh": "崇敬；尊崇；敬奉",
+    "quote_en": "Our Ford, all the people in the world venerate him. Our Ford — instead of Our Lord. And instead of the Cross, they make the sign of the T.",
+    "quote_zh": "我们的福特，世界上所有人都崇敬他。我们的福特——而不是我们的主。而且他们用T字手势取代了十字架。",
+    "ex_en": "To venerate a person or idea uncritically is to surrender the most essential human faculty — the capacity to imagine that things could be otherwise.",
+    "ex_zh": "不加批判地崇拜一个人或一种思想，就是放弃最基本的人类能力——想象事情可以有所不同的能力。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "atavistic",
+    "pron": "/ˌætəˈvɪstɪk/",
+    "def_en": "relating to reversion to ancestral type; primitive and relating to remote ancestors; throwback-like",
+    "def_zh": "返祖的；隔代遗传的；原始的",
+    "quote_en": "The Savage felt a strange atavistic pull — as though some deep ancestral memory were stirring within him, older than civilization, older than language, older than the words he had learned from Shakespeare.",
+    "quote_zh": "野人感到一种奇特的返祖冲动——好像体内某种深沉的祖先记忆正在苏醒，比文明更古老，比语言更古老，比他从莎士比亚那里学到的文字更古老。",
+    "ex_en": "Beneath the smooth surface of every civilization lies an atavistic substrate — the older, rawer self that no amount of social engineering has ever fully subdued.",
+    "ex_zh": "每一个文明光滑的表面之下都有一个返祖的基底——那个更古老、更原始的自我，无论多少社会工程都从未能完全压制。",
+    "chapter": "Chapter 8"
+  },
+  {
+    "word": "oblivion",
+    "pron": "/əˈblɪviən/",
+    "def_en": "the state of being unaware or unconscious of what is happening; the state of being forgotten; unconsciousness",
+    "def_zh": "遗忘；湮没；无知无觉的状态",
+    "quote_en": "Take a holiday from reality whenever you like, and come back without so much as a headache or a mythology. Stability was there in every cubic centimetre, and beyond it lay only the peace of oblivion.",
+    "quote_zh": "只要你喜欢，就随时从现实中放个假，回来时连头痛或神话故事都没有。稳定就存在于每一立方厘米中，而在它之外，只有遗忘的平静。",
+    "ex_en": "A culture that offers oblivion as its highest comfort has secretly decided that waking life is unbearable — and that decision, made on behalf of everyone, is the final betrayal.",
+    "ex_zh": "一种将遗忘作为最高安慰的文化已经悄悄决定，清醒的生活是无法承受的——而这个代表所有人所做的决定，是最终的背叛。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "exhilarated",
+    "pron": "/ɪɡˈzɪləreɪtɪd/",
+    "def_en": "feeling very happy, animated, and elated; thrilled and stimulated",
+    "def_zh": "兴奋的；欢欣鼓舞的；令人振奋的",
+    "quote_en": "Bernard, as he flew back across the Channel, was still exhilarated by the same intoxicating conviction of individual significance and power. He was Big Brother, he was Napoleon, he was Shakespeare — and he was soon to be forgotten.",
+    "quote_zh": "伯纳德在飞越海峡返回时，仍然因那种令人陶醉的个人重要性和权力的信念而兴奋。他是老大哥，他是拿破仑，他是莎士比亚——而他即将被遗忘。",
+    "ex_en": "There is a particular kind of joy — brief, exhilarated, almost painful — that comes from the first moment a person realizes they are thinking a forbidden thought and has not yet been caught.",
+    "ex_zh": "有一种特别的喜悦——短暂、令人振奋、几乎令人痛苦——来自一个人意识到自己正在思考一个被禁止的想法，而尚未被发现的那第一个时刻。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "consternation",
+    "pron": "/ˌkɒnstəˈneɪʃən/",
+    "def_en": "a feeling of anxiety or dismay, typically at something unexpected; great distress",
+    "def_zh": "惊惶；惊愕；惶恐不安",
+    "quote_en": "To his consternation, Bernard realized that the Controller was smiling at him — not in contempt, not in mockery, but with something worse: understanding.",
+    "quote_zh": "令伯纳德惊恐的是，他意识到控制者正在对他微笑——不是出于鄙视，不是出于嘲弄，而是带着某种更糟糕的东西：理解。",
+    "ex_en": "Nothing inspires more consternation in the powerful than a citizen who refuses to be happy on command — for their refusal makes visible the machinery that everyone else has agreed not to see.",
+    "ex_zh": "没有什么比一个拒绝按命令快乐的公民更令权贵感到惊恐的了——因为他的拒绝使每个人都同意不去看见的那台机器变得可见。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "supine",
+    "pron": "/ˈsuːpaɪn/",
+    "def_en": "lying face upward; failing to act as a result of moral weakness or indolence; passive",
+    "def_zh": "仰卧的；懦弱的；被动消极的",
+    "quote_en": "The Deltas lay supine on the couches, their faces blank and trusting, while the recorded voice whispered its messages into the willing darkness of their sleeping minds.",
+    "quote_zh": "德尔塔们仰卧在躺椅上，面孔空白而信任，而录音的声音将其信息悄悄传入他们沉睡心灵中甘愿的黑暗。",
+    "ex_en": "A supine citizenry that asks only for comfort and safety will always get a government willing to supply both — at the price of everything else.",
+    "ex_zh": "一个只要求安慰和安全的被动消极的公民群体，总会得到一个愿意提供这两者的政府——代价是其他一切。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "irrefutable",
+    "pron": "/ɪˈrefjʊtəbəl/",
+    "def_en": "impossible to deny or disprove; undeniable; conclusively proven",
+    "def_zh": "无可辩驳的；不可否认的；确凿的",
+    "quote_en": "The Controller presented his argument with an irrefutable logic — and the Savage, who knew in his bones that something was wrong, could not find the words to say precisely why.",
+    "quote_zh": "控制者用无可辩驳的逻辑提出了他的论点——而野人，他骨子里知道某些事情是错误的，却无法找到确切的言词来表达为什么。",
+    "ex_en": "The most irrefutable tyranny is one that has redefined happiness so thoroughly that its subjects cannot conceive of any other version — and so cannot formulate the objection that would set them free.",
+    "ex_zh": "最无可辩驳的专制是那种彻底重新定义了幸福的专制，使其臣民无法构想任何其他版本——因此也无法提出能让他们获得自由的反对意见。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "indignation",
+    "pron": "/ˌɪndɪɡˈneɪʃən/",
+    "def_en": "anger or annoyance provoked by what is perceived as unfair treatment; righteous anger",
+    "def_zh": "愤慨；义愤；憎恶",
+    "quote_en": "His face was flushed, his eyes bright with ardour and indignation. Do you like being babies? Yes, babies. Mewling and puking. Don't you want to be free and men?",
+    "quote_zh": "他的脸涨得通红，眼中闪烁着热情与义愤。你们喜欢做婴儿吗？是的，婴儿。哭闹哕恶。你们不想要自由，不想做个真正的人吗？",
+    "ex_en": "Moral indignation is not anger for its own sake — it is the recognition that something specific has been violated, and that recognition is the first step toward repair.",
+    "ex_zh": "道德义愤不是为愤怒而愤怒——它是对某些具体事物被侵犯的认知，而这种认知是走向修复的第一步。",
+    "chapter": "Chapter 15"
+  },
+  {
+    "word": "beatific",
+    "pron": "/ˌbiːəˈtɪfɪk/",
+    "def_en": "feeling or expressing blissful happiness; blessed; saintly and radiant",
+    "def_zh": "极乐的；幸福的；天赐的；圣洁的",
+    "quote_en": "And yet the faces wore a beatific expression — the expression of perfect contentment, of completion, of the peace that passeth all understanding, administered twice a day in tablet form.",
+    "quote_zh": "然而那些面孔带着一种极乐的表情——完美满足的表情、圆满的表情、那种超越一切理解的平静的表情，每天以药片形式服用两次。",
+    "ex_en": "The beatific smile on the face of someone who has surrendered all their questions to an authority — religious or political — is indistinguishable, from a distance, from genuine peace.",
+    "ex_zh": "一个将所有问题都交给某种权威——宗教或政治——的人脸上那极乐的微笑，从远处看，与真正的平静别无二致。",
+    "chapter": "Chapter 15"
+  },
+  {
+    "word": "effusive",
+    "pron": "/ɪˈfjuːsɪv/",
+    "def_en": "expressing feelings of gratitude, pleasure, or approval in an unrestrained or excessive way; gushing",
+    "def_zh": "感情横溢的；热情洋溢的；过分表达情感的",
+    "quote_en": "He was being effusively congratulated on all sides. The Alpha-Plus young men surrounded him; the lovely girls were all smiling. And every smile was exactly the same — calculated, costless, and completely sincere.",
+    "quote_zh": "他受到四面八方过分热情的恭维。那些阿尔法加级的年轻人围绕着他；那些可爱的女孩都在微笑。而每一个微笑都完全相同——经过计算、毫无代价、完全真诚。",
+    "ex_en": "Effusive praise from a crowd that has been conditioned to applaud is worth less than silence from a single person who has chosen to withhold it.",
+    "ex_zh": "一群被训练成鼓掌的人们发出的热情赞美，价值还不及一个选择不给予赞美的人的沉默。",
+    "chapter": "Chapter 11"
+  },
+  {
+    "word": "epiphany",
+    "pron": "/ɪˈpɪfəni/",
+    "def_en": "a moment of sudden and great revelation or realization; a manifestation of a divine being",
+    "def_zh": "顿悟；突然的领悟；神灵显现",
+    "quote_en": "Then, all at once, the Savage felt an epiphany — the sudden, blinding certainty that what the World State called happiness was in fact a more elaborate and comfortable name for slavery.",
+    "quote_zh": "然后，突然之间，野人感到了顿悟——一种突然的、令人目眩的确信：世界国所称之为幸福的东西，实际上是奴役的一个更精心设计、更舒适的名称。",
+    "ex_en": "An epiphany is not always welcome — sometimes it arrives like a light switched on in a room where people have long preferred the dark, illuminating what they have spent years agreeing not to see.",
+    "ex_zh": "顿悟并不总是受欢迎的——有时它就像一盏灯在一个人们长期偏爱黑暗的房间里被打开，照亮了他们花费多年时间同意不去看见的东西。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "ignominious",
+    "pron": "/ˌɪɡnəˈmɪniəs/",
+    "def_en": "deserving or causing public disgrace or shame; humiliating; degrading",
+    "def_zh": "可耻的；丢脸的；耻辱的",
+    "quote_en": "I propose to dismiss him with ignominy from the post he has held in this Centre; I propose forthwith to apply for his transference to a Sub-centre of the lowest grade.",
+    "quote_zh": "我建议将他从他在本中心担任的职位上耻辱地开除；我建议立即申请将他调往最低级别的分中心。",
+    "ex_en": "For those who dare to think against the grain, ignominious punishment is often less frightening than the subtler punishment that precedes it: the slow withdrawal of all belonging.",
+    "ex_zh": "对于那些敢于逆流而思考的人来说，可耻的惩罚往往不如先于它的更微妙的惩罚那么令人恐惧：一切归属感的缓慢消失。",
+    "chapter": "Chapter 10"
+  },
+  {
+    "word": "utilitarian",
+    "pron": "/juːˌtɪlɪˈteəriən/",
+    "def_en": "designed to be useful and practical rather than attractive; relating to utilitarianism (the greatest happiness for the greatest number)",
+    "def_zh": "功利主义的；实用的；功利的",
+    "quote_en": "What's the point of truth, beauty, and knowledge if they make men unhappy? Happiness is more useful than truth. The World State's philosophy was ruthlessly utilitarian.",
+    "quote_zh": "如果真理、美丽和知识使人不幸福，它们又有什么意义呢？幸福比真理更有用。世界国的哲学是无情的功利主义。",
+    "ex_en": "A purely utilitarian society can calculate the greatest happiness of the greatest number and still miss the point entirely — because happiness, calculated, is no longer happiness at all.",
+    "ex_zh": "一个纯粹的功利主义社会可以计算出最多数人的最大幸福，但仍然完全错过了要点——因为经过计算的幸福，根本就不再是幸福了。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "oscillate",
+    "pron": "/ˈɒsɪleɪt/",
+    "def_en": "to move or swing back and forth in a regular rhythm; to waver between opposing ideas or emotions",
+    "def_zh": "摆动；振荡；在两种意见之间摇摆",
+    "quote_en": "Bernard's mood oscillated violently between confidence and despair — high one moment when the crowd cheered for the Savage, low the next when he saw how little of it was really about him.",
+    "quote_zh": "伯纳德的情绪在自信与绝望之间剧烈摇摆——当人群为野人欢呼时他暂时高涨，下一刻当他看到这其中有多少与他本人无关时，他又跌入谷底。",
+    "ex_en": "To oscillate endlessly between the desire for freedom and the comfort of conformity is perhaps the most human condition of all — and the one that every authoritarian system most perfectly exploits.",
+    "ex_zh": "在对自由的渴望和从众的舒适之间无休止地摇摆，也许是最人性化的处境——也是每一个威权体制最完美地加以利用的处境。",
+    "chapter": "Chapter 11"
+  },
+  {
+    "word": "hedonistic",
+    "pron": "/ˌhiːdəˈnɪstɪk/",
+    "def_en": "characterized by or given to the pursuit of pleasure and self-gratification as the highest good",
+    "def_zh": "享乐主义的；追求感官享乐的",
+    "quote_en": "Our civilization has chosen machinery and medicine and happiness — that hedonistic paradise of the conditioned and the contented, those final triumphs of science over nature.",
+    "quote_zh": "我们的文明选择了机械、医学和幸福——那个被条件训练的满足者的享乐主义天堂，那些科学对自然的最终胜利。",
+    "ex_en": "A purely hedonistic civilization is not the worst kind — it is the most comfortable one, which makes it the hardest kind to escape, because the cage is made of pleasure rather than pain.",
+    "ex_zh": "一个纯粹的享乐主义文明不是最糟糕的——它是最舒适的，这使它成为最难逃脱的，因为笼子是由快乐而非痛苦构成的。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "ubiquitous",
+    "pron": "/juːˈbɪkwɪtəs/",
+    "def_en": "present, appearing, or found everywhere; seemingly omnipresent",
+    "def_zh": "无处不在的；到处都是的；普遍存在的",
+    "quote_en": "Soma was ubiquitous as the air itself. You could not step outside without encountering it — offered, suggested, provided, the universal solvent of every inconvenient feeling.",
+    "quote_zh": "索麻像空气一样无处不在。你无法迈出一步而不遭遇它——被提供、被暗示、被提供，是每一种不便情感的万能溶剂。",
+    "ex_en": "When entertainment becomes ubiquitous enough, citizens stop asking why they are entertained — and that question, unanswered, is precisely the one the system most needs them not to ask.",
+    "ex_zh": "当娱乐变得足够无处不在时，公民们就停止追问他们为何被娱乐——而这个未被回答的问题，正是该系统最需要他们不去提出的。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "subversive",
+    "pron": "/səbˈvɜːsɪv/",
+    "def_en": "seeking or intended to undermine the power and authority of an established system or institution",
+    "def_zh": "颠覆性的；破坏性的；谋反的",
+    "quote_en": "Every discovery in pure science is potentially subversive; even science must sometimes be treated as a possible enemy. Yes, even science. Yes, we're cut off from truth. That's one of the penalties for living in a happy, stable society.",
+    "quote_zh": "纯科学中的每一项发现都具有潜在的颠覆性；甚至科学有时也必须被视为可能的敌人。是的，就连科学也不例外。是的，我们与真理隔绝了。这是生活在一个幸福稳定社会中的代价之一。",
+    "ex_en": "In a sufficiently controlled society, any authentic act of love, art, or independent thought becomes subversive — not because it is violent, but because it is real.",
+    "ex_zh": "在一个足够受控的社会里，任何真实的爱、艺术或独立思考的行为都会变得具有颠覆性——不是因为它是暴力的，而是因为它是真实的。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "languor",
+    "pron": "/ˈlæŋɡə/",
+    "def_en": "the state or feeling of being pleasantly lazy or exhausted; lassitude; a pleasing tiredness",
+    "def_zh": "倦怠；懒散；愉快的疲惫感",
+    "quote_en": "A warm and comfortable languor spread from the heated air. Lenina felt herself sinking into it, losing herself in the warmth, in the music, in the certainty that everything was good.",
+    "quote_zh": "一种温暖舒适的慵懒感从加热的空气中弥漫开来。莉宁娜感到自己正在沉浸其中，在温暖、在音乐、在一切都很好的确信中迷失自己。",
+    "ex_en": "The languor of a comfortable life is not laziness — it is the slow accumulation of days spent not quite choosing anything, until the capacity for choice quietly atrophies.",
+    "ex_zh": "舒适生活的慵懒不是懒惰——它是在几乎没有做过任何真正选择的日子中缓慢积累，直到做选择的能力悄然萎缩。",
+    "chapter": "Chapter 5"
+  },
+  {
+    "word": "flagellate",
+    "pron": "/ˈflædʒəleɪt/",
+    "def_en": "to whip or flog, especially as a form of religious discipline; to subject to harsh criticism",
+    "def_zh": "鞭打；鞭笞；（宗教仪式中）苦行鞭打",
+    "quote_en": "The Savage flagellated himself — not for pleasure, not as soma replaces misery, but because suffering was the only thing left to him that was entirely his own, unregimented, unmanaged, free.",
+    "quote_zh": "野人鞭打自己——不是为了快乐，不是像索麻那样替代痛苦，而是因为苦难是他剩下的唯一完全属于他自己的东西，不受管制，不受管理，自由的。",
+    "ex_en": "To flagellate oneself in a world that has abolished suffering may seem barbaric — but it is the last desperate assertion that one's pain belongs to oneself, and not to the State.",
+    "ex_zh": "在一个已经废除痛苦的世界里鞭打自己可能看起来野蛮——但这是最后一种绝望的主张：一个人的痛苦属于他自己，而不属于国家。",
+    "chapter": "Chapter 18"
+  },
+  {
+    "word": "stoic",
+    "pron": "/ˈstəʊɪk/",
+    "def_en": "enduring pain and hardship without showing feelings or complaint; relating to the ancient philosophy of Stoicism",
+    "def_zh": "斯多葛的；坚忍的；面对痛苦不动声色的",
+    "quote_en": "Helmholtz Watson, for all his apparent stoic endurance of society's dullness, was in fact burning — a slow, controlled fire of perception that had nowhere to go and nothing to consume.",
+    "quote_zh": "赫姆霍兹·沃森，尽管对社会的乏味表现出明显的斯多葛式忍耐，实际上正在燃烧——一种缓慢、受控的感知之火，无处可去，也没有什么可以燃烧。",
+    "ex_en": "True stoic endurance is not the absence of feeling but its mastery — and there is a crucial difference between the person who endures suffering voluntarily and the one who has been conditioned not to feel it.",
+    "ex_zh": "真正的斯多葛式坚忍不是没有感受，而是对感受的掌控——而自愿忍受苦难的人与被训练成不感受苦难的人之间，有着至关重要的区别。",
+    "chapter": "Chapter 12"
+  },
+  {
+    "word": "stultifying",
+    "pron": "/ˈstʌltɪfaɪɪŋ/",
+    "def_en": "making someone or something appear foolish or absurd; causing stunted development; deadeningly dull",
+    "def_zh": "使显得愚蠢的；压抑的；令人窒息的",
+    "quote_en": "That stultifying sense of sameness — the same words, the same reactions, the same predetermined responses — was what drove Helmholtz mad. Not the horror of the place, but its perfect, airless ordinariness.",
+    "quote_zh": "那种令人窒息的雷同感——相同的话语、相同的反应、相同的预先设定的回应——正是使赫姆霍兹抓狂的原因。不是这地方的恐怖，而是它完美的、无空气的普通。",
+    "ex_en": "A stultifying education is one that answers every question before it is asked — for the student who has never had the experience of not knowing is the student who has never had the experience of learning.",
+    "ex_zh": "一种令人窒息的教育是在问题被提出之前就回答每一个问题的教育——因为从未有过不知道的体验的学生，是从未有过学习体验的学生。",
+    "chapter": "Chapter 12"
+  },
+  {
+    "word": "disconsolate",
+    "pron": "/dɪsˈkɒnsələt/",
+    "def_en": "very unhappy and unable to be comforted; deeply sad and hopeless",
+    "def_zh": "忧郁的；无法安慰的；郁郁寡欢的",
+    "quote_en": "He was disconsolate. And what made it worse was his awareness that this disconsolation — this inability to simply be happy like everyone else — was itself a kind of failure.",
+    "quote_zh": "他郁郁寡欢。使情况更糟的是，他意识到这种抑郁——这种无法像其他人一样简单地快乐——本身就是一种失败。",
+    "ex_en": "There is a particular anguish in being disconsolate in a world that insists happiness is available to everyone — for you are not only sad, you are also, in some official sense, wrong.",
+    "ex_zh": "在一个坚持认为幸福对所有人都唾手可得的世界里感到忧郁，有一种特殊的痛苦——因为你不仅悲伤，而且在某种官方意义上，你还是错误的。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "deprecating",
+    "pron": "/ˈdeprəkeɪtɪŋ/",
+    "def_en": "expressing disapproval; belittling; modestly critical of oneself or others",
+    "def_zh": "反对的；贬低的；自我贬低的",
+    "quote_en": "He spoke of it with a deprecating little laugh. I know, I know. It's stupid. One ought to be ashamed of wanting more. And still, somehow, the wanting persisted.",
+    "quote_zh": "他带着一声自我贬低的轻笑说到这件事。我知道，我知道。这很愚蠢。一个人应该对想要更多感到羞耻。然而，不知为何，这种渴望仍然持续。",
+    "ex_en": "Self-deprecating humor is sometimes a clever disguise for genuine longing — the person who laughs at their own desires has not abandoned them, only learned to speak of them in code.",
+    "ex_zh": "自我嘲讽的幽默有时是真实渴望的聪明伪装——那个嘲笑自己欲望的人并没有放弃它们，只是学会了用密语谈论它们。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "laconic",
+    "pron": "/ləˈkɒnɪk/",
+    "def_en": "using very few words; brief and concise to the point of seeming rude or mysterious",
+    "def_zh": "简洁的；简短的；惜字如金的",
+    "quote_en": "The Savage's reply was laconic. What you need, he said, is something with tears. The Controller raised an eyebrow.",
+    "quote_zh": "野人的回答简洁扼要。你所需要的，他说，是某种有眼泪的东西。控制者扬起了一道眉毛。",
+    "ex_en": "In a world flooded with words, the laconic statement — the thought expressed in its simplest possible form — carries a weight that no elaborate argument can equal.",
+    "ex_zh": "在一个被文字淹没的世界里，简洁的陈述——以最简单的形式表达的思想——承载着任何精心论证都无法企及的分量。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "puerile",
+    "pron": "/ˈpjʊəraɪl/",
+    "def_en": "childishly silly; trivial; immature",
+    "def_zh": "幼稚的；孩子气的；愚蠢可笑的",
+    "quote_en": "He found their pleasures puerile and incomprehensible — the Feelies, the scent organ, the synthetic music — and yet he could see that they were, within their own terms, genuinely enjoyed.",
+    "quote_zh": "他发现他们的娱乐活动幼稚而难以理解——感官电影、气味风琴、合成音乐——然而他可以看到，在他们自己的框架内，这些确实是被真诚享受的。",
+    "ex_en": "What appears puerile from the outside may be, from the inside, a coping mechanism of great sophistication — and judging other people's pleasures is the least sophisticated response of all.",
+    "ex_zh": "从外部看起来幼稚的东西，从内部看可能是一种高度精密的应对机制——而评判他人的快乐是所有回应中最不成熟的。",
+    "chapter": "Chapter 11"
+  },
+  {
+    "word": "obdurate",
+    "pron": "/ˈɒbdjʊrɪt/",
+    "def_en": "stubbornly refusing to change one's opinion or course of action; hardened against moral persuasion",
+    "def_zh": "顽固的；执拗不化的；铁石心肠的",
+    "quote_en": "The Savage remained obdurate. A gramme is always better than a damn, the voice continued. But the Savage refused. He wanted suffering, or at least the possibility of it.",
+    "quote_zh": "野人保持顽固。一片索麻总好过一声诅咒，那声音继续道。但野人拒绝了。他想要痛苦，或者至少是痛苦的可能性。",
+    "ex_en": "To be obdurate in one's pursuit of truth, even at great personal cost, is not stubbornness — it is the recognition that some principles, once compromised, can never be wholly recovered.",
+    "ex_zh": "在追求真理的道路上保持执著，即使付出巨大的个人代价，也不是固执——而是认识到某些原则一旦被妥协，就永远无法完全恢复。",
+    "chapter": "Chapter 15"
+  },
+  {
+    "word": "revulsion",
+    "pron": "/rɪˈvʌlʃən/",
+    "def_en": "a sense of disgust and loathing; a sudden violent change of feeling",
+    "def_zh": "厌恶；反感；强烈的嫌恶",
+    "quote_en": "A revulsion of feeling that seemed to come from deep within him — not from his mind but from some older, visceral place — made the Savage step back from the offered pleasures of the World State.",
+    "quote_zh": "一种似乎来自他内心深处的厌恶感——不是来自他的头脑，而是来自某个更古老、更本能的地方——使野人退后一步，拒绝了世界国提供的种种享乐。",
+    "ex_en": "Sometimes revulsion is not a failure of sophistication but its highest expression — the gut's refusal to be argued out of its knowledge that something is fundamentally wrong.",
+    "ex_zh": "有时，厌恶并非缺乏成熟，而是成熟的最高表达——内心拒绝被说服，拒绝放弃对某些事情根本上有问题的认知。",
+    "chapter": "Chapter 11"
+  },
+  {
+    "word": "compunction",
+    "pron": "/kəmˈpʌŋkʃən/",
+    "def_en": "a feeling of guilt or moral scruple that follows doing something bad; remorse",
+    "def_zh": "内疚；悔恨；良心不安",
+    "quote_en": "She had done it without any compunction. After all, everyone belongs to everyone else. What could possibly be wrong with it?",
+    "quote_zh": "她做这件事没有任何内疚。毕竟，每个人都属于其他所有人。这有什么可能是错的呢？",
+    "ex_en": "A society that has successfully abolished compunction has not freed its citizens from guilt — it has merely reconfigured what guilt attaches to, replacing natural shame with engineered ones.",
+    "ex_zh": "一个成功废除内疚的社会并没有将其公民从罪恶感中解放出来——它只是重新配置了内疚所附着的对象，用人为设计的羞耻感取代了自然产生的羞耻感。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "replete",
+    "pron": "/rɪˈpliːt/",
+    "def_en": "filled or well-supplied with something; sated with food; abundantly supplied",
+    "def_zh": "充满的；饱足的；供应充裕的",
+    "quote_en": "The world was replete with pleasures — artificial pleasures, designed pleasures, pleasures available at every hour — and yet something in the Savage cried out for the one kind of pleasure that the designers had forgotten: the pleasure of earning.",
+    "quote_zh": "世界充满了快乐——人工的快乐、经过设计的快乐、每时每刻都可获得的快乐——然而野人内心某处呼喊着对一种设计者忘记的快乐的渴望：获得快乐的快乐。",
+    "ex_en": "A life replete with comfort but empty of struggle is not a full life — it is a well-stocked storage room that has somehow been mistaken for a home.",
+    "ex_zh": "一种充满舒适但缺乏挣扎的生活不是充实的生活——它是一个被某种方式误认为是家的、库存充足的储藏室。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "tremulous",
+    "pron": "/ˈtremjʊləs/",
+    "def_en": "shaking or quivering slightly; timid; easily made to quiver",
+    "def_zh": "颤抖的；战栗的；胆小的",
+    "quote_en": "There was a tremulous quality to his happiness — always a sense that it might be taken away, that the very pleasure of it depended on the knowledge that it could end.",
+    "quote_zh": "他的幸福具有一种颤抖的品质——总有一种它可能被夺走的感觉，这种幸福的快乐本身取决于知道它可以结束的认知。",
+    "ex_en": "Tremulous hope — the kind that knows it might be wrong, that holds its breath waiting to be disappointed — is more honest than the confident hope of those who have never seriously considered failure.",
+    "ex_zh": "颤抖的希望——那种知道自己可能是错误的、屏住呼吸等待失望的希望——比那些从未认真考虑过失败的人的自信希望更为诚实。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "assiduously",
+    "pron": "/əˈsɪdjʊəsli/",
+    "def_en": "with great care and persistence; diligently; showing constant and careful attention",
+    "def_zh": "刻苦勤勉地；孜孜不倦地；专心致志地",
+    "quote_en": "He had worked assiduously at being unhappy. It was a full-time occupation — the maintenance of a different consciousness in a world that had eliminated the conditions for it.",
+    "quote_zh": "他孜孜不倦地致力于不快乐。这是一份全职工作——在一个已经消除了不同意识存在条件的世界中维持这种意识。",
+    "ex_en": "The person who works assiduously at improving themselves in a society that prefers its citizens comfortable and static is both admirable and, in their own way, deeply political.",
+    "ex_zh": "在一个更希望公民安于现状、保持舒适的社会里，孜孜不倦地致力于自我提升的人既令人钦佩，又在他们自己的方式上深刻地具有政治意义。",
+    "chapter": "Chapter 4"
+  },
+  {
+    "word": "complacent",
+    "pron": "/kəmˈpleɪsənt/",
+    "def_en": "showing smug or uncritical satisfaction with oneself or one's achievements; self-satisfied",
+    "def_zh": "自满的；志得意满的；沾沾自喜的",
+    "quote_en": "Happy, carefree, and yet somehow empty — the complacent faces of the World State's citizens reflected not contentment but its precise simulation.",
+    "quote_zh": "快乐、无忧无虑，但不知为何又空洞——世界国公民那自满的面孔反映的不是满足，而是满足的精确模拟。",
+    "ex_en": "The complacent person asks: why change anything when everything is fine? But what appears fine is often only that — appearance — and the question that complacency is designed to prevent us from asking is: fine for whom?",
+    "ex_zh": "自满的人会问：当一切都很好时，为什么要改变任何事情？但看起来很好的往往只是——外表——而自满被设计来阻止我们提出的问题是：对谁来说很好？",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "odious",
+    "pron": "/ˈəʊdiəs/",
+    "def_en": "extremely unpleasant; repulsive; inspiring hatred or disgust",
+    "def_zh": "可憎的；令人厌恶的；令人憎恨的",
+    "quote_en": "Shakespeare was odious to the Controllers not because it was incomprehensible, but because, having been comprehended, it produced a yearning that the World State had no capacity to satisfy.",
+    "quote_zh": "莎士比亚令控制者感到可憎，不是因为它难以理解，而是因为，在被理解之后，它产生了一种世界国无力满足的渴望。",
+    "ex_en": "What a society finds odious tells us more about that society's fears than about the thing it condemns — for we only truly hate what we secretly suspect might be right.",
+    "ex_zh": "一个社会认为可憎的东西告诉我们的关于那个社会的恐惧，比它谴责的事物本身更多——因为我们只真正憎恨那些我们暗暗怀疑可能是正确的东西。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "rapturous",
+    "pron": "/ˈræptʃərəs/",
+    "def_en": "feeling or expressing great pleasure or enthusiasm; characterized by ecstasy",
+    "def_zh": "狂喜的；入迷的；欣喜若狂的",
+    "quote_en": "The rapturous reception that greeted the Savage everywhere was not admiration, he gradually realized — it was entertainment. He was not a person to them. He was a spectacle.",
+    "quote_zh": "到处迎接野人的狂热接待，他逐渐意识到，不是崇拜——而是娱乐。他对他们来说不是一个人。他是一场表演。",
+    "ex_en": "A rapturous audience that understands nothing of what it is cheering is not celebrating the performance — it is celebrating its own capacity for enthusiasm, which is a different thing entirely.",
+    "ex_zh": "一个不理解自己正在为何欢呼的狂热观众并不是在庆祝表演——而是在庆祝自己的热情能力，这是完全不同的事情。",
+    "chapter": "Chapter 11"
+  },
+  {
+    "word": "insatiable",
+    "pron": "/ɪnˈseɪʃiəbl/",
+    "def_en": "impossible to satisfy; having an unquenchable desire for something",
+    "def_zh": "无法满足的；贪得无厌的；不知足的",
+    "quote_en": "There was something insatiable about the human animal — even when every physical need had been met, even when happiness had been chemically guaranteed, something deeper and less easily named continued to hunger.",
+    "quote_zh": "人类这种动物有某种无法满足的特质——即使每一种生理需求都已得到满足，即使幸福已被化学方式保证，某种更深层、更难以命名的东西仍然继续饥渴。",
+    "ex_en": "The insatiable hunger of the human mind for meaning — not pleasure, not comfort, but meaning — is the one appetite that no State has ever found a way to fill, only to suppress.",
+    "ex_zh": "人类心灵对意义的无法满足的饥渴——不是快乐，不是舒适，而是意义——是任何国家从未找到方法填满的唯一渴望，只能压制。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "ephemeral",
+    "pron": "/ɪˈfemərəl/",
+    "def_en": "lasting for a very short time; transitory; short-lived",
+    "def_zh": "短暂的；转瞬即逝的；朝生暮死的",
+    "quote_en": "Love, like art, was an ephemeral thing in the World State — not because it was forbidden, but because anything that encouraged lasting attachment was actively discouraged as a threat to stability.",
+    "quote_zh": "在世界国，爱情就像艺术一样是短暂的——不是因为它被禁止，而是因为任何鼓励持久依恋的事物都作为对稳定的威胁而被主动劝阻。",
+    "ex_en": "The ephemeral pleasures of a comfortable life are not valueless — but the person who lives only for them will one day find themselves sitting in the ruins of a life they never quite got around to building.",
+    "ex_zh": "舒适生活中短暂的快乐并非没有价值——但只为这些而活的人有一天会发现自己坐在一个他们从未真正开始建造的生命的废墟中。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "mordant",
+    "pron": "/ˈmɔːdnt/",
+    "def_en": "having a sharp or critical quality; bitingly sarcastic; (in dyeing) a substance used to fix dye",
+    "def_zh": "辛辣的；尖刻的；讽刺犀利的",
+    "quote_en": "Helmholtz had a mordant gift for language — he could feel it in himself, this pressing weight of unexpressed things, this surplus of perception that the world he lived in had no vessel for.",
+    "quote_zh": "赫姆霍兹有一种对语言的辛辣天赋——他可以在自己身上感受到这种压迫性的、未被表达之物的重量，这种他所生活的世界没有容器承载的多余感知。",
+    "ex_en": "A mordant wit is not merely a defense mechanism — it is the intelligence of someone who perceives the gap between what is said and what is true, and has decided to make that gap audible.",
+    "ex_zh": "尖刻的机智不仅仅是一种防御机制——它是那种能感知所说之事与真实之事之间差距的人的智慧，他们决定让那个差距变得可听见。",
+    "chapter": "Chapter 12"
+  },
+  {
+    "word": "stupefied",
+    "pron": "/ˈstjuːpɪfaɪd/",
+    "def_en": "made unable to think or feel properly; astonished; made dull by shock or a narcotic",
+    "def_zh": "被搞得晕头转向的；惊呆的；被麻醉的",
+    "quote_en": "Stupefied by soma, and exhausted by a long-drawn frenzy of sensuality, the Savage lay sleeping in the heather. The reporters arrived before dawn.",
+    "quote_zh": "被索麻麻痹，被漫长的感官狂热耗尽，野人躺在石楠花丛中睡着了。记者们在黎明前就赶到了。",
+    "ex_en": "The stupefied mind that has surrendered its discomfort to the nearest available pleasure has not found peace — it has only delayed the reckoning, which grows more terrible with each postponement.",
+    "ex_zh": "已将不适屈服于最近可得的快乐的麻木心灵并没有找到平静——它只是推迟了清算，而每次推迟都使清算变得更加可怕。",
+    "chapter": "Chapter 18"
+  },
+  {
+    "word": "recoil",
+    "pron": "/rɪˈkɔɪl/",
+    "def_en": "to spring back suddenly as a result of force or revulsion; to feel strong fear or disgust at the thought of something",
+    "def_zh": "退缩；畏缩；（枪械）后坐",
+    "quote_en": "He recoiled from the blank, beatific faces of the crowds, from the smell of ambergris and synthetic music, from the whole smooth machinery of a world without passion or purpose.",
+    "quote_zh": "他从人群那空白而极乐的面孔、从龙涎香和合成音乐的气味、从整个没有激情或目的的世界那平滑的机器中退缩。",
+    "ex_en": "The instinctive recoil from cruelty, from injustice, from the mechanical reduction of persons to objects — this is not weakness but wisdom, the body's knowledge preceding the mind's articulation.",
+    "ex_zh": "对残忍、对不公正、对将人机械地简化为物体的本能退缩——这不是软弱而是智慧，是身体在心灵表达之前的知晓。",
+    "chapter": "Chapter 14"
+  },
+  {
+    "word": "plenitude",
+    "pron": "/ˈplenɪtjuːd/",
+    "def_en": "an abundance; a full supply; completeness",
+    "def_zh": "充裕；大量；完整",
+    "quote_en": "In a world of plenitude, where every physical desire was promptly and completely met, the one genuine scarcity was the very thing that desire required to have meaning: the possibility of going without.",
+    "quote_zh": "在一个充裕的世界里，每一种生理渴望都被迅速而完全地满足，真正的稀缺是欲望获得意义所需要的东西：匮乏的可能性。",
+    "ex_en": "True plenitude is not the abundance of things but the richness of experience — and experience, to be rich, must include difficulty, loss, and the knowledge that not everything can be had.",
+    "ex_zh": "真正的充裕不是事物的丰富，而是体验的丰富——而体验要想丰富，必须包括困难、失去，以及并非一切都可以得到的认知。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "inviolable",
+    "pron": "/ɪnˈvaɪələbəl/",
+    "def_en": "never to be broken, infringed, or dishonored; sacred and permanent",
+    "def_zh": "不可侵犯的；神圣的；不能违背的",
+    "quote_en": "There are some things, John said, that are inviolable. Not because they are officially protected, but because they belong to the essential nature of what it means to be a person.",
+    "quote_zh": "约翰说，有些事情是不可侵犯的。不是因为它们受到官方保护，而是因为它们属于作为一个人的意义的本质。",
+    "ex_en": "The concept of an inviolable human dignity — one that exists prior to any State's recognition of it — is not a legal argument but a moral one, and it is precisely the kind of argument that no sufficiently confident totalitarian system can afford to ignore.",
+    "ex_zh": "不可侵犯的人类尊严的概念——那种先于任何国家对其承认而存在的尊严——不是一个法律论点而是一个道德论点，而这正是任何足够自信的极权体制都无法承担忽视的那种论点。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "derisive",
+    "pron": "/dɪˈraɪsɪv/",
+    "def_en": "expressing contempt or ridicule; mocking; scornful",
+    "def_zh": "嘲弄的；嘲笑的；轻蔑的",
+    "quote_en": "The derisive laughter of the crowd was more than mockery — it was the sound of a society protecting itself against the one thing it could not afford: the contagion of an example.",
+    "quote_zh": "人群那嘲弄的笑声不仅仅是嘲笑——那是一个社会保护自己不受其无力承受之物的声音：榜样的传染。",
+    "ex_en": "Derisive contempt for the nonconformist is not really contempt for the person but for the possibility they represent — the unnerving suggestion that there might be another way.",
+    "ex_zh": "对不从众者的嘲弄蔑视并不真的是对这个人的蔑视，而是对他们所代表的可能性的蔑视——那种令人不安的暗示：也许还有另一种方式。",
+    "chapter": "Chapter 15"
+  },
+  {
+    "word": "acquiesce",
+    "pron": "/ˌækwiˈes/",
+    "def_en": "to accept something reluctantly but without protest; to comply without objecting",
+    "def_zh": "默许；勉强接受；默然同意",
+    "quote_en": "She acquiesced, as she always acquiesced to everything — not because she agreed, but because the emotional cost of disagreement was, in the World State, deliberately made greater than the cost of compliance.",
+    "quote_zh": "她默许了，就像她对一切事物总是默许的那样——不是因为她同意，而是因为在世界国，不同意的情感代价被故意设计得比服从的代价更高。",
+    "ex_en": "To acquiesce to a small injustice, telling oneself it is pragmatic, is to discover later that pragmatism had no lower limit — that the habit of compliance, once established, is almost impossible to break.",
+    "ex_zh": "对一小不公正的默许，告诉自己这是务实的，是为了日后发现务实没有下限——服从的习惯一旦建立，几乎不可能打破。",
+    "chapter": "Chapter 6"
+  },
+  {
+    "word": "equanimity",
+    "pron": "/ˌiːkwəˈnɪmɪti/",
+    "def_en": "calmness and composure, especially in a difficult situation; mental calmness",
+    "def_zh": "平静；镇定；沉着",
+    "quote_en": "The Controller regarded his two prisoners with equanimity. He had seen a thousand Bernards, a hundred Johns. He knew how the story would end.",
+    "quote_zh": "控制者以平静的态度看着他的两个囚犯。他见过一千个伯纳德，见过一百个约翰。他知道故事将如何结束。",
+    "ex_en": "Genuine equanimity — the kind that arises from having faced the worst and found it survivable — is very different from the false calm of someone who has simply been conditioned not to notice when things are wrong.",
+    "ex_zh": "真正的平静——那种来自面对最坏情况并发现它是可以承受的平静——与那种仅仅因为被训练成不注意事情何时出错而产生的虚假平静大为不同。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "temerity",
+    "pron": "/tɪˈmerɪti/",
+    "def_en": "excessive confidence or boldness; audacity; reckless disregard of danger or opposition",
+    "def_zh": "鲁莽；大胆妄为；冒失",
+    "quote_en": "No one had the temerity to challenge Mustapha Mond. No one had, perhaps, the vocabulary for it. The conditioning had seen to that.",
+    "quote_zh": "没有人有胆量挑战穆斯塔法·蒙德。也许没有人有这样做所需的词汇。条件训练已经处理了这一点。",
+    "ex_en": "Temerity — the courage that does not calculate the odds before it acts — is sometimes what separates the person who changes history from the one who merely witnesses it.",
+    "ex_zh": "鲁莽——那种在行动前不计算胜算的勇气——有时正是将改变历史的人与仅仅见证历史的人区分开来的东西。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "insidious",
+    "pron": "/ɪnˈsɪdiəs/",
+    "def_en": "proceeding in a gradual, subtle way but with harmful effects; treacherous; not easily noticed",
+    "def_zh": "潜伏的；阴险的；暗中为害的",
+    "quote_en": "The insidious thing about the World State was not its violence — it had almost none. It was its kindness. The kindness of a cage whose bars are made of comfort.",
+    "quote_zh": "世界国阴险的地方不是它的暴力——它几乎没有暴力。而是它的善意。那种用舒适制成栏杆的笼子的善意。",
+    "ex_en": "The most insidious form of control is not that which announces itself with guns and chains but that which arrives as a gift, wearing the face of convenience, pleasure, and care.",
+    "ex_zh": "最阴险的控制形式不是那种带着枪支和锁链宣告自己到来的，而是那种作为礼物到来、带着便利、快乐和关怀面孔的形式。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "catharsis",
+    "pron": "/kəˈθɑːsɪs/",
+    "def_en": "the process of releasing and thereby providing relief from strong or repressed emotions; purification through art",
+    "def_zh": "宣泄；净化；情感的释放",
+    "quote_en": "That was what the Savage wanted from tragedy — not the resolution, but the catharsis; not the comfort of an answer, but the dignity of a question held open until the very end.",
+    "quote_zh": "这就是野人从悲剧中想要的——不是解决，而是宣泄；不是答案的安慰，而是一个问题被保持开放直到最后的尊严。",
+    "ex_en": "Great literature offers catharsis not by resolving our pain but by making it universal — by showing us that what we suffer alone, in silence, has been suffered by everyone, in every age, and somehow survived.",
+    "ex_zh": "伟大的文学不是通过解决我们的痛苦来提供宣泄，而是通过使痛苦具有普遍性——向我们展示我们独自默默承受的东西，已被每个人、在每个时代承受过，并以某种方式存活了下来。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "transcend",
+    "pron": "/trænˈsend/",
+    "def_en": "to go beyond the limits of ordinary experience; to surpass; to excel beyond normal human ability",
+    "def_zh": "超越；超出；凌驾于……之上",
+    "quote_en": "The Savage wanted something that transcended the merely pleasant — something that required effort, that might fail, that could not be guaranteed, that depended entirely on what he was willing to put into it.",
+    "quote_zh": "野人想要某种超越单纯愉快的东西——某种需要努力、可能失败、无法保证、完全取决于他愿意为之付出什么的东西。",
+    "ex_en": "To transcend one's circumstances is not the same as escaping them — it is the harder act of carrying them forward, transformed by understanding into something that neither defeats you nor defines you completely.",
+    "ex_zh": "超越自己的处境与逃离它不同——这是更难的行为：带着它们向前，通过理解将其转化为既不击败你也不完全定义你的东西。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "inure",
+    "pron": "/ɪˈnjʊə/",
+    "def_en": "to accustom someone to something unpleasant; to habituate through continued use or exposure",
+    "def_zh": "使习惯于；使麻木；逐渐适应不愉快的事物",
+    "quote_en": "Conditioning had inured them to every kind of discomfort. The very capacity for discomfort had been conditioned away — leaving only the thin, pleasant hum of a life perfectly engineered.",
+    "quote_zh": "条件训练使他们对各种不适习以为常。对不适的感受能力本身已被条件训练消除——只留下一种经过完美设计的生活的轻微、愉快的嗡嗡声。",
+    "ex_en": "To be inured to injustice is not the same as having overcome it — it is the gradual disappearance of the imagination required to recognize it, which is a much more complete form of defeat.",
+    "ex_zh": "对不公正习以为常与克服不公正不同——这是识别不公正所需想象力的逐渐消失，这是一种更彻底的失败形式。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "forlorn",
+    "pron": "/fəˈlɔːn/",
+    "def_en": "pitifully sad and abandoned; nearly hopeless; desolate",
+    "def_zh": "孤苦伶仃的；绝望的；凄凉的",
+    "quote_en": "John the Savage looked more forlorn than dangerous — a man who had arrived in the future only to find it had no room for what he brought: the past, the pain, the terrible human fullness.",
+    "quote_zh": "野人约翰看起来更多是孤苦伶仃而非危险——一个抵达未来却发现未来没有空间容纳他所带来的东西的人：过去、痛苦、可怕的人类丰满。",
+    "ex_en": "Forlorn is a word that describes not just sadness but a particular kind — the sadness of someone who had hopes and watched them dissolve, not in catastrophe but in the slow, ordinary work of time.",
+    "ex_zh": "孤苦伶仃这个词描述的不仅仅是悲伤，而是一种特别的悲伤——那个曾经有希望、看着希望消散的人的悲伤，不是在灾难中消散，而是在时间缓慢、普通的工作中消散。",
+    "chapter": "Chapter 8"
+  },
+  {
+    "word": "torpor",
+    "pron": "/ˈtɔːpə/",
+    "def_en": "a state of physical or mental inactivity; lethargy; the temporary inactivity of hibernating animals",
+    "def_zh": "麻木；迟钝；懒散；（动物的）冬眠昏睡状态",
+    "quote_en": "The torpor of the soma holiday was indistinguishable, from the outside, from a deep and genuine peace. Only from the inside could you tell the difference — and inside was exactly where the conditioning directed you not to look.",
+    "quote_zh": "索麻假日的麻木从外部看与深沉而真实的平静无法区分。只有从内部才能分辨出区别——而内部正是条件训练引导你不去观察的地方。",
+    "ex_en": "The torpor of a civilization that has solved its material problems but abandoned its spiritual ones is more dangerous than active misery — because it is comfortable enough to be mistaken for progress.",
+    "ex_zh": "一个解决了物质问题但放弃了精神问题的文明的麻木，比主动的痛苦更危险——因为它足够舒适，以至于被误认为是进步。",
+    "chapter": "Chapter 5"
+  },
+  {
+    "word": "impotent",
+    "pron": "/ˈɪmpətənt/",
+    "def_en": "unable to take effective action; helpless; lacking power or strength; (medically) unable to achieve sexual intercourse",
+    "def_zh": "无能为力的；无力的；软弱的",
+    "quote_en": "Helmholtz felt impotent in the face of it — all that power of language, and no language for the most important thing; all that training in expression, and the most essential truth still locked away, wordless.",
+    "quote_zh": "赫姆霍兹在这面前感到无力——所有那些语言的力量，却没有最重要事物的语言；所有那些表达训练，而最基本的真理仍然被锁住，无以言表。",
+    "ex_en": "There is a particular anguish in being impotent at the precise moment when action is needed — in having all the passion and none of the power, all the words and no audience to hear them.",
+    "ex_zh": "在恰恰需要行动的时刻感到无力，有一种特别的痛苦——拥有所有的激情却没有力量，拥有所有的话语却没有听众。",
+    "chapter": "Chapter 12"
+  },
+  {
+    "word": "penitence",
+    "pron": "/ˈpenɪtəns/",
+    "def_en": "the feeling of shame and regret for wrongdoing; repentance",
+    "def_zh": "悔罪；忏悔；悔恨",
+    "quote_en": "The Savage's self-flagellation was a kind of penitence — but for what sin, exactly, no one could be certain, not even the Savage himself. Perhaps for the sin of having been born into the wrong world.",
+    "quote_zh": "野人的自我鞭打是一种忏悔——但究竟为了什么罪，没有人能确定，甚至野人自己也不能。也许是为了生在一个错误的世界的罪。",
+    "ex_en": "Genuine penitence does not merely regret the harm done — it engages with the question of how a person capable of that harm came to exist, which is a far more demanding and transformative inquiry.",
+    "ex_zh": "真正的悔罪不仅仅是为造成的伤害感到遗憾——它还探讨这样一个问题：一个能造成这种伤害的人是如何形成的，这是一个要求更高、更具转变意义的追问。",
+    "chapter": "Chapter 18"
+  },
+  {
+    "word": "indoctrinate",
+    "pron": "/ɪnˈdɒktrɪneɪt/",
+    "def_en": "to teach a person or group to accept a set of beliefs uncritically; to instill by repetition",
+    "def_zh": "灌输；强行教化；洗脑",
+    "quote_en": "They had been indoctrinated since birth — but the word itself was too simple, too crude for what had really been done to them. It wasn't that they believed the wrong things; it was that they could not quite conceive of believing differently.",
+    "quote_zh": "他们从出生起就被灌输——但这个词本身对于真正对他们所做之事来说太简单、太粗糙了。不是说他们相信错误的事情；而是他们几乎无法设想以不同的方式去相信。",
+    "ex_en": "To indoctrinate a child is not merely to fill them with incorrect information — it is to damage the mechanism by which incorrect information can be recognized and corrected, which is a far more lasting injury.",
+    "ex_zh": "向一个孩子灌输思想不仅仅是用错误的信息填满他们——而是损害识别和纠正错误信息的机制，这是一种持续时间更长的伤害。",
+    "chapter": "Chapter 2"
+  },
+  {
+    "word": "desolation",
+    "pron": "/ˌdesəˈleɪʃən/",
+    "def_en": "a state of complete emptiness or destruction; misery; hopeless grief; a bleak and desolate landscape",
+    "def_zh": "荒凉；孤寂；悲哀；满目疮痍",
+    "quote_en": "The desolation of the Reservation struck him harder the second time — not the physical desolation of poverty and dust, but the spiritual desolation of a place where belief remained and hope had not yet been taken away.",
+    "quote_zh": "保留地的荒凉第二次更强烈地打动了他——不是贫困和尘土带来的物质荒凉，而是一个信仰仍然存在、希望尚未被夺走的地方的精神荒凉。",
+    "ex_en": "The desolation of a person who has been cut off from the things that gave life meaning — from beauty, from love, from purpose — is not visible in their face if the conditioning is thorough enough, but it echoes in their silences.",
+    "ex_zh": "一个被切断了赋予生活意义的事物——美丽、爱情、目标——的人的荒凉感，如果条件训练够彻底，在他们的脸上是看不出来的，但它在他们的沉默中回响。",
+    "chapter": "Chapter 7"
+  },
+  {
+    "word": "precipitate",
+    "pron": "/prɪˈsɪpɪteɪt/",
+    "def_en": "to cause an undesirable event to happen suddenly or prematurely; hasty and rash; (chemistry) a substance deposited from a solution",
+    "def_zh": "使突然发生；仓促的；冒失的；（化学）沉淀",
+    "quote_en": "He did not want to precipitate a crisis, but the crisis was already there, already happening, already washing against the smooth white walls of the World State from a hundred directions simultaneously.",
+    "quote_zh": "他不想仓促引发危机，但危机已经在那里了，已经在发生，已经从一百个方向同时冲击着世界国光滑的白色墙壁。",
+    "ex_en": "The act of speaking an inconvenient truth may precipitate consequences its speaker cannot control — but the alternative, permanent silence, precipitates a different and slower catastrophe.",
+    "ex_zh": "说出一个令人不便的真相可能会仓促引发其说话者无法控制的后果——但另一种选择，永久的沉默，会引发一种不同而更缓慢的灾难。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "impunity",
+    "pron": "/ɪmˈpjuːnɪti/",
+    "def_en": "exemption from punishment or freedom from the injurious consequences of an action",
+    "def_zh": "不受惩罚；免于处分；不受任何后果",
+    "quote_en": "The Controllers acted with perfect impunity — not because they were beyond the law, but because they were the law, and the law had been written by and for them since before any living person could remember.",
+    "quote_zh": "控制者的行动完全不受任何惩罚——不是因为他们超越法律，而是因为他们就是法律，而法律从现存任何人记事之前就由他们撰写、为他们服务。",
+    "ex_en": "Power exercised with impunity does not merely go unchallenged — it changes character, losing the restraint that accountability imposes, until it becomes indistinguishable from appetite.",
+    "ex_zh": "不受任何惩罚行使的权力不仅仅是不受挑战——它改变性质，失去问责制所施加的克制，直到它变得与欲望无法区分。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "inscrutable",
+    "pron": "/ɪnˈskruːtəbəl/",
+    "def_en": "impossible to understand or interpret; mysterious; not revealing one's thoughts or feelings",
+    "def_zh": "难以理解的；神秘的；高深莫测的",
+    "quote_en": "The Controller's face was inscrutable. He had made his choice, years ago — the choice of science against art, of power against wisdom, of stability against truth — and he had never since stopped weighing whether it was the right one.",
+    "quote_zh": "控制者的面孔高深莫测。多年前他做出了选择——选择科学而非艺术，选择权力而非智慧，选择稳定而非真理——他从未停止过权衡这是否是正确的选择。",
+    "ex_en": "The truly inscrutable face of power is not stone but glass — transparent in all its external workings, absolutely opaque in its inner reasoning, allowing you to see everything except why.",
+    "ex_zh": "权力真正高深莫测的面孔不是石头而是玻璃——在所有外部运作上透明，在内部推理上绝对不透明，让你看到一切，除了原因。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "austere",
+    "pron": "/ɒˈstɪə/",
+    "def_en": "severe and morally strict; without comfort or luxury; stern in manner or appearance",
+    "def_zh": "严峻的；朴素无华的；简朴的；苦行的",
+    "quote_en": "He had chosen the austere life not out of self-punishment but out of a defiant insistence that some things could not be made comfortable without being made less than themselves.",
+    "quote_zh": "他选择了简朴的生活，不是出于自我惩罚，而是出于一种强硬的坚持：有些事情不能在不使其变得不如原来的情况下被变得舒适。",
+    "ex_en": "An austere life is not necessarily a diminished one — sometimes it is the choice to strip away what is merely pleasant in order to make room for what is genuinely important.",
+    "ex_zh": "简朴的生活不一定是匮乏的生活——有时它是一种选择，去除那些仅仅令人愉快的东西，为真正重要的东西腾出空间。",
+    "chapter": "Chapter 17"
+  },
+  {
+    "word": "capitulate",
+    "pron": "/kəˈpɪtʃuleɪt/",
+    "def_en": "to cease to resist an opponent or unwelcome demand; to give in; to surrender",
+    "def_zh": "妥协；投降；屈服",
+    "quote_en": "It was in the character of the World State that most people capitulated not dramatically, not under torture, but gradually, pleasantly, almost without noticing — as though happiness were a tide they had decided, at last, not to resist.",
+    "quote_zh": "在世界国的特性中，大多数人投降的方式不是戏剧性的，不是在折磨下，而是逐渐地、愉快地、几乎没有注意到地——好像幸福是一股他们终于决定不再抵抗的潮汐。",
+    "ex_en": "To capitulate to the smaller compromises is to discover, over time, that they were not small at all — that the path of least resistance leads not to peace but to the place where you no longer remember what you were protecting.",
+    "ex_zh": "向较小的妥协屈服，就是随着时间发现它们根本不小——阻力最小的道路不是通向平静，而是通向你不再记得自己在保护什么的地方。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "squalor",
+    "pron": "/ˈskwɒlə/",
+    "def_en": "the state of being extremely dirty and unpleasant, especially as a result of poverty or neglect",
+    "def_zh": "肮脏；贫困潦倒；污秽不堪",
+    "quote_en": "The squalor of the Reservation was for Lenina not merely an aesthetic offence but a philosophical one — proof that the World State's way was not merely convenient but correct.",
+    "quote_zh": "保留地的肮脏对莉宁娜来说不仅仅是审美上的冒犯，而是哲学上的冒犯——证明世界国的方式不仅仅是方便的，而是正确的。",
+    "ex_en": "Squalor, when encountered by those who have never been vulnerable to it, almost always confirms their existing biases rather than expanding their understanding — which is why genuine empathy requires more than observation.",
+    "ex_zh": "当从未经历过脆弱的人遭遇肮脏时，这几乎总是证实而非拓展他们的既有偏见——这就是为什么真正的同理心不仅仅需要观察。",
+    "chapter": "Chapter 7"
+  },
+  {
+    "word": "prodigious",
+    "pron": "/prəˈdɪdʒəs/",
+    "def_en": "remarkably great in extent, size, or degree; extraordinary; impressively great",
+    "def_zh": "巨大的；惊人的；了不起的",
+    "quote_en": "Helmholtz had a prodigious facility for words — not clever words or pretty words, but words with weight, words that opened up in the mind like wounds and refused to close.",
+    "quote_zh": "赫姆霍兹对文字有一种惊人的天赋——不是聪明的文字或美丽的文字，而是有分量的文字，那些像伤口一样在心灵中打开并拒绝愈合的文字。",
+    "ex_en": "A prodigious talent, if it cannot find a form the world is willing to receive it in, does not quietly expire — it turns inward, intensifying until it either breaks through or breaks down.",
+    "ex_zh": "惊人的才华，如果找不到世界愿意接受的形式，不会悄然消逝——它转而向内，不断强化，直到突破或崩溃。",
+    "chapter": "Chapter 12"
+  },
+  {
+    "word": "abject",
+    "pron": "/ˈæbdʒekt/",
+    "def_en": "extremely bad, unpleasant, and degrading; experiencing or appearing to experience utter hopelessness; servile",
+    "def_zh": "极度可悲的；卑微的；绝望的",
+    "quote_en": "The abject terror on the faces of those who had dared to complain was not the terror of punishment — it was the terror of having briefly become themselves, and having to stop.",
+    "quote_zh": "那些敢于抱怨的人脸上那种极度可悲的恐惧，不是对惩罚的恐惧——而是短暂地成为了自己、然后不得不停止的恐惧。",
+    "ex_en": "Abject poverty is not merely a material condition — it is a systematic removal of the psychological resources — dignity, agency, hope — that allow a person to imagine their own improvement.",
+    "ex_zh": "极度的贫困不仅仅是一种物质状况——它是对心理资源——尊严、能动性、希望——的系统性剥夺，而这些资源使一个人能够想象自己的改善。",
+    "chapter": "Chapter 1"
+  },
+  {
+    "word": "surreptitious",
+    "pron": "/ˌsʌrəpˈtɪʃəs/",
+    "def_en": "kept secret, especially because it would not be approved of; done by stealth",
+    "def_zh": "秘密的；鬼鬼祟祟的；偷偷摸摸的",
+    "quote_en": "He had taken to making surreptitious notes — scraps of language, fragments of Shakespeare, observations about the World State that he knew he could never share with anyone who lived in it.",
+    "quote_zh": "他开始秘密做笔记——语言片段、莎士比亚的只言片语、关于世界国的观察，他知道他永远无法与任何生活在其中的人分享这些。",
+    "ex_en": "In a world where all communication is monitored, even a surreptitious glance at the person beside you on the train can feel like an act of courage — and sometimes, it is.",
+    "ex_zh": "在一个所有通信都受到监控的世界里，即使是对火车上身旁人的一个鬼鬼祟祟的眼神，也会感觉像是一种勇气的行为——有时，它确实是。",
+    "chapter": "Chapter 12"
+  },
+  {
+    "word": "pervasive",
+    "pron": "/pəˈveɪsɪv/",
+    "def_en": "spreading widely throughout an area or a group of people; present everywhere",
+    "def_zh": "普遍的；弥漫的；无处不在的",
+    "quote_en": "The smell of synthetically perfumed air was pervasive, inescapable, designed — a constant reminder that even the atmosphere was something the World State had taken under its control.",
+    "quote_zh": "合成香精空气的气味是弥漫的、无处不在的、经过设计的——不断提醒人们，就连大气层也是世界国已经置于其控制之下的东西。",
+    "ex_en": "A pervasive culture of surveillance does not need to act on all the information it gathers — the mere knowledge that it could is sufficient to alter the behavior of those who know they are being watched.",
+    "ex_zh": "弥漫的监控文化不需要对其收集的所有信息采取行动——仅仅知道它可以这样做就足以改变那些知道自己被监视的人的行为。",
+    "chapter": "Chapter 3"
+  },
+  {
+    "word": "magnanimous",
+    "pron": "/mæɡˈnænɪməs/",
+    "def_en": "generous or forgiving, especially toward a rival or someone less powerful; nobly generous",
+    "def_zh": "宽宏大量的；慷慨大方的；高尚的",
+    "quote_en": "Mustapha Mond was magnanimous in his victory — he offered the exiles their choice of islands with genuine goodwill, which was, the Savage recognized, the most frightening aspect of him.",
+    "quote_zh": "穆斯塔法·蒙德在胜利中宽宏大量——他以真诚的善意让流放者选择自己的岛屿，而这，野人意识到，是他最令人恐惧的一面。",
+    "ex_en": "A magnanimous winner who has no need to be cruel — who has so thoroughly won that cruelty would be superfluous — is, paradoxically, more difficult to resist than a brutal one.",
+    "ex_zh": "一个不需要残忍的宽宏大量的胜者——已经如此彻底地胜利，以至于残忍会是多余的——矛盾地比一个残忍的胜者更难以抵抗。",
+    "chapter": "Chapter 16"
+  },
+  {
+    "word": "depravity",
+    "pron": "/dɪˈprævɪti/",
+    "def_en": "moral corruption; wickedness; the state of being morally bad or evil",
+    "def_zh": "堕落；道德败坏；邪恶",
+    "quote_en": "The depravity he had witnessed at the Reservation was different in kind from the depravity of civilization — one was animal, primitive, and honest; the other was scientific, pleasant, and therefore, in his eyes, unforgivable.",
+    "quote_zh": "他在保留地目睹的堕落与文明的堕落在性质上不同——一种是动物性的、原始的、诚实的；另一种是科学的、令人愉快的，因此在他看来，是不可原谅的。",
+    "ex_en": "The deepest depravity is not that which knows itself to be evil but that which has convinced itself it is virtuous — for the first can be corrected by confronting it with a mirror, but the second has learned to see only what it approves.",
+    "ex_zh": "最深层的堕落不是那种知道自己是邪恶的，而是那种已经说服自己是高尚的——因为前者可以通过让它面对镜子来纠正，但后者已经学会只看到它所认可的东西。",
+    "chapter": "Chapter 7"
+  },
+  {
+    "word": "ineffable",
+    "pron": "/ɪnˈefəbəl/",
+    "def_en": "too great or extreme to be expressed or described in words; inexpressible; unspeakable",
+    "def_zh": "难以言表的；无法形容的；不可言说的",
+    "quote_en": "The feeling was ineffable — there was no word in the vocabulary of the World State for what he felt, no approved category, no conditioned response. He was, in that moment, entirely outside the system.",
+    "quote_zh": "这种感觉难以言表——世界国的词汇中没有他所感受的东西的词语，没有经批准的类别，没有经训练的回应。在那一刻，他完全在体制之外。",
+    "ex_en": "The ineffable quality of genuine beauty — the way it exceeds every attempt to capture it — is precisely what makes it the eternal enemy of systems that prefer to classify and quantify everything.",
+    "ex_zh": "真实之美那难以言表的品质——它超越每一次捕捉它的尝试的方式——正是使它成为那些更倾向于分类和量化一切的体制的永恒敌人的原因。",
+    "chapter": "Chapter 8"
+  },
+  {
+    "word": "indelible",
+    "pron": "/ɪnˈdelɪbəl/",
+    "def_en": "not able to be forgotten or removed; making marks that cannot be removed; permanent",
+    "def_zh": "难以磨灭的；不可消除的；永久的",
+    "quote_en": "The conditioning left an indelible mark — not on the body, but on that deeper part of a person where choices are made before they rise to consciousness and feel, falsely, like freedom.",
+    "quote_zh": "条件训练留下了难以磨灭的印记——不是在身体上，而是在一个人更深处的地方，在那里，选择在意识到来之前就已经做出，并且错误地感觉像是自由。",
+    "ex_en": "The most indelible lessons are not those taught in classrooms but those delivered by experience at its most unsparing — the moments that rewrite us before we have had time to consent.",
+    "ex_zh": "最难以磨灭的教训不是在课堂上传授的，而是由最无情的经历传递的——那些在我们来得及同意之前就改写我们的时刻。",
+    "chapter": "Chapter 9"
+  }
+];
+
+// ============================================================
+// SYNONYMS/ANTONYMS DATA
+// ============================================================
+const SYNAN = JSON.parse(decodeURIComponent(escape(atob("eyJwcmVkZXN0aW5lZCI6eyJzeW4iOlsiZmF0ZWQiLCJvcmRhaW5lZCIsInByZW9yZGFpbmVkIiwiZm9yZW9yZGFpbmVkIl0sImFudCI6WyJhY2NpZGVudGFsIiwic3BvbnRhbmVvdXMiLCJjaG9zZW4iLCJjb250aW5nZW50Il19LCJib2thbm92c2tpZmllZCI6eyJzeW4iOlsiY2xvbmVkIiwicmVwbGljYXRlZCIsIm1hc3MtcHJvZHVjZWQiLCJkdXBsaWNhdGVkIl0sImFudCI6WyJ1bmlxdWUiLCJpbmRpdmlkdWFsIiwic2luZ3VsYXIiLCJvcmlnaW5hbCJdfSwicG5ldW1hdGljIjp7InN5biI6WyJidXhvbSIsImN1cnZhY2VvdXMiLCJwbHVtcCIsInZvbHVwdHVvdXMiXSwiYW50IjpbInNwYXJlIiwibGVhbiIsImFuZ3VsYXIiLCJnYXVudCJdfSwiaHlwbm9wYWVkaWEiOnsic3luIjpbInNsZWVwLWxlYXJuaW5nIiwic3VibGltaW5hbCBjb25kaXRpb25pbmciLCJzdWJjb25zY2lvdXMgaW5kb2N0cmluYXRpb24iLCJtaW5kLXByb2dyYW1taW5nIl0sImFudCI6WyJjcml0aWNhbCB0aGlua2luZyIsImluZGVwZW5kZW50IGxlYXJuaW5nIiwiY29uc2Npb3VzIGVkdWNhdGlvbiIsInJhdGlvbmFsIGlucXVpcnkiXX0sInN1cnJvZ2F0ZSI6eyJzeW4iOlsic3Vic3RpdHV0ZSIsInJlcGxhY2VtZW50IiwicHJveHkiLCJzdGFuZC1pbiJdLCJhbnQiOlsib3JpZ2luYWwiLCJnZW51aW5lIiwiYXV0aGVudGljIiwicmVhbCJdfSwic29saWxvcXVpemluZyI6eyJzeW4iOlsibW9ub2xvZ3VpbmciLCJtdXNpbmcgYWxvdWQiLCJ0aGlua2luZyBhbG91ZCIsInJ1bWluYXRpbmciXSwiYW50IjpbImRpYWxvZ3VpbmciLCJjb252ZXJzaW5nIiwibGlzdGVuaW5nIiwiY29tbXVuaWNhdGluZyJdfSwiY29uZGl0aW9uaW5nIjp7InN5biI6WyJwcm9ncmFtbWluZyIsInRyYWluaW5nIiwiaW5kb2N0cmluYXRpb24iLCJicmFpbndhc2hpbmciXSwiYW50IjpbImxpYmVyYXRpb24iLCJmcmVlIHdpbGwiLCJzZWxmLWRldGVybWluYXRpb24iLCJkZXByb2dyYW1taW5nIl19LCJpbmN1bGNhdGUiOnsic3luIjpbImluc3RpbGwiLCJpbXBsYW50IiwiaW5ncmFpbiIsImRyaWxsIl0sImFudCI6WyJlcmFkaWNhdGUiLCJyZW1vdmUiLCJxdWVzdGlvbiIsInVwcm9vdCJdfSwiZGVjYW50aW5nIjp7InN5biI6WyJiaXJ0aGluZyIsInJlbGVhc2luZyIsImRpc3BlbnNpbmciLCJwb3VyaW5nIl0sImFudCI6WyJjb250YWluaW5nIiwiYm90dGxpbmciLCJzdXBwcmVzc2luZyIsInJldGFpbmluZyJdfSwibXVybXVyZWQiOnsic3luIjpbIndoaXNwZXJlZCIsImJyZWF0aGVkIiwiYnJlYXRoZWQgc29mdGx5IiwiaW50b25lZCJdLCJhbnQiOlsic2hvdXRlZCIsInByb2NsYWltZWQiLCJiZWxsb3dlZCIsImFubm91bmNlZCJdfSwicHJvbWlzY3VpdHkiOnsic3luIjpbImxpY2VudGlvdXNuZXNzIiwid2FudG9ubmVzcyIsImluZGlzY3JpbWluYXRpb24iLCJsb29zZW5lc3MiXSwiYW50IjpbImZpZGVsaXR5IiwibW9ub2dhbXkiLCJjaGFzdGl0eSIsImNvbW1pdG1lbnQiXX0sInZpdmlwYXJvdXMiOnsic3luIjpbImxpdmUtYmVhcmluZyIsIm1hbW1hbGlhbiIsImdlc3RhdGluZyIsIndvbWItYm9ybiJdLCJhbnQiOlsib3ZpcGFyb3VzIiwiZWdnLWxheWluZyIsImFydGlmaWNpYWwiLCJsYWItZ3Jvd24iXX0sImVyb3RpYyI6eyJzeW4iOlsic2Vuc3VhbCIsImFtb3JvdXMiLCJjYXJuYWwiLCJsaWJpZGlub3VzIl0sImFudCI6WyJjaGFzdGUiLCJwbGF0b25pYyIsImFzY2V0aWMiLCJjZWxpYmF0ZSJdfSwic29saWRhcml0eSI6eyJzeW4iOlsidW5pdHkiLCJjb2hlc2lvbiIsImZlbGxvd3NoaXAiLCJmcmF0ZXJuaXR5Il0sImFudCI6WyJkaXZpc2lvbiIsImRpc2NvcmQiLCJpbmRpdmlkdWFsaXNtIiwiaXNvbGF0aW9uIl19LCJiZW5ldm9sZW50Ijp7InN5biI6WyJraW5kIiwiZ2VuZXJvdXMiLCJjaGFyaXRhYmxlIiwibWFnbmFuaW1vdXMiXSwiYW50IjpbIm1hbGV2b2xlbnQiLCJjcnVlbCIsInNlbGZpc2giLCJ0eXJhbm5pY2FsIl19LCJsYW1iZW50Ijp7InN5biI6WyJnbG93aW5nIiwibHVtaW5vdXMiLCJyYWRpYW50IiwiZmxpY2tlcmluZyJdLCJhbnQiOlsiZGFyayIsImRpbSIsImR1bGwiLCJleHRpbmd1aXNoZWQiXX0sImNhbGxvdyI6eyJzeW4iOlsiaW5leHBlcmllbmNlZCIsIm5haXZlIiwiaW1tYXR1cmUiLCJncmVlbiJdLCJhbnQiOlsiZXhwZXJpZW5jZWQiLCJ3b3JsZGx5IiwibWF0dXJlIiwic29waGlzdGljYXRlZCJdfSwiY2VudHJpZnVnYWwiOnsic3luIjpbIm91dHdhcmQiLCJyYWRpYXRpbmciLCJkaXZlcmdlbnQiLCJkaXNwZXJzaW5nIl0sImFudCI6WyJjZW50cmlwZXRhbCIsImlud2FyZCIsImNvbnZlcmdpbmciLCJjb25jZW50cmF0aW5nIl19LCJtZWxhbmNob2x5Ijp7InN5biI6WyJzYWRuZXNzIiwic29ycm93IiwiZGVzcG9uZGVuY3kiLCJnbG9vbSJdLCJhbnQiOlsiam95IiwiZWxhdGlvbiIsImNvbnRlbnRtZW50IiwiY2hlZXJmdWxuZXNzIl19LCJwaG9zcGhvcmVzY2VudCI6eyJzeW4iOlsibHVtaW5lc2NlbnQiLCJnbG93aW5nIiwicmFkaWFudCIsImJpb2x1bWluZXNjZW50Il0sImFudCI6WyJkYXJrIiwiZHVsbCIsIm9wYXF1ZSIsImxpZ2h0bGVzcyJdfSwicGVyZnVuY3RvcnkiOnsic3luIjpbImN1cnNvcnkiLCJzdXBlcmZpY2lhbCIsImhhbGZoZWFydGVkIiwibWVjaGFuaWNhbCJdLCJhbnQiOlsidGhvcm91Z2giLCJjYXJlZnVsIiwiZWFybmVzdCIsImNvbnNjaWVudGlvdXMiXX0sImluc291Y2lhbnQiOnsic3luIjpbImNhcmVmcmVlIiwibm9uY2hhbGFudCIsImJyZWV6eSIsInVuY29uY2VybmVkIl0sImFudCI6WyJhbnhpb3VzIiwid29ycmllZCIsImNvbmNlcm5lZCIsImVhcm5lc3QiXX0sIm1hbGNvbnRlbnQiOnsic3luIjpbImRpc3NpZGVudCIsInJlYmVsIiwiYWdpdGF0b3IiLCJkaXNzZW50ZXIiXSwiYW50IjpbImNvbmZvcm1pc3QiLCJsb3lhbGlzdCIsInNhdGlzZmllZCBjaXRpemVuIiwidHJ1ZSBiZWxpZXZlciJdfSwic2FyZG9uaWMiOnsic3luIjpbImN5bmljYWwiLCJzY29ybmZ1bCIsIm1vY2tpbmciLCJ3cnkiXSwiYW50IjpbInNpbmNlcmUiLCJlYXJuZXN0Iiwid2FybSIsImdlbmVyb3VzIl19LCJ2aXNjZXJhbCI6eyJzeW4iOlsiaW5zdGluY3RpdmUiLCJndXQtbGV2ZWwiLCJwcmltYWwiLCJpbnR1aXRpdmUiXSwiYW50IjpbImNlcmVicmFsIiwiaW50ZWxsZWN0dWFsIiwicmVhc29uZWQiLCJkZXRhY2hlZCJdfSwic3BlY2lvdXMiOnsic3luIjpbIm1pc2xlYWRpbmciLCJwbGF1c2libGUtc291bmRpbmciLCJkZWNlcHRpdmUiLCJmYWxsYWNpb3VzIl0sImFudCI6WyJnZW51aW5lIiwidmFsaWQiLCJzb3VuZCIsImhvbmVzdCJdfSwidm9sdXB0dW91cyI6eyJzeW4iOlsic2Vuc3VvdXMiLCJsdXh1cmlvdXMiLCJsdXNoIiwiaGVkb25pc3RpYyJdLCJhbnQiOlsiYXVzdGVyZSIsImFzY2V0aWMiLCJwbGFpbiIsInNwYXJ0YW4iXX0sImltcGFzc2l2ZSI6eyJzeW4iOlsiZXhwcmVzc2lvbmxlc3MiLCJzdG9pYyIsInVucnVmZmxlZCIsImluc2NydXRhYmxlIl0sImFudCI6WyJlbW90aW9uYWwiLCJleHByZXNzaXZlIiwidm9sYXRpbGUiLCJwYXNzaW9uYXRlIl19LCJpbmV4b3JhYmxlIjp7InN5biI6WyJyZWxlbnRsZXNzIiwidW5zdG9wcGFibGUiLCJpbXBsYWNhYmxlIiwidW55aWVsZGluZyJdLCJhbnQiOlsieWllbGRpbmciLCJmbGV4aWJsZSIsInN0b3BwYWJsZSIsIm1lcmNpZnVsIl19LCJpbXBlcnZpb3VzIjp7InN5biI6WyJpbW11bmUiLCJ1bmFmZmVjdGVkIiwicmVzaXN0YW50IiwiaW1wZW5ldHJhYmxlIl0sImFudCI6WyJ2dWxuZXJhYmxlIiwic3VzY2VwdGlibGUiLCJwZXJtZWFibGUiLCJpbXByZXNzaW9uYWJsZSJdfSwiZGlzc2ltdWxhdGUiOnsic3luIjpbImNvbmNlYWwiLCJkaXNndWlzZSIsIm1hc2siLCJmZWlnbiJdLCJhbnQiOlsicmV2ZWFsIiwiZXhwb3NlIiwiZGlzY2xvc2UiLCJiZSB0cmFuc3BhcmVudCJdfSwidmVuZXJhdGUiOnsic3luIjpbInJldmVyZSIsIndvcnNoaXAiLCJob25vciIsImlkb2xpemUiXSwiYW50IjpbImRlc3Bpc2UiLCJkaXNkYWluIiwibW9jayIsImRlc2VjcmF0ZSJdfSwiYXRhdmlzdGljIjp7InN5biI6WyJwcmltaXRpdmUiLCJhbmNlc3RyYWwiLCJ0aHJvd2JhY2siLCJwcmltYWwiXSwiYW50IjpbImV2b2x2ZWQiLCJtb2Rlcm4iLCJwcm9ncmVzc2l2ZSIsImNpdmlsaXplZCJdfSwib2JsaXZpb24iOnsic3luIjpbImZvcmdldGZ1bG5lc3MiLCJvYmxpdmlvdXNuZXNzIiwidW5jb25zY2lvdXNuZXNzIiwiZXJhc3VyZSJdLCJhbnQiOlsibWVtb3J5IiwiYXdhcmVuZXNzIiwiY29uc2Npb3VzbmVzcyIsInJlY29sbGVjdGlvbiJdfSwiZXhoaWxhcmF0ZWQiOnsic3luIjpbImVsYXRlZCIsInRocmlsbGVkIiwiZWNzdGF0aWMiLCJpbnZpZ29yYXRlZCJdLCJhbnQiOlsiZGVmbGF0ZWQiLCJkaXNwaXJpdGVkIiwiZGVzcG9uZGVudCIsImR1bGxlZCJdfSwiY29uc3Rlcm5hdGlvbiI6eyJzeW4iOlsiZGlzbWF5IiwiYWxhcm0iLCJkaXN0cmVzcyIsInBlcnR1cmJhdGlvbiJdLCJhbnQiOlsiY29tcG9zdXJlIiwiY2FsbSIsImVxdWFuaW1pdHkiLCJpbmRpZmZlcmVuY2UiXX0sInN1cGluZSI6eyJzeW4iOlsicGFzc2l2ZSIsInN1Ym1pc3NpdmUiLCJpbmVydCIsInByb3N0cmF0ZSJdLCJhbnQiOlsiYWN0aXZlIiwiYXNzZXJ0aXZlIiwidXByaWdodCIsImRlZmlhbnQiXX0sImlycmVmdXRhYmxlIjp7InN5biI6WyJ1bmRlbmlhYmxlIiwiaW5jb250cm92ZXJ0aWJsZSIsImNvbmNsdXNpdmUiLCJhaXJ0aWdodCJdLCJhbnQiOlsicmVmdXRhYmxlIiwicXVlc3Rpb25hYmxlIiwiZGViYXRhYmxlIiwidW5jZXJ0YWluIl19LCJpbmRpZ25hdGlvbiI6eyJzeW4iOlsib3V0cmFnZSIsIndyYXRoIiwicmVzZW50bWVudCIsInVtYnJhZ2UiXSwiYW50IjpbImFwcHJvdmFsIiwiYWNjZXB0YW5jZSIsImNvbnRlbnRtZW50IiwiYXBhdGh5Il19LCJiZWF0aWZpYyI6eyJzeW4iOlsiYmxpc3NmdWwiLCJyYWRpYW50Iiwic2VyZW5lIiwic2FpbnRseSJdLCJhbnQiOlsidG9ybWVudGVkIiwiYW5ndWlzaGVkIiwibWlzZXJhYmxlIiwid3JldGNoZWQiXX0sImVmZnVzaXZlIjp7InN5biI6WyJndXNoaW5nIiwiZXh1YmVyYW50IiwiZGVtb25zdHJhdGl2ZSIsImxhdmlzaCJdLCJhbnQiOlsicmVzZXJ2ZWQiLCJyZXN0cmFpbmVkIiwidGFjaXR1cm4iLCJyZXRpY2VudCJdfSwiZXBpcGhhbnkiOnsic3luIjpbInJldmVsYXRpb24iLCJhd2FrZW5pbmciLCJpbnNpZ2h0IiwiaWxsdW1pbmF0aW9uIl0sImFudCI6WyJibGluZG5lc3MiLCJpZ25vcmFuY2UiLCJjb25mdXNpb24iLCJvYmxpdmlvdXNuZXNzIl19LCJpZ25vbWluaW91cyI6eyJzeW4iOlsiZGlzZ3JhY2VmdWwiLCJzaGFtZWZ1bCIsImh1bWlsaWF0aW5nIiwiZGVncmFkaW5nIl0sImFudCI6WyJob25vcmFibGUiLCJnbG9yaW91cyIsImRpZ25pZmllZCIsImNlbGVicmF0ZWQiXX0sInV0aWxpdGFyaWFuIjp7InN5biI6WyJwcmFnbWF0aWMiLCJmdW5jdGlvbmFsIiwicHJhY3RpY2FsIiwiaW5zdHJ1bWVudGFsIl0sImFudCI6WyJpZGVhbGlzdGljIiwiYWVzdGhldGljIiwiaW1wcmFjdGljYWwiLCJvcm5hbWVudGFsIl19LCJvc2NpbGxhdGUiOnsic3luIjpbInZhY2lsbGF0ZSIsIndhdmVyIiwiZmx1Y3R1YXRlIiwic3dheSJdLCJhbnQiOlsiY29tbWl0Iiwic3RhYmlsaXplIiwicmVzb2x2ZSIsInN0YW5kIGZpcm0iXX0sImhlZG9uaXN0aWMiOnsic3luIjpbInBsZWFzdXJlLXNlZWtpbmciLCJzeWJhcml0aWMiLCJlcGljdXJlYW4iLCJzZW5zdWFsIl0sImFudCI6WyJhc2NldGljIiwic2VsZi1kZW55aW5nIiwiYWJzdGVtaW91cyIsInB1cml0YW5pY2FsIl19LCJ1YmlxdWl0b3VzIjp7InN5biI6WyJvbW5pcHJlc2VudCIsInBlcnZhc2l2ZSIsImFsbC1wZXJ2YWRpbmciLCJldmVyeXdoZXJlIl0sImFudCI6WyJyYXJlIiwic2NhcmNlIiwiYWJzZW50IiwiaXNvbGF0ZWQiXX0sInN1YnZlcnNpdmUiOnsic3luIjpbInNlZGl0aW91cyIsInJldm9sdXRpb25hcnkiLCJkaXNydXB0aXZlIiwiaW5zdXJnZW50Il0sImFudCI6WyJsb3lhbCIsImNvbmZvcm1pc3QiLCJvYmVkaWVudCIsIm9ydGhvZG94Il19LCJsYW5ndW9yIjp7InN5biI6WyJsYXNzaXR1ZGUiLCJsZXRoYXJneSIsInRvcnBvciIsImxpc3RsZXNzbmVzcyJdLCJhbnQiOlsiZW5lcmd5Iiwidmlnb3IiLCJhbGVydG5lc3MiLCJ2aXRhbGl0eSJdfSwiZmxhZ2VsbGF0ZSI6eyJzeW4iOlsiZmxvZyIsInNjb3VyZ2UiLCJsYXNoIiwiY2FzdGlnYXRlIl0sImFudCI6WyJzb290aGUiLCJjb21mb3J0IiwibnVydHVyZSIsImNvZGRsZSJdfSwic3RvaWMiOnsic3luIjpbImltcGFzc2l2ZSIsInVuZW1vdGlvbmFsIiwiZm9yYmVhcmluZyIsInJlc2lnbmVkIl0sImFudCI6WyJlbW90aW9uYWwiLCJzZW5zaXRpdmUiLCJleHByZXNzaXZlIiwicmVhY3RpdmUiXX0sInN0dWx0aWZ5aW5nIjp7InN5biI6WyJzdWZmb2NhdGluZyIsImRlYWRlbmluZyIsIm51bWJpbmciLCJzdHVwZWZ5aW5nIl0sImFudCI6WyJzdGltdWxhdGluZyIsImVubGl2ZW5pbmciLCJpbnNwaXJpbmciLCJsaWJlcmF0aW5nIl19LCJkaXNjb25zb2xhdGUiOnsic3luIjpbImluY29uc29sYWJsZSIsImRlc3BhaXJpbmciLCJkZXNvbGF0ZSIsIndvZWZ1bCJdLCJhbnQiOlsiY2hlZXJmdWwiLCJjb250ZW50IiwiY29uc29sZWQiLCJoZWFydGVuZWQiXX0sImRlcHJlY2F0aW5nIjp7InN5biI6WyJiZWxpdHRsaW5nIiwiZGlzcGFyYWdpbmciLCJkZW5pZ3JhdGluZyIsInNlbGYtZWZmYWNpbmciXSwiYW50IjpbInByYWlzaW5nIiwiYXBwcmVjaWF0aW5nIiwiYWZmaXJtaW5nIiwiY2VsZWJyYXRpbmciXX0sImxhY29uaWMiOnsic3luIjpbInRlcnNlIiwiY29uY2lzZSIsImJyaWVmIiwic3VjY2luY3QiXSwiYW50IjpbInZlcmJvc2UiLCJsb3F1YWNpb3VzIiwiZ2FycnVsb3VzIiwid29yZHkiXX0sInB1ZXJpbGUiOnsic3luIjpbImNoaWxkaXNoIiwiaW1tYXR1cmUiLCJ0cml2aWFsIiwianV2ZW5pbGUiXSwiYW50IjpbIm1hdHVyZSIsInNvcGhpc3RpY2F0ZWQiLCJhZHVsdCIsInNlcmlvdXMiXX0sIm9iZHVyYXRlIjp7InN5biI6WyJzdHViYm9ybiIsInVueWllbGRpbmciLCJpbnRyYW5zaWdlbnQiLCJpbmZsZXhpYmxlIl0sImFudCI6WyJ5aWVsZGluZyIsImZsZXhpYmxlIiwib3Blbi1taW5kZWQiLCJwZXJzdWFkYWJsZSJdfSwicmV2dWxzaW9uIjp7InN5biI6WyJkaXNndXN0IiwibG9hdGhpbmciLCJhYmhvcnJlbmNlIiwibmF1c2VhIl0sImFudCI6WyJhdHRyYWN0aW9uIiwiZGVsaWdodCIsImZvbmRuZXNzIiwiZW50aHVzaWFzbSJdfSwiY29tcHVuY3Rpb24iOnsic3luIjpbInJlbW9yc2UiLCJndWlsdCIsInNjcnVwbGUiLCJyZWdyZXQiXSwiYW50IjpbImNhbGxvdXNuZXNzIiwiaW5kaWZmZXJlbmNlIiwic2hhbWVsZXNzbmVzcyIsInJlbW9yc2VsZXNzbmVzcyJdfSwicmVwbGV0ZSI6eyJzeW4iOlsiZnVsbCIsInNhdGVkIiwiYWJ1bmRhbnQiLCJvdmVyZmxvd2luZyJdLCJhbnQiOlsiZW1wdHkiLCJkZXBsZXRlZCIsImh1bmdyeSIsInNwYXJzZSJdfSwidHJlbXVsb3VzIjp7InN5biI6WyJ0cmVtYmxpbmciLCJxdWl2ZXJpbmciLCJ0ZW50YXRpdmUiLCJ3YXZlcmluZyJdLCJhbnQiOlsic3RlYWR5IiwiZmlybSIsInJlc29sdXRlIiwidW53YXZlcmluZyJdfSwiYXNzaWR1b3VzbHkiOnsic3luIjpbImRpbGlnZW50bHkiLCJpbmR1c3RyaW91c2x5IiwicGVyc2lzdGVudGx5IiwiY29uc2NpZW50aW91c2x5Il0sImFudCI6WyJsYXppbHkiLCJjYXJlbGVzc2x5IiwibmVnbGlnZW50bHkiLCJoYXBoYXphcmRseSJdfSwiY29tcGxhY2VudCI6eyJzeW4iOlsic2VsZi1zYXRpc2ZpZWQiLCJzbXVnIiwidW5jcml0aWNhbCIsImNvbnRlbnRlZCJdLCJhbnQiOlsidmlnaWxhbnQiLCJkaXNjb250ZW50Iiwic2VsZi1jcml0aWNhbCIsInJlc3RsZXNzIl19LCJvZGlvdXMiOnsic3luIjpbImRlc3BpY2FibGUiLCJhYmhvcnJlbnQiLCJsb2F0aHNvbWUiLCJkZXRlc3RhYmxlIl0sImFudCI6WyJhZG1pcmFibGUiLCJsb3ZhYmxlIiwicGxlYXNhbnQiLCJhZ3JlZWFibGUiXX0sInJhcHR1cm91cyI6eyJzeW4iOlsiZWNzdGF0aWMiLCJldXBob3JpYyIsImVucmFwdHVyZWQiLCJlbGF0ZWQiXSwiYW50IjpbImpveWxlc3MiLCJkZXNwb25kZW50IiwidW5tb3ZlZCIsImluZGlmZmVyZW50Il19LCJpbnNhdGlhYmxlIjp7InN5biI6WyJ1bnF1ZW5jaGFibGUiLCJ2b3JhY2lvdXMiLCJyYXZlbm91cyIsImluZXhoYXVzdGlibGUiXSwiYW50IjpbInNhdGlzZmllZCIsImZ1bGZpbGxlZCIsImNvbnRlbnQiLCJzYXRlZCJdfSwiZXBoZW1lcmFsIjp7InN5biI6WyJ0cmFuc2l0b3J5IiwiZmxlZXRpbmciLCJtb21lbnRhcnkiLCJpbXBlcm1hbmVudCJdLCJhbnQiOlsicGVybWFuZW50IiwiZW5kdXJpbmciLCJsYXN0aW5nIiwiZXRlcm5hbCJdfSwibW9yZGFudCI6eyJzeW4iOlsiYml0aW5nIiwiY2F1c3RpYyIsImFjZXJiaWMiLCJpbmNpc2l2ZSJdLCJhbnQiOlsiZ2VudGxlIiwiYmxhbmQiLCJjb21wbGltZW50YXJ5IiwibWlsZCJdfSwic3R1cGVmaWVkIjp7InN5biI6WyJkYXplZCIsInN0dXBpZmllZCIsImJlbnVtYmVkIiwiZHVtYmZvdW5kZWQiXSwiYW50IjpbImFsZXJ0Iiwic2hhcnAiLCJjbGVhci1oZWFkZWQiLCJhc3R1dGUiXX0sInJlY29pbCI6eyJzeW4iOlsiZmxpbmNoIiwic2hyaW5rIiwid2luY2UiLCJ3aXRoZHJhdyJdLCJhbnQiOlsiYWR2YW5jZSIsImVtYnJhY2UiLCJ3ZWxjb21lIiwiYXBwcm9hY2giXX0sInBsZW5pdHVkZSI6eyJzeW4iOlsiYWJ1bmRhbmNlIiwiY29waW91c25lc3MiLCJwcm9mdXNpb24iLCJmdWxsbmVzcyJdLCJhbnQiOlsic2NhcmNpdHkiLCJkZWFydGgiLCJkZWZpY2llbmN5IiwiZGVwcml2YXRpb24iXX0sImludmlvbGFibGUiOnsic3luIjpbInNhY3JlZCIsInNhY3Jvc2FuY3QiLCJ1bmFzc2FpbGFibGUiLCJhYnNvbHV0ZSJdLCJhbnQiOlsidmlvbGFibGUiLCJuZWdvdGlhYmxlIiwiY29uZGl0aW9uYWwiLCJicmVha2FibGUiXX0sImRlcmlzaXZlIjp7InN5biI6WyJjb250ZW1wdHVvdXMiLCJzY29ybmZ1bCIsInRhdW50aW5nIiwiamVlcmluZyJdLCJhbnQiOlsicmVzcGVjdGZ1bCIsImFkbWlyaW5nIiwicmV2ZXJlbnRpYWwiLCJhcHBsYXVkaW5nIl19LCJhY3F1aWVzY2UiOnsic3luIjpbImNvbXBseSIsImNvbmNlZGUiLCJkZWZlciIsImNvbnNlbnQiXSwiYW50IjpbInJlc2lzdCIsInJlZnVzZSIsImRlZnkiLCJwcm90ZXN0Il19LCJlcXVhbmltaXR5Ijp7InN5biI6WyJjb21wb3N1cmUiLCJzZXJlbml0eSIsInN0ZWFkaW5lc3MiLCJjYWxtIl0sImFudCI6WyJhZ2l0YXRpb24iLCJhbnhpZXR5Iiwidm9sYXRpbGl0eSIsImRpc3R1cmJhbmNlIl19LCJ0ZW1lcml0eSI6eyJzeW4iOlsiYXVkYWNpdHkiLCJib2xkbmVzcyIsInJhc2huZXNzIiwiZWZmcm9udGVyeSJdLCJhbnQiOlsidGltaWRpdHkiLCJjYXV0aW9uIiwicHJ1ZGVuY2UiLCJyZXN0cmFpbnQiXX0sImluc2lkaW91cyI6eyJzeW4iOlsic3RlYWx0aHkiLCJ0cmVhY2hlcm91cyIsInN1YnRsZSIsInBlcm5pY2lvdXMiXSwiYW50IjpbIm92ZXJ0IiwiYmVuaWduIiwiaGFybWxlc3MiLCJ0cmFuc3BhcmVudCJdfSwiY2F0aGFyc2lzIjp7InN5biI6WyJwdXJnaW5nIiwicmVsZWFzZSIsImNsZWFuc2luZyIsInB1cmdhdGlvbiJdLCJhbnQiOlsicmVwcmVzc2lvbiIsInN1cHByZXNzaW9uIiwiYWNjdW11bGF0aW9uIiwiYm90dGxpbmcgdXAiXX0sInRyYW5zY2VuZCI6eyJzeW4iOlsic3VycGFzcyIsImV4Y2VlZCIsInJpc2UgYWJvdmUiLCJvdmVyY29tZSJdLCJhbnQiOlsic3VjY3VtYiIsInN1Ym1pdCIsImZhbGwgYmVsb3ciLCJiZSBjb25maW5lZCBieSJdfSwiaW51cmUiOnsic3luIjpbImFjY3VzdG9tIiwiaGFiaXR1YXRlIiwiZGVzZW5zaXRpemUiLCJoYXJkZW4iXSwiYW50IjpbInNlbnNpdGl6ZSIsImF3YWtlbiIsImZlZWwgYWZyZXNoIiwicmVtYWluIGFsZXJ0Il19LCJmb3Jsb3JuIjp7InN5biI6WyJkZXNvbGF0ZSIsImFiYW5kb25lZCIsImJlcmVmdCIsIndyZXRjaGVkIl0sImFudCI6WyJjaGVyaXNoZWQiLCJob3BlZnVsIiwiY29tZm9ydGVkIiwiYmVsb25naW5nIl19LCJ0b3Jwb3IiOnsic3luIjpbImxldGhhcmd5Iiwic2x1Z2dpc2huZXNzIiwiaW5lcnRpYSIsImFwYXRoeSJdLCJhbnQiOlsiYWxlcnRuZXNzIiwidml2YWNpdHkiLCJlbmVyZ3kiLCJhbmltYXRpb24iXX0sImltcG90ZW50Ijp7InN5biI6WyJwb3dlcmxlc3MiLCJoZWxwbGVzcyIsImluZWZmZWN0dWFsIiwiZmVlYmxlIl0sImFudCI6WyJwb3dlcmZ1bCIsImVmZmVjdGl2ZSIsImNhcGFibGUiLCJwb3RlbnQiXX0sInBlbml0ZW5jZSI6eyJzeW4iOlsicmVtb3JzZSIsInJlcGVudGFuY2UiLCJjb250cml0aW9uIiwicmVncmV0Il0sImFudCI6WyJpbXBlbml0ZW5jZSIsImRlZmlhbmNlIiwicHJpZGUiLCJzdHViYm9ybm5lc3MiXX0sImluZG9jdHJpbmF0ZSI6eyJzeW4iOlsiYnJhaW53YXNoIiwiY29uZGl0aW9uIiwicHJvZ3JhbSIsImluc3RpbGwiXSwiYW50IjpbImVubGlnaHRlbiIsImVkdWNhdGUgZnJlZWx5IiwibGliZXJhdGUiLCJxdWVzdGlvbiJdfSwiZGVzb2xhdGlvbiI6eyJzeW4iOlsiYmFycmVubmVzcyIsImVtcHRpbmVzcyIsImJsZWFrbmVzcyIsImRlc3BhaXIiXSwiYW50IjpbImFidW5kYW5jZSIsInZpdGFsaXR5Iiwid2FybXRoIiwiaG9wZSJdfSwicHJlY2lwaXRhdGUiOnsic3luIjpbImhhc3RlbiIsInRyaWdnZXIiLCJwcm92b2tlIiwiY2F0YWx5emUiXSwiYW50IjpbImRlbGF5IiwicHJldmVudCIsImF2ZXJ0IiwiaW1wZWRlIl19LCJpbXB1bml0eSI6eyJzeW4iOlsiZXhlbXB0aW9uIiwiaW1tdW5pdHkiLCJpbnZ1bG5lcmFiaWxpdHkiLCJmcmVlZG9tIGZyb20gY29uc2VxdWVuY2UiXSwiYW50IjpbImFjY291bnRhYmlsaXR5IiwibGlhYmlsaXR5IiwicHVuaXNobWVudCIsImNvbnNlcXVlbmNlIl19LCJpbnNjcnV0YWJsZSI6eyJzeW4iOlsiZW5pZ21hdGljIiwiaW1wZW5ldHJhYmxlIiwibXlzdGVyaW91cyIsInVucmVhZGFibGUiXSwiYW50IjpbInRyYW5zcGFyZW50Iiwib2J2aW91cyIsImxlZ2libGUiLCJjbGVhciJdfSwiYXVzdGVyZSI6eyJzeW4iOlsic3BhcnRhbiIsInNldmVyZSIsImFzY2V0aWMiLCJmcnVnYWwiXSwiYW50IjpbImx1eHVyaW91cyIsImluZHVsZ2VudCIsImxhdmlzaCIsImV4dHJhdmFnYW50Il19LCJjYXBpdHVsYXRlIjp7InN5biI6WyJzdXJyZW5kZXIiLCJ5aWVsZCIsInN1Ym1pdCIsImNvbmNlZGUiXSwiYW50IjpbInJlc2lzdCIsInBlcnNldmVyZSIsImRlZnkiLCJzdGFuZCBmaXJtIl19LCJzcXVhbG9yIjp7InN5biI6WyJmaWx0aCIsImRlZ3JhZGF0aW9uIiwid3JldGNoZWRuZXNzIiwicG92ZXJ0eSJdLCJhbnQiOlsiY2xlYW5saW5lc3MiLCJjb21mb3J0Iiwib3JkZXIiLCJwcm9zcGVyaXR5Il19LCJwcm9kaWdpb3VzIjp7InN5biI6WyJleHRyYW9yZGluYXJ5IiwicmVtYXJrYWJsZSIsInBoZW5vbWVuYWwiLCJpbW1lbnNlIl0sImFudCI6WyJvcmRpbmFyeSIsIm1lZGlvY3JlIiwiaW5zaWduaWZpY2FudCIsIm1vZGVzdCJdfSwiYWJqZWN0Ijp7InN5biI6WyJkZWdyYWRlZCIsIndyZXRjaGVkIiwicGl0aWFibGUiLCJzZXJ2aWxlIl0sImFudCI6WyJkaWduaWZpZWQiLCJwcm91ZCIsImFkbWlyYWJsZSIsImVsZXZhdGVkIl19LCJzdXJyZXB0aXRpb3VzIjp7InN5biI6WyJmdXJ0aXZlIiwiY292ZXJ0Iiwic3RlYWx0aHkiLCJjbGFuZGVzdGluZSJdLCJhbnQiOlsib3BlbiIsIm9idmlvdXMiLCJ0cmFuc3BhcmVudCIsImRlY2xhcmVkIl19LCJtYWduYW5pbW91cyI6eyJzeW4iOlsiZ2VuZXJvdXMiLCJub2JsZSIsImJpZy1oZWFydGVkIiwiZm9yZ2l2aW5nIl0sImFudCI6WyJwZXR0eSIsIm1lYW4tc3Bpcml0ZWQiLCJ2ZW5nZWZ1bCIsInVuZ2VuZXJvdXMiXX0sImRlcHJhdml0eSI6eyJzeW4iOlsiY29ycnVwdGlvbiIsIndpY2tlZG5lc3MiLCJkZWdlbmVyYWN5IiwiaW1tb3JhbGl0eSJdLCJhbnQiOlsidmlydHVlIiwibW9yYWxpdHkiLCJnb29kbmVzcyIsInB1cml0eSJdfSwiaW5lZmZhYmxlIjp7InN5biI6WyJpbmV4cHJlc3NpYmxlIiwidW5zcGVha2FibGUiLCJpbmRlc2NyaWJhYmxlIiwiYmV5b25kIHdvcmRzIl0sImFudCI6WyJleHByZXNzaWJsZSIsImFydGljdWxhYmxlIiwiZGVzY3JpYmFibGUiLCJvcmRpbmFyeSJdfSwiaW5kZWxpYmxlIjp7InN5biI6WyJwZXJtYW5lbnQiLCJsYXN0aW5nIiwidW5mb3JnZXR0YWJsZSIsImVuZHVyaW5nIl0sImFudCI6WyJlcmFzYWJsZSIsInRlbXBvcmFyeSIsImZvcmdldHRhYmxlIiwiZmxlZXRpbmciXX0sInBlcnZhc2l2ZSI6eyJzeW4iOlsidWJpcXVpdG91cyIsIm9tbmlwcmVzZW50IiwiYWxsLXBlcnZhZGluZyIsIndpZGVzcHJlYWQiXSwiYW50IjpbImxvY2FsaXplZCIsImlzb2xhdGVkIiwiY29udGFpbmVkIiwic3BhcnNlIl19fQ=="))));
+
+// ============================================================
+// REST OF THE JAVASCRIPT (DO NOT MODIFY)
+// ============================================================
+const LS = {
+  get(key, fallback) {
+    try { const v = localStorage.getItem(key); return v !== null ? v : fallback; }
+    catch(e) { return fallback; }
+  },
+  set(key, val) {
+    try { localStorage.setItem(key, val); } catch(e) {}
+  }
+};
+
+function buildGroups() {
+  const n = VOCAB.length, g = 10;
+  const base = Math.floor(n / g);
+  const extra = n % g;
+  const groups = [];
+  let i = 0;
+  for (let k = 0; k < g; k++) {
+    const len = k < extra ? base + 1 : base;
+    groups.push(VOCAB.slice(i, i + len));
+    i += len;
+  }
+  return groups;
+}
+
+const GROUPS = buildGroups();
+const NUM_GROUPS = GROUPS.length;
+
+const S = {
+  gIdx: 0,
+  wIdx: 0,
+  sentTab: 0,
+  starred: new Set(JSON.parse(LS.get('wtb_starred', '[]'))),
+  sentences: JSON.parse(LS.get('wtb_sentences', '{}')),
+  quiz: null,
+  quizDone: {},
+  sqQuiz: null,
+};
+
+function saveStarred() { LS.set('wtb_starred', JSON.stringify([...S.starred])); }
+function saveSentences() { LS.set('wtb_sentences', JSON.stringify(S.sentences)); }
+
+function escReg(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+function highlightWord(text, word) {
+  const e = escReg(word);
+  const re1 = new RegExp('\\b(' + e + ')\\b', 'gi');
+  if (re1.test(text)) return text.replace(re1, '<span class="hl">$1</span>');
+  const root = escReg(word.substring(0, Math.max(4, Math.floor(word.length * 0.72))));
+  const re2 = new RegExp('\\b(' + root + '\\w*)\\b', 'gi');
+  return text.replace(re2, '<span class="hl">$1</span>');
+}
+
+function blankWord(text, word) {
+  const blank = '<span class="blank">___________</span>';
+  const e = escReg(word);
+  const re1 = new RegExp('\\b' + e + '\\b', 'gi');
+  if (re1.test(text)) return text.replace(re1, blank);
+  const root = escReg(word.substring(0, Math.max(4, Math.floor(word.length * 0.72))));
+  const re2 = new RegExp('\\b' + root + '\\w*\\b', 'gi');
+  return text.replace(re2, blank);
+}
+
+function chapterShort(ch) {
+  const m = ch.match(/Part ([IVX]+)[,\s]+Chapter (\d+)/i);
+  if (m) return 'Pt.' + m[1] + ' · Ch.' + m[2];
+  return ch;
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+let toastTimer = null;
+function toast(msg, type = '') {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = 'show' + (type ? ' ' + type : '');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.className = ''; }, 2200);
+}
+
+function speak(word) {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = 'en-US'; u.rate = 0.85;
+    window.speechSynthesis.speak(u);
+  }
+}
+
+function render() {
+  if (!GROUPS.length || !GROUPS[S.gIdx] || !GROUPS[S.gIdx][S.wIdx]) {
+    console.error('No data available');
+    return;
+  }
+  
+  const group = GROUPS[S.gIdx];
+  const entry = group[S.wIdx];
+  const isStarred = S.starred.has(entry.word);
+
+  document.getElementById('groupNumDisplay').textContent = (S.gIdx + 1) + ' / ' + NUM_GROUPS;
+  document.getElementById('prevGroupBtn').disabled = S.gIdx === 0;
+  document.getElementById('nextGroupBtn').disabled = S.gIdx === NUM_GROUPS - 1;
+  renderGroupDots();
+
+  document.getElementById('wordNumDisplay').textContent = S.wIdx + 1;
+  document.getElementById('groupSizeDisplay').textContent = group.length;
+  document.getElementById('prevWordBtn').disabled = S.wIdx === 0;
+  document.getElementById('nextWordBtn').disabled = S.wIdx === group.length - 1;
+
+  const sb = document.getElementById('starBtn');
+  sb.textContent = isStarred ? '★' : '☆';
+  sb.classList.toggle('starred', isStarred);
+
+  document.getElementById('wordDisplay').textContent = entry.word;
+  document.getElementById('pronDisplay').textContent = entry.pron;
+  document.getElementById('chapterBadge').textContent = chapterShort(entry.chapter);
+  document.getElementById('defEn').textContent = entry.def_en;
+  document.getElementById('defZh').textContent = entry.def_zh;
+
+  document.getElementById('tabNovel').classList.toggle('active', S.sentTab === 0);
+  document.getElementById('tabAI').classList.toggle('active', S.sentTab === 1);
+
+  let sentEn, sentZh, sentSource;
+  if (S.sentTab === 0) {
+    sentEn = highlightWord(entry.quote_en, entry.word);
+    sentZh = entry.quote_zh;
+    sentSource = '— ' + BOOK_CONFIG.author + ', <em>' + BOOK_CONFIG.bookName + '</em> · ' + entry.chapter;
+  } else {
+    sentEn = highlightWord(entry.ex_en, entry.word);
+    sentZh = entry.ex_zh;
+    sentSource = '— AI Example · Thematically aligned with <em>' + BOOK_CONFIG.bookName + '</em>';
+  }
+  document.getElementById('sentEn').innerHTML = sentEn;
+  document.getElementById('sentZh').textContent = sentZh;
+  document.getElementById('sentSource').innerHTML = sentSource;
+
+  const sa = SYNAN[entry.word] || { syn: [], ant: [] };
+  document.getElementById('synChips').innerHTML = sa.syn.map(w => `<span class="synan-chip syn">${w}</span>`).join('');
+  document.getElementById('antChips').innerHTML = sa.ant.map(w => `<span class="synan-chip ant">${w}</span>`).join('');
+  document.getElementById('synanBlock').style.display = (sa.syn.length || sa.ant.length) ? 'flex' : 'none';
+
+  document.getElementById('tabSpell').classList.toggle('active', S.sentTab === 2);
+  document.getElementById('spellContent').style.display = S.sentTab === 2 ? 'block' : 'none';
+  document.getElementById('sentenceContent').style.display = S.sentTab === 2 ? 'none' : 'block';
+  if (S.sentTab === 2) renderSpell();
+
+  renderStarredSection();
+  renderMySentences();
+
+  document.getElementById('quizStartDesc').textContent =
+    'Test yourself on Group ' + (S.gIdx + 1) + '. Choose the word, then spell it.';
+  const done = S.quizDone[S.gIdx];
+  const badge = document.getElementById('quizScoreBadge');
+  if (done !== undefined) {
+    badge.style.display = 'inline-block';
+    badge.textContent = done.score + ' / ' + done.total + ' correct';
+  } else {
+    badge.style.display = 'none';
+  }
+
+  const cnt = S.starred.size;
+  document.getElementById('starredCount').textContent = cnt;
+  document.getElementById('starredCountHeader').textContent = cnt;
+}
+
+function renderGroupDots() {
+  const wrap = document.getElementById('groupDots');
+  wrap.innerHTML = '';
+  for (let i = 0; i < NUM_GROUPS; i++) {
+    const d = document.createElement('div');
+    d.className = 'group-dot' +
+      (i === S.gIdx ? ' active' : '') +
+      (S.quizDone[i] !== undefined && i !== S.gIdx ? ' done' : '');
+    wrap.appendChild(d);
+  }
+}
+
+function renderStarredSection() {
+  const list = document.getElementById('starredList');
+  list.innerHTML = '';
+  if (S.starred.size === 0) {
+    list.innerHTML = '<div class="starred-empty">No starred words yet. Tap ☆ on any word to save it.</div>';
+  } else {
+    [...S.starred].forEach(word => {
+      const idx = VOCAB.findIndex(v => v.word === word);
+      if (idx === -1) return;
+      const chip = document.createElement('button');
+      chip.className = 'starred-chip';
+      chip.textContent = word;
+      chip.title = VOCAB[idx].def_en;
+      chip.addEventListener('click', () => navigateToWord(idx));
+      list.appendChild(chip);
+    });
+  }
+  renderStarredQuizStart();
+}
+
+function renderMySentences() {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  const sents = S.sentences[word] || [];
+  const max = 3;
+
+  const counter = document.getElementById('mySentCounter');
+  counter.textContent = sents.length + ' / ' + max;
+  counter.className = 'my-sent-counter' + (sents.length >= max ? ' full' : '');
+
+  const input = document.getElementById('mySentInput');
+  const saveBtn = document.getElementById('mySentSaveBtn');
+  input.disabled = sents.length >= max;
+  saveBtn.disabled = sents.length >= max;
+  input.placeholder = sents.length >= max
+    ? 'Maximum 3 sentences saved ✓'
+    : 'Write your own sentence using "' + word + '"…';
+
+  const list = document.getElementById('mySentList');
+  list.innerHTML = '';
+  sents.forEach((text, i) => {
+    const item = document.createElement('div');
+    item.className = 'my-sent-item';
+    item.innerHTML =
+      '<span class="my-sent-num">' + (i + 1) + '</span>' +
+      '<span class="my-sent-text">' + escapeHTML(text) + '</span>' +
+      '<button class="my-sent-del" data-idx="' + i + '" title="Delete">✕</button>';
+    item.querySelector('.my-sent-del').addEventListener('click', () => deleteSentence(word, i));
+    list.appendChild(item);
+  });
+}
+
+function escapeHTML(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function addSentence() {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  const input = document.getElementById('mySentInput');
+  const text = input.value.trim();
+  if (!text) { toast('Please write a sentence first.', ''); return; }
+  if (!S.sentences[word]) S.sentences[word] = [];
+  if (S.sentences[word].length >= 3) { toast('Max 3 sentences per word.', ''); return; }
+  const wordLower = word.toLowerCase();
+  const rootLower = wordLower.substring(0, Math.max(4, Math.floor(wordLower.length * 0.72)));
+  if (!text.toLowerCase().includes(rootLower)) {
+    toast('💡 Try to use "' + word + '" in your sentence!', '');
+  }
+  S.sentences[word].push(text);
+  saveSentences();
+  input.value = '';
+  renderMySentences();
+  toast('✓ Sentence saved!', 'good');
+}
+
+function deleteSentence(word, idx) {
+  if (!S.sentences[word]) return;
+  S.sentences[word].splice(idx, 1);
+  if (S.sentences[word].length === 0) delete S.sentences[word];
+  saveSentences();
+  renderMySentences();
+}
+
+function renderStarredQuizStart() {
+  const count = S.starred.size;
+  const canStart = count >= 5;
+  document.getElementById('sqDesc').textContent = canStart
+    ? 'Quiz yourself on all ' + count + ' starred words.'
+    : 'Keep starring words to unlock your personal quiz.';
+  document.getElementById('sqStartBtn').style.display = canStart ? 'inline-block' : 'none';
+  document.getElementById('sqUnlockHint').style.display = canStart ? 'none' : 'block';
+  document.getElementById('sqStarredCount').textContent = count;
+  document.getElementById('sqStartArea').style.display = 'block';
+  document.getElementById('sqQuestionArea').style.display = 'none';
+  document.getElementById('sqResult').style.display = 'none';
+}
+
+function startStarredQuiz() {
+  const starredWords = [...S.starred];
+  if (starredWords.length < 5) return;
+
+  const entries = starredWords
+    .map(w => VOCAB.find(v => v.word === w))
+    .filter(Boolean);
+
+  const questions = shuffle(entries);
+  S.sqQuiz = { questions, qIdx: 0, score: 0, answered: false };
+
+  document.getElementById('sqStartArea').style.display = 'none';
+  document.getElementById('sqQuestionArea').style.display = 'block';
+  document.getElementById('sqResult').style.display = 'none';
+  renderSQQuestion();
+}
+
+function renderSQQuestion() {
+  const q = S.sqQuiz;
+  const entry = q.questions[q.qIdx];
+  const total = q.questions.length;
+
+  document.getElementById('sqQNum').textContent = 'Question ' + (q.qIdx + 1) + ' / ' + total;
+  document.getElementById('sqProgressFill').style.width = ((q.qIdx / total) * 100) + '%';
+  document.getElementById('sqSentence').innerHTML = blankWord(entry.quote_en, entry.word);
+
+  const pool = [...S.starred].filter(w => w !== entry.word);
+  const starredDistractors = shuffle(pool).slice(0, 3);
+  const needed = 3 - starredDistractors.length;
+  let extra = [];
+  if (needed > 0) {
+    extra = shuffle(VOCAB.map(v => v.word).filter(w => w !== entry.word && !S.starred.has(w))).slice(0, needed);
+  }
+  const choices = shuffle([entry.word, ...starredDistractors, ...extra].slice(0, 4));
+
+  const labels = ['A', 'B', 'C', 'D'];
+  const container = document.getElementById('sqChoices');
+  container.innerHTML = '';
+  choices.forEach((word, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn';
+    btn.innerHTML = '<span class="choice-label">' + labels[i] + '</span>' + word;
+    btn.dataset.word = word;
+    btn.addEventListener('click', () => checkSQAnswer(word, entry.word, entry.def_en));
+    container.appendChild(btn);
+  });
+
+  const fb = document.getElementById('sqFeedback');
+  fb.style.display = 'none';
+  fb.className = 'quiz-feedback';
+  document.getElementById('sqNextBtn').style.display = 'none';
+  q.answered = false;
+}
+
+function checkSQAnswer(chosen, correct, defHint) {
+  if (S.sqQuiz.answered) return;
+  S.sqQuiz.answered = true;
+
+  document.querySelectorAll('#sqChoices .choice-btn').forEach(btn => {
+    btn.disabled = true;
+    if (btn.dataset.word === correct) btn.classList.add('correct');
+    else if (btn.dataset.word === chosen && chosen !== correct) btn.classList.add('wrong');
+  });
+
+  const fb = document.getElementById('sqFeedback');
+  if (chosen === correct) {
+    S.sqQuiz.score++;
+    fb.className = 'quiz-feedback correct-fb';
+    fb.textContent = '✓ Correct! "' + correct + '" — ' + defHint.split(';')[0] + '.';
+  } else {
+    fb.className = 'quiz-feedback wrong-fb';
+    fb.textContent = '✗ The answer is "' + correct + '" — ' + defHint.split(';')[0] + '.';
+  }
+  fb.style.display = 'block';
+
+  const nextBtn = document.getElementById('sqNextBtn');
+  const isLast = S.sqQuiz.qIdx === S.sqQuiz.questions.length - 1;
+  nextBtn.textContent = isLast ? 'See Results →' : 'Next →';
+  nextBtn.style.display = 'inline-block';
+}
+
+function sqNext() {
+  const q = S.sqQuiz;
+  if (q.qIdx < q.questions.length - 1) {
+    q.qIdx++;
+    renderSQQuestion();
+  } else {
+    const total = q.questions.length;
+    const pct = Math.round((q.score / total) * 100);
+    const emoji = pct >= 80 ? '🎉' : pct >= 60 ? '👍' : '📚';
+    document.getElementById('sqQuestionArea').style.display = 'none';
+    document.getElementById('sqResult').style.display = 'block';
+    document.getElementById('sqProgressFill').style.width = '100%';
+    document.getElementById('sqResultScore').textContent = emoji + ' ' + q.score + ' / ' + total;
+    document.getElementById('sqResultLabel').textContent =
+      pct >= 80 ? 'Excellent — your starred words are solid!' :
+      pct >= 60 ? 'Good progress. Review the ones you missed.' :
+                  'Keep studying — revisit your starred words.';
+  }
+}
+
+function goGroup(idx) {
+  S.gIdx = Math.max(0, Math.min(NUM_GROUPS - 1, idx));
+  S.wIdx = 0;
+  S.sentTab = 0;
+  resetQuizUI();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goWord(idx) {
+  const group = GROUPS[S.gIdx];
+  S.wIdx = Math.max(0, Math.min(group.length - 1, idx));
+  S.sentTab = 0;
+  render();
+}
+
+function navigateToWord(vocabIdx) {
+  let cumulative = 0;
+  for (let g = 0; g < NUM_GROUPS; g++) {
+    if (vocabIdx < cumulative + GROUPS[g].length) {
+      S.gIdx = g;
+      S.wIdx = vocabIdx - cumulative;
+      S.sentTab = 0;
+      resetQuizUI();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    cumulative += GROUPS[g].length;
+  }
+}
+
+function toggleStar() {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  if (S.starred.has(word)) {
+    S.starred.delete(word);
+    toast('Removed from starred', '');
+  } else {
+    S.starred.add(word);
+    toast('⭐ Starred: ' + word, 'gold');
+  }
+  saveStarred();
+  render();
+}
+
+function resetQuizUI() {
+  S.quiz = null;
+  document.getElementById('quizBody').classList.remove('open');
+  document.getElementById('quizToggleIcon').classList.remove('open');
+  document.getElementById('quizStartArea').style.display = 'block';
+  document.getElementById('quizQuestionArea').style.display = 'none';
+  document.getElementById('quizResult').style.display = 'none';
+}
+
+function startQuiz() {
+  const group = GROUPS[S.gIdx];
+  const questions = shuffle(group.map((entry, i) => ({ entry, groupIdx: i })));
+  S.quiz = {
+    questions,
+    qIdx: 0,
+    phase: 1,
+    score: 0,
+    spellScore: 0,
+    answered: false,
+  };
+  document.getElementById('quizStartArea').style.display = 'none';
+  document.getElementById('quizQuestionArea').style.display = 'block';
+  document.getElementById('quizResult').style.display = 'none';
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const q = S.quiz;
+  const { entry } = q.questions[q.qIdx];
+  const total = q.questions.length;
+  const step = q.qIdx * 2 + (q.phase - 1);
+  const totalSteps = total * 2;
+
+  document.getElementById('quizQNum').textContent =
+    'Word ' + (q.qIdx + 1) + ' / ' + total + ' · ' + (q.phase === 1 ? 'Part 1: Choose' : 'Part 2: Spell');
+  document.getElementById('quizProgressFill').style.width = ((step / totalSteps) * 100) + '%';
+
+  document.getElementById('quizNextBtn').style.display = 'none';
+
+  if (q.phase === 1) {
+    document.getElementById('quizPhase1').style.display = 'block';
+    document.getElementById('quizPhase2').style.display = 'none';
+
+    document.getElementById('quizSentence').innerHTML = blankWord(entry.quote_en, entry.word);
+
+    const distractors = shuffle(group.map(w => w.word).filter(w => w !== entry.word)).slice(0, 3);
+    const choices = shuffle([entry.word, ...distractors]);
+    const labels = ['A', 'B', 'C', 'D'];
+    const container = document.getElementById('quizChoices');
+    container.innerHTML = '';
+    choices.forEach((word, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'choice-btn';
+      btn.innerHTML = '<span class="choice-label">' + labels[i] + '</span>' + word;
+      btn.dataset.word = word;
+      btn.addEventListener('click', () => checkAnswer(word, entry.word));
+      container.appendChild(btn);
+    });
+
+    const fb = document.getElementById('quizFeedback');
+    fb.style.display = 'none';
+    fb.className = 'quiz-feedback';
+    q.answered = false;
+
+  } else {
+    document.getElementById('quizPhase1').style.display = 'none';
+    document.getElementById('quizPhase2').style.display = 'block';
+    renderQuizSpell(entry);
+  }
+}
+
+function renderQuizSpell(entry) {
+  const word = entry.word.toLowerCase();
+  document.getElementById('qSpellSentence').innerHTML = highlightWord(entry.ex_en, entry.word)
+    .replace(/<span class="hl">([^<]+)<\/span>/gi, '<span class="hl">_____<\/span>');
+
+  const boxes = document.getElementById('qSpellBoxes');
+  boxes.innerHTML = '';
+  for (let i = 0; i < word.length; i++) {
+    if (word[i] === '-') {
+      const sep = document.createElement('div');
+      sep.style.cssText = 'width:10px;display:flex;align-items:center;justify-content:center;color:var(--muted2);font-weight:900;font-size:1.2rem;';
+      sep.textContent = '-';
+      boxes.appendChild(sep);
+    } else {
+      const b = document.createElement('div');
+      b.className = 'spell-box' + (i === 0 ? ' cursor' : '');
+      b.dataset.idx = i;
+      boxes.appendChild(b);
+    }
+  }
+  const inp = document.getElementById('qSpellInput');
+  inp.value = '';
+  inp.placeholder = word.length + ' letters';
+  const fb = document.getElementById('qSpellFeedback');
+  fb.style.display = 'none';
+  fb.className = 'quiz-feedback';
+  document.getElementById('qSpellRevealBtn').style.display = 'block';
+  updateQSpellBoxes('');
+}
+
+function updateQSpellBoxes(typed) {
+  const entry = S.quiz.questions[S.quiz.qIdx].entry;
+  const word = entry.word.toLowerCase().replace(/-/g, '');
+  const t = typed.toLowerCase();
+  const allBoxes = document.querySelectorAll('#qSpellBoxes .spell-box');
+  allBoxes.forEach((b, i) => {
+    b.className = 'spell-box';
+    if (i < t.length) { b.textContent = t[i]; b.classList.add('filled'); }
+    else { b.textContent = ''; if (i === t.length) b.classList.add('cursor'); }
+  });
+}
+
+function checkQuizSpelling() {
+  const entry = S.quiz.questions[S.quiz.qIdx].entry;
+  const word = entry.word.toLowerCase();
+  const typed = document.getElementById('qSpellInput').value.trim().toLowerCase();
+  const fb = document.getElementById('qSpellFeedback');
+  if (!typed) { toast('Type the word first!', ''); return; }
+
+  const allBoxes = document.querySelectorAll('#qSpellBoxes .spell-box');
+  const wordClean = word.replace(/-/g, '');
+  const typedClean = typed.replace(/-/g, '');
+
+  if (typedClean === wordClean) {
+    S.quiz.spellScore++;
+    allBoxes.forEach(b => { b.className = 'spell-box correct'; });
+    fb.className = 'quiz-feedback correct-fb';
+    fb.textContent = '✓ Perfect spelling!';
+    toast('✓ Spelled correctly!', 'good');
+  } else {
+    const wordArr = wordClean.split('');
+    allBoxes.forEach((b, i) => {
+      b.className = 'spell-box';
+      const ch = typedClean[i] || '';
+      b.textContent = ch || wordArr[i];
+      if (!ch) b.classList.add('wrong');
+      else if (ch === wordArr[i]) b.classList.add('correct');
+      else { b.classList.add('wrong'); b.textContent = ch; }
+    });
+    fb.className = 'quiz-feedback wrong-fb';
+    fb.textContent = '✗ The word is "' + entry.word + '".';
+  }
+  fb.style.display = 'block';
+  document.getElementById('qSpellRevealBtn').style.display = 'none';
+  const isLast = S.quiz.qIdx === S.quiz.questions.length - 1;
+  const nextBtn = document.getElementById('quizNextBtn');
+  nextBtn.textContent = isLast ? 'See Results →' : 'Next Word →';
+  nextBtn.style.display = 'inline-block';
+}
+
+function checkAnswer(chosen, correct) {
+  if (S.quiz.answered) return;
+  S.quiz.answered = true;
+
+  const btns = document.querySelectorAll('.choice-btn');
+  btns.forEach(btn => {
+    btn.disabled = true;
+    if (btn.dataset.word === correct) btn.classList.add('correct');
+    else if (btn.dataset.word === chosen && chosen !== correct) btn.classList.add('wrong');
+  });
+
+  const fb = document.getElementById('quizFeedback');
+  if (chosen === correct) {
+    S.quiz.score++;
+    fb.className = 'quiz-feedback correct-fb';
+    fb.textContent = '✓ Correct! "' + correct + '" is right.';
+  } else {
+    fb.className = 'quiz-feedback wrong-fb';
+    fb.textContent = '✗ The answer is "' + correct + '".';
+  }
+  fb.style.display = 'block';
+
+  const nextBtn = document.getElementById('quizNextBtn');
+  nextBtn.textContent = 'Next: Spell It →';
+  nextBtn.style.display = 'inline-block';
+}
+
+function quizNext() {
+  const q = S.quiz;
+  const total = q.questions.length;
+  if (q.phase === 1) {
+    q.phase = 2;
+    renderQuestion();
+  } else if (q.qIdx < total - 1) {
+    q.qIdx++;
+    q.phase = 1;
+    renderQuestion();
+  } else {
+    const mcPct = Math.round((q.score / total) * 100);
+    const spPct = Math.round((q.spellScore / total) * 100);
+    const combined = q.score + q.spellScore;
+    const combMax = total * 2;
+    const emoji = mcPct >= 80 ? '🎉' : mcPct >= 60 ? '👍' : '📚';
+    document.getElementById('quizQuestionArea').style.display = 'none';
+    document.getElementById('quizResult').style.display = 'block';
+    document.getElementById('quizProgressFill').style.width = '100%';
+    document.getElementById('quizResultScore').textContent = emoji + ' ' + combined + ' / ' + combMax;
+    document.getElementById('quizResultLabel').textContent =
+      '📖 Choose: ' + q.score + '/' + total + '  ·  ✏️ Spell: ' + q.spellScore + '/' + total + (
+        mcPct >= 80 && spPct >= 80 ? '  —  Outstanding!' :
+        mcPct >= 60 ? '  —  Good work! Review the ones you missed.' :
+        '  —  Keep studying — you\'ll get there!'
+      );
+    S.quizDone[S.gIdx] = { score: combined, total: combMax };
+    render();
+  }
+}
+
+function renderSpell() {
+  const entry = GROUPS[S.gIdx][S.wIdx];
+  const word = entry.word.toLowerCase();
+
+  document.getElementById('spellSentence').innerHTML = highlightWord(entry.ex_en, entry.word)
+    .replace(/<span class="hl">([^<]+)<\/span>/gi, '<span class="hl">_____</span>');
+
+  const boxes = document.getElementById('spellBoxes');
+  boxes.innerHTML = '';
+  for (let i = 0; i < word.length; i++) {
+    if (word[i] === '-') {
+      const sep = document.createElement('div');
+      sep.style.cssText = 'width:10px;display:flex;align-items:center;justify-content:center;color:var(--muted2);font-weight:900;font-size:1.2rem;';
+      sep.textContent = '-';
+      boxes.appendChild(sep);
+    } else {
+      const b = document.createElement('div');
+      b.className = 'spell-box' + (i === 0 ? ' cursor' : '');
+      b.dataset.idx = i;
+      boxes.appendChild(b);
+    }
+  }
+
+  const inp = document.getElementById('spellInput');
+  inp.value = '';
+  inp.placeholder = word.length + ' letters';
+  document.getElementById('spellFeedback').style.display = 'none';
+  document.getElementById('spellFeedback').className = 'spell-feedback';
+  document.getElementById('spellRevealBtn').style.display = 'block';
+  updateBoxes('');
+}
+
+function updateBoxes(typed) {
+  const entry = GROUPS[S.gIdx][S.wIdx];
+  const word = entry.word.toLowerCase().replace(/-/g, '');
+  const t = typed.toLowerCase();
+  const allBoxes = document.querySelectorAll('.spell-box');
+
+  allBoxes.forEach((b, i) => {
+    b.className = 'spell-box';
+    if (i < t.length) {
+      b.textContent = t[i];
+      b.classList.add('filled');
+    } else {
+      b.textContent = '';
+      if (i === t.length) b.classList.add('cursor');
+    }
+  });
+}
+
+function checkSpelling() {
+  const entry = GROUPS[S.gIdx][S.wIdx];
+  const word = entry.word.toLowerCase();
+  const typed = document.getElementById('spellInput').value.trim().toLowerCase();
+  const fb = document.getElementById('spellFeedback');
+
+  if (!typed) { toast('Type the word first!', ''); return; }
+
+  const allBoxes = document.querySelectorAll('.spell-box');
+  const wordClean = word.replace(/-/g, '');
+  const typedClean = typed.replace(/-/g, '');
+
+  if (typedClean === wordClean) {
+    allBoxes.forEach(b => { b.className = 'spell-box correct'; b.textContent = b.textContent || ''; });
+    fb.className = 'spell-feedback ok';
+    fb.textContent = '✓ Correct! You spelled "' + entry.word + '" perfectly.';
+    toast('✓ Spelled correctly!', 'good');
+  } else {
+    const wordArr = wordClean.split('');
+    allBoxes.forEach((b, i) => {
+      b.className = 'spell-box';
+      const ch = typedClean[i] || '';
+      b.textContent = ch || wordArr[i];
+      if (!ch)          b.classList.add('wrong');
+      else if (ch === wordArr[i]) b.classList.add('correct');
+      else              { b.classList.add('wrong'); b.textContent = ch; }
+    });
+    fb.className = 'spell-feedback err';
+    fb.textContent = '✗ Not quite. The word is "' + entry.word + '".';
+  }
+  fb.style.display = 'block';
+  document.getElementById('spellRevealBtn').style.display = 'none';
+}
+
+document.getElementById('prevGroupBtn').addEventListener('click', () => goGroup(S.gIdx - 1));
+document.getElementById('nextGroupBtn').addEventListener('click', () => goGroup(S.gIdx + 1));
+document.getElementById('prevWordBtn').addEventListener('click', () => goWord(S.wIdx - 1));
+document.getElementById('nextWordBtn').addEventListener('click', () => goWord(S.wIdx + 1));
+document.getElementById('starBtn').addEventListener('click', toggleStar);
+document.getElementById('speakBtn').addEventListener('click', () => speak(GROUPS[S.gIdx][S.wIdx].word));
+document.getElementById('speakBtn2').addEventListener('click', () => speak(GROUPS[S.gIdx][S.wIdx].word));
+document.getElementById('tabNovel').addEventListener('click', () => { S.sentTab = 0; render(); });
+document.getElementById('tabAI').addEventListener('click',   () => { S.sentTab = 1; render(); });
+document.getElementById('tabSpell').addEventListener('click', () => { S.sentTab = 2; render(); });
+document.getElementById('mySentSaveBtn').addEventListener('click', addSentence);
+document.getElementById('mySentInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); addSentence(); }
+});
+document.getElementById('sqStartBtn').addEventListener('click', startStarredQuiz);
+document.getElementById('sqNextBtn').addEventListener('click', sqNext);
+document.getElementById('sqRetryBtn').addEventListener('click', startStarredQuiz);
+document.getElementById('sqResetBtn').addEventListener('click', renderStarredQuizStart);
+document.getElementById('quizHeader').addEventListener('click', () => {
+  const body = document.getElementById('quizBody');
+  const icon = document.getElementById('quizToggleIcon');
+  const open = body.classList.toggle('open');
+  icon.classList.toggle('open', open);
+});
+document.getElementById('quizStartBtn').addEventListener('click', startQuiz);
+document.getElementById('quizSkipBtn').addEventListener('click', () => {
+  document.getElementById('quizBody').classList.remove('open');
+  document.getElementById('quizToggleIcon').classList.remove('open');
+});
+document.getElementById('qSpellInput').addEventListener('input', e => {
+  updateQSpellBoxes(e.target.value);
+});
+document.getElementById('qSpellInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); checkQuizSpelling(); }
+});
+document.getElementById('qSpellCheckBtn').addEventListener('click', checkQuizSpelling);
+document.getElementById('qSpellRevealBtn').addEventListener('click', () => {
+  const entry = S.quiz.questions[S.quiz.qIdx].entry;
+  const fb = document.getElementById('qSpellFeedback');
+  fb.className = 'quiz-feedback wrong-fb';
+  fb.textContent = 'The word is "' + entry.word + '". Try again next time!';
+  fb.style.display = 'block';
+  document.getElementById('qSpellRevealBtn').style.display = 'none';
+  const allBoxes = document.querySelectorAll('#qSpellBoxes .spell-box');
+  const wordClean = entry.word.toLowerCase().replace(/-/g,'');
+  allBoxes.forEach((b, i) => { b.className = 'spell-box wrong'; b.textContent = wordClean[i] || ''; });
+  const isLast = S.quiz.qIdx === S.quiz.questions.length - 1;
+  const nextBtn = document.getElementById('quizNextBtn');
+  nextBtn.textContent = isLast ? 'See Results →' : 'Next Word →';
+  nextBtn.style.display = 'inline-block';
+});
+document.getElementById('quizNextBtn').addEventListener('click', quizNext);
+document.getElementById('quizRetryBtn').addEventListener('click', () => {
+  document.getElementById('quizResult').style.display = 'none';
+  document.getElementById('quizStartArea').style.display = 'block';
+});
+document.getElementById('quizCloseBtn').addEventListener('click', () => {
+  document.getElementById('quizBody').classList.remove('open');
+  document.getElementById('quizToggleIcon').classList.remove('open');
+});
+document.getElementById('starredHeader').addEventListener('click', () => {
+  const body = document.getElementById('starredBody');
+  const icon = document.getElementById('starredToggleIcon');
+  const open = body.classList.toggle('open');
+  icon.classList.toggle('open', open);
+});
+document.getElementById('starredToggleBtn').addEventListener('click', () => {
+  const body = document.getElementById('starredBody');
+  const icon = document.getElementById('starredToggleIcon');
+  body.classList.add('open');
+  icon.classList.add('open');
+  document.getElementById('starredSection').scrollIntoView({ behavior: 'smooth' });
+});
+document.getElementById('spellInput').addEventListener('input', e => {
+  updateBoxes(e.target.value);
+});
+document.getElementById('spellInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); checkSpelling(); }
+});
+document.getElementById('spellCheckBtn').addEventListener('click', checkSpelling);
+document.getElementById('spellRevealBtn').addEventListener('click', () => {
+  const word = GROUPS[S.gIdx][S.wIdx].word;
+  const fb = document.getElementById('spellFeedback');
+  fb.className = 'spell-feedback err';
+  fb.textContent = 'The word is "' + word + '". Try again next time!';
+  fb.style.display = 'block';
+  document.getElementById('spellRevealBtn').style.display = 'none';
+  const allBoxes = document.querySelectorAll('.spell-box');
+  const wordClean = word.toLowerCase().replace(/-/g,'');
+  allBoxes.forEach((b, i) => {
+    b.className = 'spell-box wrong';
+    b.textContent = wordClean[i] || '';
+  });
+});
+document.addEventListener('keydown', e => {
+  const tag = document.activeElement.tagName;
+  if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+  switch(e.key) {
+    case 'ArrowRight': e.preventDefault(); goWord(S.wIdx + 1); break;
+    case 'ArrowLeft':  e.preventDefault(); goWord(S.wIdx - 1); break;
+    case 'ArrowUp':    e.preventDefault(); goGroup(S.gIdx - 1); break;
+    case 'ArrowDown':  e.preventDefault(); goGroup(S.gIdx + 1); break;
+    case 's': case 'S': toggleStar(); break;
+    case 'p': case 'P': speak(GROUPS[S.gIdx][S.wIdx].word); break;
+    case '1': S.sentTab = 0; render(); break;
+    case '2': S.sentTab = 1; render(); break;
+  }
+});
+
+// Initialize
+if (VOCAB.length > 1) {
+  render();
+} else {
+  document.getElementById('wordDisplay').textContent = 'Add Data';
+  document.getElementById('defEn').textContent = 'Please paste your 100 vocabulary words into the VOCAB array.';
+}
+</script>
+</body>
+</html>
