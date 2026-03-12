@@ -830,6 +830,18 @@ footer {
 .spell-feedback.err { background: var(--bad12);  color: var(--bad);  border: 1px solid var(--bad55); }
 .spell-hint-row { text-align: center; margin-bottom: 10px; }
 .spell-hint-text { font-size: .78rem; color: var(--muted2); font-style: italic; }
+
+/* ── Print button ─────────────────────────────────────── */
+.print-btn { margin-left: 8px; }
+.header-star-row { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; }
+
+/* ── Print styles ─────────────────────────────────────── */
+@media print {
+  body * { visibility: hidden; }
+  #printContainer, #printContainer * { visibility: visible; }
+  #printContainer { display: block !important; position: absolute; inset: 0; background: white; }
+}
+
 </style>
 </head>
 <body>
@@ -843,6 +855,7 @@ footer {
     <div class="book-credit">100 words &middot; 100 sentences &middot; Aldous Huxley's Brave New World</div>
     <div class="header-star-row">
       <button class="header-badge" id="starredToggleBtn">⭐ Starred Words (<span id="starredCountHeader">0</span>)</button>
+      <button class="header-badge print-btn" id="printBtn" onclick="openPrintModal()">🖨️ Print</button>
     </div>
   </div>
 
@@ -1054,8 +1067,8 @@ const VOCAB = [
     "pron": "/ˌpriːˈdɛstɪnd/",
     "def_en": "determined in advance by divine will or fate; having one's future fixed before birth",
     "def_zh": "预先注定的；命中注定的",
-    "quote_en": "Each one of us, of course, goes through life inside a bottle. But if we happen to be Alphas, our bottles are, relatively speaking, enormous. We should suffer acutely if we were confined in a smaller space. You cannot pour upper-caste champagne surrogate into lower-caste bottles.",
-    "quote_zh": "当然，我们每个人都在瓶子里度过一生。但如果我们碰巧是阿尔法，我们的瓶子相对来说是巨大的。如果我们被关在更小的空间里，我们会感到极度痛苦。你不能把上等阶级的香槟代用品灌进下等阶级的瓶子里。",
+    "quote_en": "Heredity, date of fertilization, membership of Bokanovsky Group — details were transferred from test-tube to bottle. No longer anonymous, but named, identified, the procession marched slowly on; on through an opening in the wall, slowly on into the Social Predestination Room.",
+    "quote_zh": "遗传、受精日期、博卡诺夫斯基小组的成员资格——这些细节从试管转移到瓶子里。不再是匿名的，而是被命名、被识别的，这支队伍缓缓前行；穿过墙上的一个开口，缓缓走进了社会预定室。",
     "ex_en": "In a society where every soul is predestined to a caste from the moment of fertilization, the very concept of self-determination becomes a dangerous illusion.",
     "ex_zh": "在一个每个灵魂从受精之时就被预先注定属于某一阶级的社会里，自我决定的概念本身就成了一种危险的幻觉。",
     "chapter": "Chapter 1"
@@ -1087,8 +1100,8 @@ const VOCAB = [
     "pron": "/ˌhɪpnəʊˈpiːdiə/",
     "def_en": "sleep-teaching; the process of instilling beliefs and behaviors into the subconscious mind during sleep",
     "def_zh": "睡眠教学法；催眠教育；在睡眠中灌输信念的过程",
-    "quote_en": "Till at last the child's mind is these suggestions, and the sum of the suggestions is the child's mind. And not the child's mind only. The adult's mind too — all his life long. The mind that judges and desires and decides — made up of these suggestions. But all these suggestions are our suggestions! Suggestions from the State.",
-    "quote_zh": "直到最后孩子的心灵就是这些暗示，而这些暗示的总和就是孩子的心灵。而且不仅仅是孩子的心灵，成年人的心灵也是如此——贯穿他整个生命。那个做出判断、产生欲望、做出决定的心灵——就是由这些暗示组成的。但所有这些暗示都是我们的暗示！来自国家的暗示。",
+    "quote_en": "The principle of sleep-teaching, or hypnopaedia, had been discovered. The D.H.C. made an impressive pause. The principle had been discovered; but many, many years were to elapse before that principle was usefully applied.",
+    "quote_zh": "睡眠教学的原理，即催眠教育的原理，已经被发现了。主任作了一个令人印象深刻的停顿。这一原理已经被发现了；但在这一原理被有效应用之前，还要经过许多许多年。",
     "ex_en": "Hypnopaedia does not teach children what to think — it teaches them that they cannot think otherwise, which is a far more thorough and terrifying form of control.",
     "ex_zh": "催眠教育并不是教孩子们怎么思考——而是教会他们无法以另一种方式思考，这是一种更彻底、更令人恐惧的控制形式。",
     "chapter": "Chapter 2"
@@ -1098,11 +1111,11 @@ const VOCAB = [
     "pron": "/ˈsʌrəɡət/",
     "def_en": "a substitute, especially a person or thing acting in place of another; an artificial replacement for something natural",
     "def_zh": "代替物；替代品；代理人",
-    "quote_en": "Stability, said the Controller, stability. No civilization without social stability. No social stability without individual stability. And everyone belongs to everyone else.",
-    "quote_zh": "稳定，控制者说，稳定。没有社会稳定就没有文明。没有个人稳定就没有社会稳定。而且每个人都属于其他所有人。",
+    "quote_en": "Made them taste the rich blood surrogate on which it fed. Explained why it had to be stimulated with placentine and thyroxin. Told them of the corpus luteum extract.",
+    "quote_zh": "让他们品尝胚胎赖以为生的丰富血液替代品。解释了为什么必须用胎盘素和甲状腺素刺激它。向他们讲述了黄体提取物。",
     "ex_en": "When soma becomes a surrogate for genuine happiness and television a surrogate for genuine connection, the human soul quietly starves beneath a surface of contentment.",
     "ex_zh": "当索麻成为真正幸福的替代品，电视成为真正连接的替代品时，人类的灵魂就在满足的表象下悄然饥渴枯萎。",
-    "chapter": "Chapter 3"
+    "chapter": "Chapter 1"
   },
   {
     "word": "soliloquizing",
@@ -1120,19 +1133,19 @@ const VOCAB = [
     "pron": "/kənˈdɪʃənɪŋ/",
     "def_en": "the process of training or accustoming a person or animal to behave in a certain way through repeated exposure to stimuli; behavioral programming",
     "def_zh": "条件反射训练；心理调适；行为塑造",
-    "quote_en": "Alpha children wear grey. They work much harder than we do, because they're so frightfully clever. I'm really awfully glad I'm a Beta, because I don't work so hard.",
-    "quote_zh": "阿尔法级的孩子穿灰色衣服。他们比我们努力得多，因为他们非常聪明。我真的非常庆幸自己是贝塔级，因为我不需要那么努力工作。",
+    "quote_en": "Over the main entrance the words, CENTRAL LONDON HATCHERY AND CONDITIONING CENTRE, and, in a shield, the World State's motto, COMMUNITY, IDENTITY, STABILITY.",
+    "quote_zh": "正门入口的上方写着中伦敦生育与培育中心，在一面徽章上刻着世界国的格言：集体、身份、稳定。",
     "ex_en": "The most insidious form of conditioning is not the one that produces fear, but the one that produces gratitude — making its victims love the very chains that bind them.",
     "ex_zh": "最隐秘的条件反射训练不是那种产生恐惧的，而是那种产生感激的——让受害者爱上捆绑他们的枷锁。",
-    "chapter": "Chapter 2"
+    "chapter": "Chapter 1"
   },
   {
     "word": "inculcate",
     "pron": "/ɪnˈkʌlkeɪt/",
     "def_en": "to instill an attitude, idea, or habit by persistent instruction; to teach something by frequent repetition",
     "def_zh": "反复灌输；谆谆教诲；通过反复教导使牢记",
-    "quote_en": "Not so much like drops of water, though water, it is true, can wear holes in the hardest granite; rather, drops of liquid sealing-wax, drops that adhere, incrust, incorporate themselves with what they fall on.",
-    "quote_zh": "与其说像水滴——尽管水滴确实能在最坚硬的花岗岩上凿出孔洞——不如说是液态封蜡的滴落，这些滴落会黏附、结壳、与它们落在的东西融为一体。",
+    "quote_en": "Wordless conditioning is crude and wholesale; cannot bring home the finer distinctions, cannot inculcate the more complex courses of behaviour. For that there must be words, but words without reason. In brief, hypnopaedia.",
+    "quote_zh": "无字的条件反射训练是粗糙而笼统的；无法传达更精细的区别，无法灌输更复杂的行为模式。为此必须有语言，但是没有理性的语言。简而言之，就是催眠教育。",
     "ex_en": "To inculcate an idea into a child before the age of reason is to build a wall inside the mind — one so perfectly camouflaged that the prisoner never thinks to look for the door.",
     "ex_zh": "在理性形成之前向孩子灌输某种思想，就是在心灵内部筑起一堵墙——这堵墙伪装得如此完美，以至于囚徒永远不会想到去寻找那扇门。",
     "chapter": "Chapter 2"
@@ -1164,8 +1177,8 @@ const VOCAB = [
     "pron": "/ˌprɒmɪˈskjuːɪti/",
     "def_en": "having many casual sexual relationships; indiscriminate mingling or mixing",
     "def_zh": "性行为混乱；随意性；滥交",
-    "quote_en": "Everyone belongs to everyone else, after all. And if you happen to disagree with what the Controllers ordain — well, there's always soma to calm your anger, to reconcile you to your enemies, to make you patient and long-suffering.",
-    "quote_zh": "毕竟，每个人都属于其他所有人。如果你碰巧不同意控制者的安排——好吧，总还有索麻可以平息你的愤怒，让你与敌人和解，让你变得耐心而忍耐。",
+    "quote_en": "\"Somehow,\" she mused, \"I hadn't been feeling very keen on promiscuity lately. There are times when one doesn't.\" \"But one's got to make the effort,\" said Fanny sententiously, \"one's got to play the game.\"",
+    "quote_zh": "\"不知为何，\"她沉思道，\"我最近对混交没什么热情。有时候就是这样。\"\"但是一个人必须努力，\"范妮煞有介事地说，\"一个人必须遵守规则。\"",
     "ex_en": "By mandating promiscuity and mocking fidelity, the State discovered a perfect technique for preventing the one thing it feared most: two people who belong only to each other.",
     "ex_zh": "通过强制推行混乱的性关系并嘲笑忠诚，国家找到了防止其最恐惧之事的完美技术：两个只属于彼此的人。",
     "chapter": "Chapter 3"
@@ -1175,11 +1188,11 @@ const VOCAB = [
     "pron": "/vɪˈvɪpərəs/",
     "def_en": "bringing forth live young that have developed inside the body of the parent; relating to live birth (as opposed to egg-laying)",
     "def_zh": "胎生的；胎生动物的；（与卵生相对）",
-    "quote_en": "The Nine Years' War, the great Economic Collapse. There was a choice between World Control and destruction. Between stability and — Our Ford had been the first to reveal the appalling dangers of family life.",
-    "quote_zh": "九年战争，大经济崩溃。在世界控制与毁灭之间有一个选择。在稳定与……我们的福特曾经是第一个揭示家庭生活可怕危险的人。",
+    "quote_en": "Identical twins — but not in piddling twos and threes as in the old viviparous days, when an egg would sometimes accidentally divide; actually by dozens, by scores at a time.",
+    "quote_zh": "同卵双胞胎——但不是像过去胎生年代那样可怜兮兮地生两三个，那时候卵子有时会偶然分裂；而是一次就有几十个、成打成打地生。",
     "ex_en": "The word 'mother' becomes an obscenity in a world that has abolished viviparous birth — for what is more subversive than a love that requires no State permission?",
     "ex_zh": "在一个废除了胎生的世界里，'母亲'这个词变成了一种猥亵——因为什么比一种不需要国家许可的爱更具颠覆性呢？",
-    "chapter": "Chapter 3"
+    "chapter": "Chapter 1"
   },
   {
     "word": "erotic",
@@ -1197,33 +1210,33 @@ const VOCAB = [
     "pron": "/ˌsɒlɪˈdærɪti/",
     "def_en": "unity or agreement of feeling or action among individuals with a common interest; mutual support within a group",
     "def_zh": "团结；连带关系；共同体意识",
-    "quote_en": "Ford, we are twelve; oh, make us one, Like drops within the Social River; Oh, make us now together run As swiftly as thy shining Flivver.",
-    "quote_zh": "福特啊，我们十二人；哦，让我们合而为一，像社会之河中的水滴；哦，让我们现在一起奔流，如你那闪亮的小汽车般迅速。",
+    "quote_en": "\"We have the World State now. And Ford's Day celebrations, and Community Sings, and Solidarity Services.\" \"Ford, how I hate them!\" Bernard Marx was thinking.",
+    "quote_zh": "\"我们现在有世界国了。有福特日庆典，有社区合唱，有团结服务。\"\"福特啊，我是多么憎恨它们！\"伯纳德·马克思心想。",
     "ex_en": "True solidarity is born from shared suffering and freely chosen loyalty; manufactured solidarity — the kind that arrives in a pill — is merely obedience wearing a costume.",
     "ex_zh": "真正的团结诞生于共同的苦难和自由选择的忠诚；人为制造的团结——那种装在药丸里的团结——不过是披着外衣的服从。",
-    "chapter": "Chapter 5"
+    "chapter": "Chapter 3"
   },
   {
     "word": "benevolent",
     "pron": "/bəˈnevələnt/",
     "def_en": "well meaning and kindly; expressing goodwill; disposed to do good",
     "def_zh": "仁慈的；慈善的；善意的",
-    "quote_en": "The Controllers had everything worked out. Everybody was happy now. That was the prime requisite and the conditioning of O'Brien's speech. Happiness was mandatory.",
-    "quote_zh": "控制者们已经把一切都安排好了。现在每个人都幸福快乐。这是首要条件，也是幸福演讲的前提。幸福是强制性的。",
+    "quote_en": "In the red twilight it was as though some enormous dove were hovering benevolently over the prone or supine dancers. Tenderly the deep Voice crooned and cooed.",
+    "quote_zh": "在红色的暮光中，仿佛某只巨大的鸽子正慈爱地在俯卧或仰卧的舞者们上方盘旋。那低沉的声音温柔地哼唱着、喃喃着。",
     "ex_en": "The most dangerous tyrant is the benevolent one — the ruler who genuinely believes he is saving you from the burden of your own freedom.",
     "ex_zh": "最危险的暴君是仁慈的那一位——真诚地相信自己正在把你从自由重担中拯救出来的统治者。",
-    "chapter": "Chapter 16"
+    "chapter": "Chapter 5"
   },
   {
-    "word": "lambent",
-    "pron": "/ˈlæmbənt/",
-    "def_en": "softly bright or radiant; (of wit or humor) lightly brilliant; flickering gently over a surface",
-    "def_zh": "轻轻闪烁的；温柔明亮的；（才思）活跃的",
-    "quote_en": "The light was frozen, dead, a ghost. Only from the yellow barrels of the microscopes did it borrow a certain rich and living substance, lying along the polished tubes like butter, streak after luscious streak in long recession down the work tables.",
-    "quote_zh": "灯光凝滞而死气沉沉，像是一个幽灵。只有在显微镜的黄色镜筒上它才折射出一丝生机，那些显微镜和擦亮的试管放在一起，像一块块美味的黄油，在工作台上摆了长长的一列。",
-    "ex_en": "There is something lambent and irreducible about a human mind genuinely alive to the world — a quality no conditioning, however thorough, can entirely extinguish.",
-    "ex_zh": "一个真正对世界充满活力的人类心灵具有某种温柔闪耀、不可化约的品质——无论多么彻底的条件反射训练都无法完全熄灭这种品质。",
-    "chapter": "Chapter 1"
+    "word": "moribund",
+    "pron": "/ˈmɒrɪbʌnd/",
+    "def_en": "at the point of death; in terminal decline; lacking vitality or vigor",
+    "def_zh": "垂死的；濒死的；没有活力的",
+    "quote_en": "At the foot of every bed, confronting its moribund occupant, was a television box. Television was left on, a running tap, from morning till night.",
+    "quote_zh": "每张床的床脚处，面对着垂死的占用者，是一台电视机。电视从早到晚开着，像一个流水的龙头。",
+    "ex_en": "A civilization that cannot imagine its own death is already moribund — for only the willingness to face extinction gives a culture the urgency to ask what, precisely, it is worth preserving.",
+    "ex_zh": "一个无法想象自身死亡的文明已经是垂死的——因为只有愿意面对消亡，一种文化才有紧迫感去追问，究竟什么是值得保存的。",
+    "chapter": "Chapter 14"
   },
   {
     "word": "callow",
@@ -1241,11 +1254,11 @@ const VOCAB = [
     "pron": "/ˌsentrɪˈfjuːɡəl/",
     "def_en": "moving or tending to move away from a center; relating to the outward force in rotating systems",
     "def_zh": "离心的；向外扩散的；离心力的",
-    "quote_en": "Slowly, majestically, with a faint humming of machinery, the Conveyors moved forward, thirty-three centimetres an hour. In the red darkness glinted innumerable rubies.",
-    "quote_zh": "缓慢地、庄严地，伴随着机器轻微的嗡嗡声，传送带以每小时三十三厘米的速度向前移动。在红色的黑暗中，无数颗红宝石闪闪发光。",
+    "quote_en": "The Director and his students stood for a short time watching a game of Centrifugal Bumble-puppy. Twenty children were grouped in a circle round a chrome steel tower.",
+    "quote_zh": "主任和学生们站了片刻，观看一场离心保龄球比赛。二十个孩子围成一圈，聚集在一座镀铬钢塔周围。",
     "ex_en": "The centrifugal force of a truly free thought — one that spins outward from received wisdom — is always more than a comfortable society can safely contain.",
     "ex_zh": "一个真正自由的思想的离心力——那种从既有智慧向外旋转的思想——总是超出一个舒适社会能够安全容纳的范围。",
-    "chapter": "Chapter 1"
+    "chapter": "Chapter 3"
   },
   {
     "word": "melancholy",
@@ -2154,7 +2167,7 @@ const VOCAB = [
 // ============================================================
 // SYNONYMS/ANTONYMS DATA
 // ============================================================
-const SYNAN = JSON.parse(decodeURIComponent(escape(atob("eyJwcmVkZXN0aW5lZCI6eyJzeW4iOlsiZmF0ZWQiLCJvcmRhaW5lZCIsInByZW9yZGFpbmVkIiwiZm9yZW9yZGFpbmVkIl0sImFudCI6WyJhY2NpZGVudGFsIiwic3BvbnRhbmVvdXMiLCJjaG9zZW4iLCJjb250aW5nZW50Il19LCJib2thbm92c2tpZmllZCI6eyJzeW4iOlsiY2xvbmVkIiwicmVwbGljYXRlZCIsIm1hc3MtcHJvZHVjZWQiLCJkdXBsaWNhdGVkIl0sImFudCI6WyJ1bmlxdWUiLCJpbmRpdmlkdWFsIiwic2luZ3VsYXIiLCJvcmlnaW5hbCJdfSwicG5ldW1hdGljIjp7InN5biI6WyJidXhvbSIsImN1cnZhY2VvdXMiLCJwbHVtcCIsInZvbHVwdHVvdXMiXSwiYW50IjpbInNwYXJlIiwibGVhbiIsImFuZ3VsYXIiLCJnYXVudCJdfSwiaHlwbm9wYWVkaWEiOnsic3luIjpbInNsZWVwLWxlYXJuaW5nIiwic3VibGltaW5hbCBjb25kaXRpb25pbmciLCJzdWJjb25zY2lvdXMgaW5kb2N0cmluYXRpb24iLCJtaW5kLXByb2dyYW1taW5nIl0sImFudCI6WyJjcml0aWNhbCB0aGlua2luZyIsImluZGVwZW5kZW50IGxlYXJuaW5nIiwiY29uc2Npb3VzIGVkdWNhdGlvbiIsInJhdGlvbmFsIGlucXVpcnkiXX0sInN1cnJvZ2F0ZSI6eyJzeW4iOlsic3Vic3RpdHV0ZSIsInJlcGxhY2VtZW50IiwicHJveHkiLCJzdGFuZC1pbiJdLCJhbnQiOlsib3JpZ2luYWwiLCJnZW51aW5lIiwiYXV0aGVudGljIiwicmVhbCJdfSwic29saWxvcXVpemluZyI6eyJzeW4iOlsibW9ub2xvZ3VpbmciLCJtdXNpbmcgYWxvdWQiLCJ0aGlua2luZyBhbG91ZCIsInJ1bWluYXRpbmciXSwiYW50IjpbImRpYWxvZ3VpbmciLCJjb252ZXJzaW5nIiwibGlzdGVuaW5nIiwiY29tbXVuaWNhdGluZyJdfSwiY29uZGl0aW9uaW5nIjp7InN5biI6WyJwcm9ncmFtbWluZyIsInRyYWluaW5nIiwiaW5kb2N0cmluYXRpb24iLCJicmFpbndhc2hpbmciXSwiYW50IjpbImxpYmVyYXRpb24iLCJmcmVlIHdpbGwiLCJzZWxmLWRldGVybWluYXRpb24iLCJkZXByb2dyYW1taW5nIl19LCJpbmN1bGNhdGUiOnsic3luIjpbImluc3RpbGwiLCJpbXBsYW50IiwiaW5ncmFpbiIsImRyaWxsIl0sImFudCI6WyJlcmFkaWNhdGUiLCJyZW1vdmUiLCJxdWVzdGlvbiIsInVwcm9vdCJdfSwiZGVjYW50aW5nIjp7InN5biI6WyJiaXJ0aGluZyIsInJlbGVhc2luZyIsImRpc3BlbnNpbmciLCJwb3VyaW5nIl0sImFudCI6WyJjb250YWluaW5nIiwiYm90dGxpbmciLCJzdXBwcmVzc2luZyIsInJldGFpbmluZyJdfSwibXVybXVyZWQiOnsic3luIjpbIndoaXNwZXJlZCIsImJyZWF0aGVkIiwiYnJlYXRoZWQgc29mdGx5IiwiaW50b25lZCJdLCJhbnQiOlsic2hvdXRlZCIsInByb2NsYWltZWQiLCJiZWxsb3dlZCIsImFubm91bmNlZCJdfSwicHJvbWlzY3VpdHkiOnsic3luIjpbImxpY2VudGlvdXNuZXNzIiwid2FudG9ubmVzcyIsImluZGlzY3JpbWluYXRpb24iLCJsb29zZW5lc3MiXSwiYW50IjpbImZpZGVsaXR5IiwibW9ub2dhbXkiLCJjaGFzdGl0eSIsImNvbW1pdG1lbnQiXX0sInZpdmlwYXJvdXMiOnsic3luIjpbImxpdmUtYmVhcmluZyIsIm1hbW1hbGlhbiIsImdlc3RhdGluZyIsIndvbWItYm9ybiJdLCJhbnQiOlsib3ZpcGFyb3VzIiwiZWdnLWxheWluZyIsImFydGlmaWNpYWwiLCJsYWItZ3Jvd24iXX0sImVyb3RpYyI6eyJzeW4iOlsic2Vuc3VhbCIsImFtb3JvdXMiLCJjYXJuYWwiLCJsaWJpZGlub3VzIl0sImFudCI6WyJjaGFzdGUiLCJwbGF0b25pYyIsImFzY2V0aWMiLCJjZWxpYmF0ZSJdfSwic29saWRhcml0eSI6eyJzeW4iOlsidW5pdHkiLCJjb2hlc2lvbiIsImZlbGxvd3NoaXAiLCJmcmF0ZXJuaXR5Il0sImFudCI6WyJkaXZpc2lvbiIsImRpc2NvcmQiLCJpbmRpdmlkdWFsaXNtIiwiaXNvbGF0aW9uIl19LCJiZW5ldm9sZW50Ijp7InN5biI6WyJraW5kIiwiZ2VuZXJvdXMiLCJjaGFyaXRhYmxlIiwibWFnbmFuaW1vdXMiXSwiYW50IjpbIm1hbGV2b2xlbnQiLCJjcnVlbCIsInNlbGZpc2giLCJ0eXJhbm5pY2FsIl19LCJsYW1iZW50Ijp7InN5biI6WyJnbG93aW5nIiwibHVtaW5vdXMiLCJyYWRpYW50IiwiZmxpY2tlcmluZyJdLCJhbnQiOlsiZGFyayIsImRpbSIsImR1bGwiLCJleHRpbmd1aXNoZWQiXX0sImNhbGxvdyI6eyJzeW4iOlsiaW5leHBlcmllbmNlZCIsIm5haXZlIiwiaW1tYXR1cmUiLCJncmVlbiJdLCJhbnQiOlsiZXhwZXJpZW5jZWQiLCJ3b3JsZGx5IiwibWF0dXJlIiwic29waGlzdGljYXRlZCJdfSwiY2VudHJpZnVnYWwiOnsic3luIjpbIm91dHdhcmQiLCJyYWRpYXRpbmciLCJkaXZlcmdlbnQiLCJkaXNwZXJzaW5nIl0sImFudCI6WyJjZW50cmlwZXRhbCIsImlud2FyZCIsImNvbnZlcmdpbmciLCJjb25jZW50cmF0aW5nIl19LCJtZWxhbmNob2x5Ijp7InN5biI6WyJzYWRuZXNzIiwic29ycm93IiwiZGVzcG9uZGVuY3kiLCJnbG9vbSJdLCJhbnQiOlsiam95IiwiZWxhdGlvbiIsImNvbnRlbnRtZW50IiwiY2hlZXJmdWxuZXNzIl19LCJwaG9zcGhvcmVzY2VudCI6eyJzeW4iOlsibHVtaW5lc2NlbnQiLCJnbG93aW5nIiwicmFkaWFudCIsImJpb2x1bWluZXNjZW50Il0sImFudCI6WyJkYXJrIiwiZHVsbCIsIm9wYXF1ZSIsImxpZ2h0bGVzcyJdfSwicGVyZnVuY3RvcnkiOnsic3luIjpbImN1cnNvcnkiLCJzdXBlcmZpY2lhbCIsImhhbGZoZWFydGVkIiwibWVjaGFuaWNhbCJdLCJhbnQiOlsidGhvcm91Z2giLCJjYXJlZnVsIiwiZWFybmVzdCIsImNvbnNjaWVudGlvdXMiXX0sImluc291Y2lhbnQiOnsic3luIjpbImNhcmVmcmVlIiwibm9uY2hhbGFudCIsImJyZWV6eSIsInVuY29uY2VybmVkIl0sImFudCI6WyJhbnhpb3VzIiwid29ycmllZCIsImNvbmNlcm5lZCIsImVhcm5lc3QiXX0sIm1hbGNvbnRlbnQiOnsic3luIjpbImRpc3NpZGVudCIsInJlYmVsIiwiYWdpdGF0b3IiLCJkaXNzZW50ZXIiXSwiYW50IjpbImNvbmZvcm1pc3QiLCJsb3lhbGlzdCIsInNhdGlzZmllZCBjaXRpemVuIiwidHJ1ZSBiZWxpZXZlciJdfSwic2FyZG9uaWMiOnsic3luIjpbImN5bmljYWwiLCJzY29ybmZ1bCIsIm1vY2tpbmciLCJ3cnkiXSwiYW50IjpbInNpbmNlcmUiLCJlYXJuZXN0Iiwid2FybSIsImdlbmVyb3VzIl19LCJ2aXNjZXJhbCI6eyJzeW4iOlsiaW5zdGluY3RpdmUiLCJndXQtbGV2ZWwiLCJwcmltYWwiLCJpbnR1aXRpdmUiXSwiYW50IjpbImNlcmVicmFsIiwiaW50ZWxsZWN0dWFsIiwicmVhc29uZWQiLCJkZXRhY2hlZCJdfSwic3BlY2lvdXMiOnsic3luIjpbIm1pc2xlYWRpbmciLCJwbGF1c2libGUtc291bmRpbmciLCJkZWNlcHRpdmUiLCJmYWxsYWNpb3VzIl0sImFudCI6WyJnZW51aW5lIiwidmFsaWQiLCJzb3VuZCIsImhvbmVzdCJdfSwidm9sdXB0dW91cyI6eyJzeW4iOlsic2Vuc3VvdXMiLCJsdXh1cmlvdXMiLCJsdXNoIiwiaGVkb25pc3RpYyJdLCJhbnQiOlsiYXVzdGVyZSIsImFzY2V0aWMiLCJwbGFpbiIsInNwYXJ0YW4iXX0sImltcGFzc2l2ZSI6eyJzeW4iOlsiZXhwcmVzc2lvbmxlc3MiLCJzdG9pYyIsInVucnVmZmxlZCIsImluc2NydXRhYmxlIl0sImFudCI6WyJlbW90aW9uYWwiLCJleHByZXNzaXZlIiwidm9sYXRpbGUiLCJwYXNzaW9uYXRlIl19LCJpbmV4b3JhYmxlIjp7InN5biI6WyJyZWxlbnRsZXNzIiwidW5zdG9wcGFibGUiLCJpbXBsYWNhYmxlIiwidW55aWVsZGluZyJdLCJhbnQiOlsieWllbGRpbmciLCJmbGV4aWJsZSIsInN0b3BwYWJsZSIsIm1lcmNpZnVsIl19LCJpbXBlcnZpb3VzIjp7InN5biI6WyJpbW11bmUiLCJ1bmFmZmVjdGVkIiwicmVzaXN0YW50IiwiaW1wZW5ldHJhYmxlIl0sImFudCI6WyJ2dWxuZXJhYmxlIiwic3VzY2VwdGlibGUiLCJwZXJtZWFibGUiLCJpbXByZXNzaW9uYWJsZSJdfSwiZGlzc2ltdWxhdGUiOnsic3luIjpbImNvbmNlYWwiLCJkaXNndWlzZSIsIm1hc2siLCJmZWlnbiJdLCJhbnQiOlsicmV2ZWFsIiwiZXhwb3NlIiwiZGlzY2xvc2UiLCJiZSB0cmFuc3BhcmVudCJdfSwidmVuZXJhdGUiOnsic3luIjpbInJldmVyZSIsIndvcnNoaXAiLCJob25vciIsImlkb2xpemUiXSwiYW50IjpbImRlc3Bpc2UiLCJkaXNkYWluIiwibW9jayIsImRlc2VjcmF0ZSJdfSwiYXRhdmlzdGljIjp7InN5biI6WyJwcmltaXRpdmUiLCJhbmNlc3RyYWwiLCJ0aHJvd2JhY2siLCJwcmltYWwiXSwiYW50IjpbImV2b2x2ZWQiLCJtb2Rlcm4iLCJwcm9ncmVzc2l2ZSIsImNpdmlsaXplZCJdfSwib2JsaXZpb24iOnsic3luIjpbImZvcmdldGZ1bG5lc3MiLCJvYmxpdmlvdXNuZXNzIiwidW5jb25zY2lvdXNuZXNzIiwiZXJhc3VyZSJdLCJhbnQiOlsibWVtb3J5IiwiYXdhcmVuZXNzIiwiY29uc2Npb3VzbmVzcyIsInJlY29sbGVjdGlvbiJdfSwiZXhoaWxhcmF0ZWQiOnsic3luIjpbImVsYXRlZCIsInRocmlsbGVkIiwiZWNzdGF0aWMiLCJpbnZpZ29yYXRlZCJdLCJhbnQiOlsiZGVmbGF0ZWQiLCJkaXNwaXJpdGVkIiwiZGVzcG9uZGVudCIsImR1bGxlZCJdfSwiY29uc3Rlcm5hdGlvbiI6eyJzeW4iOlsiZGlzbWF5IiwiYWxhcm0iLCJkaXN0cmVzcyIsInBlcnR1cmJhdGlvbiJdLCJhbnQiOlsiY29tcG9zdXJlIiwiY2FsbSIsImVxdWFuaW1pdHkiLCJpbmRpZmZlcmVuY2UiXX0sInN1cGluZSI6eyJzeW4iOlsicGFzc2l2ZSIsInN1Ym1pc3NpdmUiLCJpbmVydCIsInByb3N0cmF0ZSJdLCJhbnQiOlsiYWN0aXZlIiwiYXNzZXJ0aXZlIiwidXByaWdodCIsImRlZmlhbnQiXX0sImlycmVmdXRhYmxlIjp7InN5biI6WyJ1bmRlbmlhYmxlIiwiaW5jb250cm92ZXJ0aWJsZSIsImNvbmNsdXNpdmUiLCJhaXJ0aWdodCJdLCJhbnQiOlsicmVmdXRhYmxlIiwicXVlc3Rpb25hYmxlIiwiZGViYXRhYmxlIiwidW5jZXJ0YWluIl19LCJpbmRpZ25hdGlvbiI6eyJzeW4iOlsib3V0cmFnZSIsIndyYXRoIiwicmVzZW50bWVudCIsInVtYnJhZ2UiXSwiYW50IjpbImFwcHJvdmFsIiwiYWNjZXB0YW5jZSIsImNvbnRlbnRtZW50IiwiYXBhdGh5Il19LCJiZWF0aWZpYyI6eyJzeW4iOlsiYmxpc3NmdWwiLCJyYWRpYW50Iiwic2VyZW5lIiwic2FpbnRseSJdLCJhbnQiOlsidG9ybWVudGVkIiwiYW5ndWlzaGVkIiwibWlzZXJhYmxlIiwid3JldGNoZWQiXX0sImVmZnVzaXZlIjp7InN5biI6WyJndXNoaW5nIiwiZXh1YmVyYW50IiwiZGVtb25zdHJhdGl2ZSIsImxhdmlzaCJdLCJhbnQiOlsicmVzZXJ2ZWQiLCJyZXN0cmFpbmVkIiwidGFjaXR1cm4iLCJyZXRpY2VudCJdfSwiZXBpcGhhbnkiOnsic3luIjpbInJldmVsYXRpb24iLCJhd2FrZW5pbmciLCJpbnNpZ2h0IiwiaWxsdW1pbmF0aW9uIl0sImFudCI6WyJibGluZG5lc3MiLCJpZ25vcmFuY2UiLCJjb25mdXNpb24iLCJvYmxpdmlvdXNuZXNzIl19LCJpZ25vbWluaW91cyI6eyJzeW4iOlsiZGlzZ3JhY2VmdWwiLCJzaGFtZWZ1bCIsImh1bWlsaWF0aW5nIiwiZGVncmFkaW5nIl0sImFudCI6WyJob25vcmFibGUiLCJnbG9yaW91cyIsImRpZ25pZmllZCIsImNlbGVicmF0ZWQiXX0sInV0aWxpdGFyaWFuIjp7InN5biI6WyJwcmFnbWF0aWMiLCJmdW5jdGlvbmFsIiwicHJhY3RpY2FsIiwiaW5zdHJ1bWVudGFsIl0sImFudCI6WyJpZGVhbGlzdGljIiwiYWVzdGhldGljIiwiaW1wcmFjdGljYWwiLCJvcm5hbWVudGFsIl19LCJvc2NpbGxhdGUiOnsic3luIjpbInZhY2lsbGF0ZSIsIndhdmVyIiwiZmx1Y3R1YXRlIiwic3dheSJdLCJhbnQiOlsiY29tbWl0Iiwic3RhYmlsaXplIiwicmVzb2x2ZSIsInN0YW5kIGZpcm0iXX0sImhlZG9uaXN0aWMiOnsic3luIjpbInBsZWFzdXJlLXNlZWtpbmciLCJzeWJhcml0aWMiLCJlcGljdXJlYW4iLCJzZW5zdWFsIl0sImFudCI6WyJhc2NldGljIiwic2VsZi1kZW55aW5nIiwiYWJzdGVtaW91cyIsInB1cml0YW5pY2FsIl19LCJ1YmlxdWl0b3VzIjp7InN5biI6WyJvbW5pcHJlc2VudCIsInBlcnZhc2l2ZSIsImFsbC1wZXJ2YWRpbmciLCJldmVyeXdoZXJlIl0sImFudCI6WyJyYXJlIiwic2NhcmNlIiwiYWJzZW50IiwiaXNvbGF0ZWQiXX0sInN1YnZlcnNpdmUiOnsic3luIjpbInNlZGl0aW91cyIsInJldm9sdXRpb25hcnkiLCJkaXNydXB0aXZlIiwiaW5zdXJnZW50Il0sImFudCI6WyJsb3lhbCIsImNvbmZvcm1pc3QiLCJvYmVkaWVudCIsIm9ydGhvZG94Il19LCJsYW5ndW9yIjp7InN5biI6WyJsYXNzaXR1ZGUiLCJsZXRoYXJneSIsInRvcnBvciIsImxpc3RsZXNzbmVzcyJdLCJhbnQiOlsiZW5lcmd5Iiwidmlnb3IiLCJhbGVydG5lc3MiLCJ2aXRhbGl0eSJdfSwiZmxhZ2VsbGF0ZSI6eyJzeW4iOlsiZmxvZyIsInNjb3VyZ2UiLCJsYXNoIiwiY2FzdGlnYXRlIl0sImFudCI6WyJzb290aGUiLCJjb21mb3J0IiwibnVydHVyZSIsImNvZGRsZSJdfSwic3RvaWMiOnsic3luIjpbImltcGFzc2l2ZSIsInVuZW1vdGlvbmFsIiwiZm9yYmVhcmluZyIsInJlc2lnbmVkIl0sImFudCI6WyJlbW90aW9uYWwiLCJzZW5zaXRpdmUiLCJleHByZXNzaXZlIiwicmVhY3RpdmUiXX0sInN0dWx0aWZ5aW5nIjp7InN5biI6WyJzdWZmb2NhdGluZyIsImRlYWRlbmluZyIsIm51bWJpbmciLCJzdHVwZWZ5aW5nIl0sImFudCI6WyJzdGltdWxhdGluZyIsImVubGl2ZW5pbmciLCJpbnNwaXJpbmciLCJsaWJlcmF0aW5nIl19LCJkaXNjb25zb2xhdGUiOnsic3luIjpbImluY29uc29sYWJsZSIsImRlc3BhaXJpbmciLCJkZXNvbGF0ZSIsIndvZWZ1bCJdLCJhbnQiOlsiY2hlZXJmdWwiLCJjb250ZW50IiwiY29uc29sZWQiLCJoZWFydGVuZWQiXX0sImRlcHJlY2F0aW5nIjp7InN5biI6WyJiZWxpdHRsaW5nIiwiZGlzcGFyYWdpbmciLCJkZW5pZ3JhdGluZyIsInNlbGYtZWZmYWNpbmciXSwiYW50IjpbInByYWlzaW5nIiwiYXBwcmVjaWF0aW5nIiwiYWZmaXJtaW5nIiwiY2VsZWJyYXRpbmciXX0sImxhY29uaWMiOnsic3luIjpbInRlcnNlIiwiY29uY2lzZSIsImJyaWVmIiwic3VjY2luY3QiXSwiYW50IjpbInZlcmJvc2UiLCJsb3F1YWNpb3VzIiwiZ2FycnVsb3VzIiwid29yZHkiXX0sInB1ZXJpbGUiOnsic3luIjpbImNoaWxkaXNoIiwiaW1tYXR1cmUiLCJ0cml2aWFsIiwianV2ZW5pbGUiXSwiYW50IjpbIm1hdHVyZSIsInNvcGhpc3RpY2F0ZWQiLCJhZHVsdCIsInNlcmlvdXMiXX0sIm9iZHVyYXRlIjp7InN5biI6WyJzdHViYm9ybiIsInVueWllbGRpbmciLCJpbnRyYW5zaWdlbnQiLCJpbmZsZXhpYmxlIl0sImFudCI6WyJ5aWVsZGluZyIsImZsZXhpYmxlIiwib3Blbi1taW5kZWQiLCJwZXJzdWFkYWJsZSJdfSwicmV2dWxzaW9uIjp7InN5biI6WyJkaXNndXN0IiwibG9hdGhpbmciLCJhYmhvcnJlbmNlIiwibmF1c2VhIl0sImFudCI6WyJhdHRyYWN0aW9uIiwiZGVsaWdodCIsImZvbmRuZXNzIiwiZW50aHVzaWFzbSJdfSwiY29tcHVuY3Rpb24iOnsic3luIjpbInJlbW9yc2UiLCJndWlsdCIsInNjcnVwbGUiLCJyZWdyZXQiXSwiYW50IjpbImNhbGxvdXNuZXNzIiwiaW5kaWZmZXJlbmNlIiwic2hhbWVsZXNzbmVzcyIsInJlbW9yc2VsZXNzbmVzcyJdfSwicmVwbGV0ZSI6eyJzeW4iOlsiZnVsbCIsInNhdGVkIiwiYWJ1bmRhbnQiLCJvdmVyZmxvd2luZyJdLCJhbnQiOlsiZW1wdHkiLCJkZXBsZXRlZCIsImh1bmdyeSIsInNwYXJzZSJdfSwidHJlbXVsb3VzIjp7InN5biI6WyJ0cmVtYmxpbmciLCJxdWl2ZXJpbmciLCJ0ZW50YXRpdmUiLCJ3YXZlcmluZyJdLCJhbnQiOlsic3RlYWR5IiwiZmlybSIsInJlc29sdXRlIiwidW53YXZlcmluZyJdfSwiYXNzaWR1b3VzbHkiOnsic3luIjpbImRpbGlnZW50bHkiLCJpbmR1c3RyaW91c2x5IiwicGVyc2lzdGVudGx5IiwiY29uc2NpZW50aW91c2x5Il0sImFudCI6WyJsYXppbHkiLCJjYXJlbGVzc2x5IiwibmVnbGlnZW50bHkiLCJoYXBoYXphcmRseSJdfSwiY29tcGxhY2VudCI6eyJzeW4iOlsic2VsZi1zYXRpc2ZpZWQiLCJzbXVnIiwidW5jcml0aWNhbCIsImNvbnRlbnRlZCJdLCJhbnQiOlsidmlnaWxhbnQiLCJkaXNjb250ZW50Iiwic2VsZi1jcml0aWNhbCIsInJlc3RsZXNzIl19LCJvZGlvdXMiOnsic3luIjpbImRlc3BpY2FibGUiLCJhYmhvcnJlbnQiLCJsb2F0aHNvbWUiLCJkZXRlc3RhYmxlIl0sImFudCI6WyJhZG1pcmFibGUiLCJsb3ZhYmxlIiwicGxlYXNhbnQiLCJhZ3JlZWFibGUiXX0sInJhcHR1cm91cyI6eyJzeW4iOlsiZWNzdGF0aWMiLCJldXBob3JpYyIsImVucmFwdHVyZWQiLCJlbGF0ZWQiXSwiYW50IjpbImpveWxlc3MiLCJkZXNwb25kZW50IiwidW5tb3ZlZCIsImluZGlmZmVyZW50Il19LCJpbnNhdGlhYmxlIjp7InN5biI6WyJ1bnF1ZW5jaGFibGUiLCJ2b3JhY2lvdXMiLCJyYXZlbm91cyIsImluZXhoYXVzdGlibGUiXSwiYW50IjpbInNhdGlzZmllZCIsImZ1bGZpbGxlZCIsImNvbnRlbnQiLCJzYXRlZCJdfSwiZXBoZW1lcmFsIjp7InN5biI6WyJ0cmFuc2l0b3J5IiwiZmxlZXRpbmciLCJtb21lbnRhcnkiLCJpbXBlcm1hbmVudCJdLCJhbnQiOlsicGVybWFuZW50IiwiZW5kdXJpbmciLCJsYXN0aW5nIiwiZXRlcm5hbCJdfSwibW9yZGFudCI6eyJzeW4iOlsiYml0aW5nIiwiY2F1c3RpYyIsImFjZXJiaWMiLCJpbmNpc2l2ZSJdLCJhbnQiOlsiZ2VudGxlIiwiYmxhbmQiLCJjb21wbGltZW50YXJ5IiwibWlsZCJdfSwic3R1cGVmaWVkIjp7InN5biI6WyJkYXplZCIsInN0dXBpZmllZCIsImJlbnVtYmVkIiwiZHVtYmZvdW5kZWQiXSwiYW50IjpbImFsZXJ0Iiwic2hhcnAiLCJjbGVhci1oZWFkZWQiLCJhc3R1dGUiXX0sInJlY29pbCI6eyJzeW4iOlsiZmxpbmNoIiwic2hyaW5rIiwid2luY2UiLCJ3aXRoZHJhdyJdLCJhbnQiOlsiYWR2YW5jZSIsImVtYnJhY2UiLCJ3ZWxjb21lIiwiYXBwcm9hY2giXX0sInBsZW5pdHVkZSI6eyJzeW4iOlsiYWJ1bmRhbmNlIiwiY29waW91c25lc3MiLCJwcm9mdXNpb24iLCJmdWxsbmVzcyJdLCJhbnQiOlsic2NhcmNpdHkiLCJkZWFydGgiLCJkZWZpY2llbmN5IiwiZGVwcml2YXRpb24iXX0sImludmlvbGFibGUiOnsic3luIjpbInNhY3JlZCIsInNhY3Jvc2FuY3QiLCJ1bmFzc2FpbGFibGUiLCJhYnNvbHV0ZSJdLCJhbnQiOlsidmlvbGFibGUiLCJuZWdvdGlhYmxlIiwiY29uZGl0aW9uYWwiLCJicmVha2FibGUiXX0sImRlcmlzaXZlIjp7InN5biI6WyJjb250ZW1wdHVvdXMiLCJzY29ybmZ1bCIsInRhdW50aW5nIiwiamVlcmluZyJdLCJhbnQiOlsicmVzcGVjdGZ1bCIsImFkbWlyaW5nIiwicmV2ZXJlbnRpYWwiLCJhcHBsYXVkaW5nIl19LCJhY3F1aWVzY2UiOnsic3luIjpbImNvbXBseSIsImNvbmNlZGUiLCJkZWZlciIsImNvbnNlbnQiXSwiYW50IjpbInJlc2lzdCIsInJlZnVzZSIsImRlZnkiLCJwcm90ZXN0Il19LCJlcXVhbmltaXR5Ijp7InN5biI6WyJjb21wb3N1cmUiLCJzZXJlbml0eSIsInN0ZWFkaW5lc3MiLCJjYWxtIl0sImFudCI6WyJhZ2l0YXRpb24iLCJhbnhpZXR5Iiwidm9sYXRpbGl0eSIsImRpc3R1cmJhbmNlIl19LCJ0ZW1lcml0eSI6eyJzeW4iOlsiYXVkYWNpdHkiLCJib2xkbmVzcyIsInJhc2huZXNzIiwiZWZmcm9udGVyeSJdLCJhbnQiOlsidGltaWRpdHkiLCJjYXV0aW9uIiwicHJ1ZGVuY2UiLCJyZXN0cmFpbnQiXX0sImluc2lkaW91cyI6eyJzeW4iOlsic3RlYWx0aHkiLCJ0cmVhY2hlcm91cyIsInN1YnRsZSIsInBlcm5pY2lvdXMiXSwiYW50IjpbIm92ZXJ0IiwiYmVuaWduIiwiaGFybWxlc3MiLCJ0cmFuc3BhcmVudCJdfSwiY2F0aGFyc2lzIjp7InN5biI6WyJwdXJnaW5nIiwicmVsZWFzZSIsImNsZWFuc2luZyIsInB1cmdhdGlvbiJdLCJhbnQiOlsicmVwcmVzc2lvbiIsInN1cHByZXNzaW9uIiwiYWNjdW11bGF0aW9uIiwiYm90dGxpbmcgdXAiXX0sInRyYW5zY2VuZCI6eyJzeW4iOlsic3VycGFzcyIsImV4Y2VlZCIsInJpc2UgYWJvdmUiLCJvdmVyY29tZSJdLCJhbnQiOlsic3VjY3VtYiIsInN1Ym1pdCIsImZhbGwgYmVsb3ciLCJiZSBjb25maW5lZCBieSJdfSwiaW51cmUiOnsic3luIjpbImFjY3VzdG9tIiwiaGFiaXR1YXRlIiwiZGVzZW5zaXRpemUiLCJoYXJkZW4iXSwiYW50IjpbInNlbnNpdGl6ZSIsImF3YWtlbiIsImZlZWwgYWZyZXNoIiwicmVtYWluIGFsZXJ0Il19LCJmb3Jsb3JuIjp7InN5biI6WyJkZXNvbGF0ZSIsImFiYW5kb25lZCIsImJlcmVmdCIsIndyZXRjaGVkIl0sImFudCI6WyJjaGVyaXNoZWQiLCJob3BlZnVsIiwiY29tZm9ydGVkIiwiYmVsb25naW5nIl19LCJ0b3Jwb3IiOnsic3luIjpbImxldGhhcmd5Iiwic2x1Z2dpc2huZXNzIiwiaW5lcnRpYSIsImFwYXRoeSJdLCJhbnQiOlsiYWxlcnRuZXNzIiwidml2YWNpdHkiLCJlbmVyZ3kiLCJhbmltYXRpb24iXX0sImltcG90ZW50Ijp7InN5biI6WyJwb3dlcmxlc3MiLCJoZWxwbGVzcyIsImluZWZmZWN0dWFsIiwiZmVlYmxlIl0sImFudCI6WyJwb3dlcmZ1bCIsImVmZmVjdGl2ZSIsImNhcGFibGUiLCJwb3RlbnQiXX0sInBlbml0ZW5jZSI6eyJzeW4iOlsicmVtb3JzZSIsInJlcGVudGFuY2UiLCJjb250cml0aW9uIiwicmVncmV0Il0sImFudCI6WyJpbXBlbml0ZW5jZSIsImRlZmlhbmNlIiwicHJpZGUiLCJzdHViYm9ybm5lc3MiXX0sImluZG9jdHJpbmF0ZSI6eyJzeW4iOlsiYnJhaW53YXNoIiwiY29uZGl0aW9uIiwicHJvZ3JhbSIsImluc3RpbGwiXSwiYW50IjpbImVubGlnaHRlbiIsImVkdWNhdGUgZnJlZWx5IiwibGliZXJhdGUiLCJxdWVzdGlvbiJdfSwiZGVzb2xhdGlvbiI6eyJzeW4iOlsiYmFycmVubmVzcyIsImVtcHRpbmVzcyIsImJsZWFrbmVzcyIsImRlc3BhaXIiXSwiYW50IjpbImFidW5kYW5jZSIsInZpdGFsaXR5Iiwid2FybXRoIiwiaG9wZSJdfSwicHJlY2lwaXRhdGUiOnsic3luIjpbImhhc3RlbiIsInRyaWdnZXIiLCJwcm92b2tlIiwiY2F0YWx5emUiXSwiYW50IjpbImRlbGF5IiwicHJldmVudCIsImF2ZXJ0IiwiaW1wZWRlIl19LCJpbXB1bml0eSI6eyJzeW4iOlsiZXhlbXB0aW9uIiwiaW1tdW5pdHkiLCJpbnZ1bG5lcmFiaWxpdHkiLCJmcmVlZG9tIGZyb20gY29uc2VxdWVuY2UiXSwiYW50IjpbImFjY291bnRhYmlsaXR5IiwibGlhYmlsaXR5IiwicHVuaXNobWVudCIsImNvbnNlcXVlbmNlIl19LCJpbnNjcnV0YWJsZSI6eyJzeW4iOlsiZW5pZ21hdGljIiwiaW1wZW5ldHJhYmxlIiwibXlzdGVyaW91cyIsInVucmVhZGFibGUiXSwiYW50IjpbInRyYW5zcGFyZW50Iiwib2J2aW91cyIsImxlZ2libGUiLCJjbGVhciJdfSwiYXVzdGVyZSI6eyJzeW4iOlsic3BhcnRhbiIsInNldmVyZSIsImFzY2V0aWMiLCJmcnVnYWwiXSwiYW50IjpbImx1eHVyaW91cyIsImluZHVsZ2VudCIsImxhdmlzaCIsImV4dHJhdmFnYW50Il19LCJjYXBpdHVsYXRlIjp7InN5biI6WyJzdXJyZW5kZXIiLCJ5aWVsZCIsInN1Ym1pdCIsImNvbmNlZGUiXSwiYW50IjpbInJlc2lzdCIsInBlcnNldmVyZSIsImRlZnkiLCJzdGFuZCBmaXJtIl19LCJzcXVhbG9yIjp7InN5biI6WyJmaWx0aCIsImRlZ3JhZGF0aW9uIiwid3JldGNoZWRuZXNzIiwicG92ZXJ0eSJdLCJhbnQiOlsiY2xlYW5saW5lc3MiLCJjb21mb3J0Iiwib3JkZXIiLCJwcm9zcGVyaXR5Il19LCJwcm9kaWdpb3VzIjp7InN5biI6WyJleHRyYW9yZGluYXJ5IiwicmVtYXJrYWJsZSIsInBoZW5vbWVuYWwiLCJpbW1lbnNlIl0sImFudCI6WyJvcmRpbmFyeSIsIm1lZGlvY3JlIiwiaW5zaWduaWZpY2FudCIsIm1vZGVzdCJdfSwiYWJqZWN0Ijp7InN5biI6WyJkZWdyYWRlZCIsIndyZXRjaGVkIiwicGl0aWFibGUiLCJzZXJ2aWxlIl0sImFudCI6WyJkaWduaWZpZWQiLCJwcm91ZCIsImFkbWlyYWJsZSIsImVsZXZhdGVkIl19LCJzdXJyZXB0aXRpb3VzIjp7InN5biI6WyJmdXJ0aXZlIiwiY292ZXJ0Iiwic3RlYWx0aHkiLCJjbGFuZGVzdGluZSJdLCJhbnQiOlsib3BlbiIsIm9idmlvdXMiLCJ0cmFuc3BhcmVudCIsImRlY2xhcmVkIl19LCJtYWduYW5pbW91cyI6eyJzeW4iOlsiZ2VuZXJvdXMiLCJub2JsZSIsImJpZy1oZWFydGVkIiwiZm9yZ2l2aW5nIl0sImFudCI6WyJwZXR0eSIsIm1lYW4tc3Bpcml0ZWQiLCJ2ZW5nZWZ1bCIsInVuZ2VuZXJvdXMiXX0sImRlcHJhdml0eSI6eyJzeW4iOlsiY29ycnVwdGlvbiIsIndpY2tlZG5lc3MiLCJkZWdlbmVyYWN5IiwiaW1tb3JhbGl0eSJdLCJhbnQiOlsidmlydHVlIiwibW9yYWxpdHkiLCJnb29kbmVzcyIsInB1cml0eSJdfSwiaW5lZmZhYmxlIjp7InN5biI6WyJpbmV4cHJlc3NpYmxlIiwidW5zcGVha2FibGUiLCJpbmRlc2NyaWJhYmxlIiwiYmV5b25kIHdvcmRzIl0sImFudCI6WyJleHByZXNzaWJsZSIsImFydGljdWxhYmxlIiwiZGVzY3JpYmFibGUiLCJvcmRpbmFyeSJdfSwiaW5kZWxpYmxlIjp7InN5biI6WyJwZXJtYW5lbnQiLCJsYXN0aW5nIiwidW5mb3JnZXR0YWJsZSIsImVuZHVyaW5nIl0sImFudCI6WyJlcmFzYWJsZSIsInRlbXBvcmFyeSIsImZvcmdldHRhYmxlIiwiZmxlZXRpbmciXX0sInBlcnZhc2l2ZSI6eyJzeW4iOlsidWJpcXVpdG91cyIsIm9tbmlwcmVzZW50IiwiYWxsLXBlcnZhZGluZyIsIndpZGVzcHJlYWQiXSwiYW50IjpbImxvY2FsaXplZCIsImlzb2xhdGVkIiwiY29udGFpbmVkIiwic3BhcnNlIl19fQ=="))));
+const SYNAN = JSON.parse(decodeURIComponent(escape(atob("eyJwcmVkZXN0aW5lZCI6eyJzeW4iOlsiZmF0ZWQiLCJvcmRhaW5lZCIsInByZW9yZGFpbmVkIiwiZm9yZW9yZGFpbmVkIl0sImFudCI6WyJhY2NpZGVudGFsIiwic3BvbnRhbmVvdXMiLCJjaG9zZW4iLCJjb250aW5nZW50Il19LCJib2thbm92c2tpZmllZCI6eyJzeW4iOlsiY2xvbmVkIiwicmVwbGljYXRlZCIsIm1hc3MtcHJvZHVjZWQiLCJkdXBsaWNhdGVkIl0sImFudCI6WyJ1bmlxdWUiLCJpbmRpdmlkdWFsIiwic2luZ3VsYXIiLCJvcmlnaW5hbCJdfSwicG5ldW1hdGljIjp7InN5biI6WyJidXhvbSIsImN1cnZhY2VvdXMiLCJwbHVtcCIsInZvbHVwdHVvdXMiXSwiYW50IjpbInNwYXJlIiwibGVhbiIsImFuZ3VsYXIiLCJnYXVudCJdfSwiaHlwbm9wYWVkaWEiOnsic3luIjpbInNsZWVwLWxlYXJuaW5nIiwic3VibGltaW5hbCBjb25kaXRpb25pbmciLCJzdWJjb25zY2lvdXMgaW5kb2N0cmluYXRpb24iLCJtaW5kLXByb2dyYW1taW5nIl0sImFudCI6WyJjcml0aWNhbCB0aGlua2luZyIsImluZGVwZW5kZW50IGxlYXJuaW5nIiwiY29uc2Npb3VzIGVkdWNhdGlvbiIsInJhdGlvbmFsIGlucXVpcnkiXX0sInN1cnJvZ2F0ZSI6eyJzeW4iOlsic3Vic3RpdHV0ZSIsInJlcGxhY2VtZW50IiwicHJveHkiLCJzdGFuZC1pbiJdLCJhbnQiOlsib3JpZ2luYWwiLCJnZW51aW5lIiwiYXV0aGVudGljIiwicmVhbCJdfSwic29saWxvcXVpemluZyI6eyJzeW4iOlsibW9ub2xvZ3VpbmciLCJtdXNpbmcgYWxvdWQiLCJ0aGlua2luZyBhbG91ZCIsInJ1bWluYXRpbmciXSwiYW50IjpbImRpYWxvZ3VpbmciLCJjb252ZXJzaW5nIiwibGlzdGVuaW5nIiwiY29tbXVuaWNhdGluZyJdfSwiY29uZGl0aW9uaW5nIjp7InN5biI6WyJwcm9ncmFtbWluZyIsInRyYWluaW5nIiwiaW5kb2N0cmluYXRpb24iLCJicmFpbndhc2hpbmciXSwiYW50IjpbImxpYmVyYXRpb24iLCJmcmVlIHdpbGwiLCJzZWxmLWRldGVybWluYXRpb24iLCJkZXByb2dyYW1taW5nIl19LCJpbmN1bGNhdGUiOnsic3luIjpbImluc3RpbGwiLCJpbXBsYW50IiwiaW5ncmFpbiIsImRyaWxsIl0sImFudCI6WyJlcmFkaWNhdGUiLCJyZW1vdmUiLCJxdWVzdGlvbiIsInVwcm9vdCJdfSwiZGVjYW50aW5nIjp7InN5biI6WyJiaXJ0aGluZyIsInJlbGVhc2luZyIsImRpc3BlbnNpbmciLCJwb3VyaW5nIl0sImFudCI6WyJjb250YWluaW5nIiwiYm90dGxpbmciLCJzdXBwcmVzc2luZyIsInJldGFpbmluZyJdfSwibXVybXVyZWQiOnsic3luIjpbIndoaXNwZXJlZCIsImJyZWF0aGVkIiwiYnJlYXRoZWQgc29mdGx5IiwiaW50b25lZCJdLCJhbnQiOlsic2hvdXRlZCIsInByb2NsYWltZWQiLCJiZWxsb3dlZCIsImFubm91bmNlZCJdfSwicHJvbWlzY3VpdHkiOnsic3luIjpbImxpY2VudGlvdXNuZXNzIiwid2FudG9ubmVzcyIsImluZGlzY3JpbWluYXRpb24iLCJsb29zZW5lc3MiXSwiYW50IjpbImZpZGVsaXR5IiwibW9ub2dhbXkiLCJjaGFzdGl0eSIsImNvbW1pdG1lbnQiXX0sInZpdmlwYXJvdXMiOnsic3luIjpbImxpdmUtYmVhcmluZyIsIm1hbW1hbGlhbiIsImdlc3RhdGluZyIsIndvbWItYm9ybiJdLCJhbnQiOlsib3ZpcGFyb3VzIiwiZWdnLWxheWluZyIsImFydGlmaWNpYWwiLCJsYWItZ3Jvd24iXX0sImVyb3RpYyI6eyJzeW4iOlsic2Vuc3VhbCIsImFtb3JvdXMiLCJjYXJuYWwiLCJsaWJpZGlub3VzIl0sImFudCI6WyJjaGFzdGUiLCJwbGF0b25pYyIsImFzY2V0aWMiLCJjZWxpYmF0ZSJdfSwic29saWRhcml0eSI6eyJzeW4iOlsidW5pdHkiLCJjb2hlc2lvbiIsImZlbGxvd3NoaXAiLCJmcmF0ZXJuaXR5Il0sImFudCI6WyJkaXZpc2lvbiIsImRpc2NvcmQiLCJpbmRpdmlkdWFsaXNtIiwiaXNvbGF0aW9uIl19LCJiZW5ldm9sZW50Ijp7InN5biI6WyJraW5kIiwiZ2VuZXJvdXMiLCJjaGFyaXRhYmxlIiwibWFnbmFuaW1vdXMiXSwiYW50IjpbIm1hbGV2b2xlbnQiLCJjcnVlbCIsInNlbGZpc2giLCJ0eXJhbm5pY2FsIl19LCJjYWxsb3ciOnsic3luIjpbImluZXhwZXJpZW5jZWQiLCJuYWl2ZSIsImltbWF0dXJlIiwiZ3JlZW4iXSwiYW50IjpbImV4cGVyaWVuY2VkIiwid29ybGRseSIsIm1hdHVyZSIsInNvcGhpc3RpY2F0ZWQiXX0sImNlbnRyaWZ1Z2FsIjp7InN5biI6WyJvdXR3YXJkIiwicmFkaWF0aW5nIiwiZGl2ZXJnZW50IiwiZGlzcGVyc2luZyJdLCJhbnQiOlsiY2VudHJpcGV0YWwiLCJpbndhcmQiLCJjb252ZXJnaW5nIiwiY29uY2VudHJhdGluZyJdfSwibWVsYW5jaG9seSI6eyJzeW4iOlsic2FkbmVzcyIsInNvcnJvdyIsImRlc3BvbmRlbmN5IiwiZ2xvb20iXSwiYW50IjpbImpveSIsImVsYXRpb24iLCJjb250ZW50bWVudCIsImNoZWVyZnVsbmVzcyJdfSwicGhvc3Bob3Jlc2NlbnQiOnsic3luIjpbImx1bWluZXNjZW50IiwiZ2xvd2luZyIsInJhZGlhbnQiLCJiaW9sdW1pbmVzY2VudCJdLCJhbnQiOlsiZGFyayIsImR1bGwiLCJvcGFxdWUiLCJsaWdodGxlc3MiXX0sInBlcmZ1bmN0b3J5Ijp7InN5biI6WyJjdXJzb3J5Iiwic3VwZXJmaWNpYWwiLCJoYWxmaGVhcnRlZCIsIm1lY2hhbmljYWwiXSwiYW50IjpbInRob3JvdWdoIiwiY2FyZWZ1bCIsImVhcm5lc3QiLCJjb25zY2llbnRpb3VzIl19LCJpbnNvdWNpYW50Ijp7InN5biI6WyJjYXJlZnJlZSIsIm5vbmNoYWxhbnQiLCJicmVlenkiLCJ1bmNvbmNlcm5lZCJdLCJhbnQiOlsiYW54aW91cyIsIndvcnJpZWQiLCJjb25jZXJuZWQiLCJlYXJuZXN0Il19LCJtYWxjb250ZW50Ijp7InN5biI6WyJkaXNzaWRlbnQiLCJyZWJlbCIsImFnaXRhdG9yIiwiZGlzc2VudGVyIl0sImFudCI6WyJjb25mb3JtaXN0IiwibG95YWxpc3QiLCJzYXRpc2ZpZWQgY2l0aXplbiIsInRydWUgYmVsaWV2ZXIiXX0sInNhcmRvbmljIjp7InN5biI6WyJjeW5pY2FsIiwic2Nvcm5mdWwiLCJtb2NraW5nIiwid3J5Il0sImFudCI6WyJzaW5jZXJlIiwiZWFybmVzdCIsIndhcm0iLCJnZW5lcm91cyJdfSwidmlzY2VyYWwiOnsic3luIjpbImluc3RpbmN0aXZlIiwiZ3V0LWxldmVsIiwicHJpbWFsIiwiaW50dWl0aXZlIl0sImFudCI6WyJjZXJlYnJhbCIsImludGVsbGVjdHVhbCIsInJlYXNvbmVkIiwiZGV0YWNoZWQiXX0sInNwZWNpb3VzIjp7InN5biI6WyJtaXNsZWFkaW5nIiwicGxhdXNpYmxlLXNvdW5kaW5nIiwiZGVjZXB0aXZlIiwiZmFsbGFjaW91cyJdLCJhbnQiOlsiZ2VudWluZSIsInZhbGlkIiwic291bmQiLCJob25lc3QiXX0sInZvbHVwdHVvdXMiOnsic3luIjpbInNlbnN1b3VzIiwibHV4dXJpb3VzIiwibHVzaCIsImhlZG9uaXN0aWMiXSwiYW50IjpbImF1c3RlcmUiLCJhc2NldGljIiwicGxhaW4iLCJzcGFydGFuIl19LCJpbXBhc3NpdmUiOnsic3luIjpbImV4cHJlc3Npb25sZXNzIiwic3RvaWMiLCJ1bnJ1ZmZsZWQiLCJpbnNjcnV0YWJsZSJdLCJhbnQiOlsiZW1vdGlvbmFsIiwiZXhwcmVzc2l2ZSIsInZvbGF0aWxlIiwicGFzc2lvbmF0ZSJdfSwiaW5leG9yYWJsZSI6eyJzeW4iOlsicmVsZW50bGVzcyIsInVuc3RvcHBhYmxlIiwiaW1wbGFjYWJsZSIsInVueWllbGRpbmciXSwiYW50IjpbInlpZWxkaW5nIiwiZmxleGlibGUiLCJzdG9wcGFibGUiLCJtZXJjaWZ1bCJdfSwiaW1wZXJ2aW91cyI6eyJzeW4iOlsiaW1tdW5lIiwidW5hZmZlY3RlZCIsInJlc2lzdGFudCIsImltcGVuZXRyYWJsZSJdLCJhbnQiOlsidnVsbmVyYWJsZSIsInN1c2NlcHRpYmxlIiwicGVybWVhYmxlIiwiaW1wcmVzc2lvbmFibGUiXX0sImRpc3NpbXVsYXRlIjp7InN5biI6WyJjb25jZWFsIiwiZGlzZ3Vpc2UiLCJtYXNrIiwiZmVpZ24iXSwiYW50IjpbInJldmVhbCIsImV4cG9zZSIsImRpc2Nsb3NlIiwiYmUgdHJhbnNwYXJlbnQiXX0sInZlbmVyYXRlIjp7InN5biI6WyJyZXZlcmUiLCJ3b3JzaGlwIiwiaG9ub3IiLCJpZG9saXplIl0sImFudCI6WyJkZXNwaXNlIiwiZGlzZGFpbiIsIm1vY2siLCJkZXNlY3JhdGUiXX0sImF0YXZpc3RpYyI6eyJzeW4iOlsicHJpbWl0aXZlIiwiYW5jZXN0cmFsIiwidGhyb3diYWNrIiwicHJpbWFsIl0sImFudCI6WyJldm9sdmVkIiwibW9kZXJuIiwicHJvZ3Jlc3NpdmUiLCJjaXZpbGl6ZWQiXX0sIm9ibGl2aW9uIjp7InN5biI6WyJmb3JnZXRmdWxuZXNzIiwib2JsaXZpb3VzbmVzcyIsInVuY29uc2Npb3VzbmVzcyIsImVyYXN1cmUiXSwiYW50IjpbIm1lbW9yeSIsImF3YXJlbmVzcyIsImNvbnNjaW91c25lc3MiLCJyZWNvbGxlY3Rpb24iXX0sImV4aGlsYXJhdGVkIjp7InN5biI6WyJlbGF0ZWQiLCJ0aHJpbGxlZCIsImVjc3RhdGljIiwiaW52aWdvcmF0ZWQiXSwiYW50IjpbImRlZmxhdGVkIiwiZGlzcGlyaXRlZCIsImRlc3BvbmRlbnQiLCJkdWxsZWQiXX0sImNvbnN0ZXJuYXRpb24iOnsic3luIjpbImRpc21heSIsImFsYXJtIiwiZGlzdHJlc3MiLCJwZXJ0dXJiYXRpb24iXSwiYW50IjpbImNvbXBvc3VyZSIsImNhbG0iLCJlcXVhbmltaXR5IiwiaW5kaWZmZXJlbmNlIl19LCJzdXBpbmUiOnsic3luIjpbInBhc3NpdmUiLCJzdWJtaXNzaXZlIiwiaW5lcnQiLCJwcm9zdHJhdGUiXSwiYW50IjpbImFjdGl2ZSIsImFzc2VydGl2ZSIsInVwcmlnaHQiLCJkZWZpYW50Il19LCJpcnJlZnV0YWJsZSI6eyJzeW4iOlsidW5kZW5pYWJsZSIsImluY29udHJvdmVydGlibGUiLCJjb25jbHVzaXZlIiwiYWlydGlnaHQiXSwiYW50IjpbInJlZnV0YWJsZSIsInF1ZXN0aW9uYWJsZSIsImRlYmF0YWJsZSIsInVuY2VydGFpbiJdfSwiaW5kaWduYXRpb24iOnsic3luIjpbIm91dHJhZ2UiLCJ3cmF0aCIsInJlc2VudG1lbnQiLCJ1bWJyYWdlIl0sImFudCI6WyJhcHByb3ZhbCIsImFjY2VwdGFuY2UiLCJjb250ZW50bWVudCIsImFwYXRoeSJdfSwiYmVhdGlmaWMiOnsic3luIjpbImJsaXNzZnVsIiwicmFkaWFudCIsInNlcmVuZSIsInNhaW50bHkiXSwiYW50IjpbInRvcm1lbnRlZCIsImFuZ3Vpc2hlZCIsIm1pc2VyYWJsZSIsIndyZXRjaGVkIl19LCJlZmZ1c2l2ZSI6eyJzeW4iOlsiZ3VzaGluZyIsImV4dWJlcmFudCIsImRlbW9uc3RyYXRpdmUiLCJsYXZpc2giXSwiYW50IjpbInJlc2VydmVkIiwicmVzdHJhaW5lZCIsInRhY2l0dXJuIiwicmV0aWNlbnQiXX0sImVwaXBoYW55Ijp7InN5biI6WyJyZXZlbGF0aW9uIiwiYXdha2VuaW5nIiwiaW5zaWdodCIsImlsbHVtaW5hdGlvbiJdLCJhbnQiOlsiYmxpbmRuZXNzIiwiaWdub3JhbmNlIiwiY29uZnVzaW9uIiwib2JsaXZpb3VzbmVzcyJdfSwiaWdub21pbmlvdXMiOnsic3luIjpbImRpc2dyYWNlZnVsIiwic2hhbWVmdWwiLCJodW1pbGlhdGluZyIsImRlZ3JhZGluZyJdLCJhbnQiOlsiaG9ub3JhYmxlIiwiZ2xvcmlvdXMiLCJkaWduaWZpZWQiLCJjZWxlYnJhdGVkIl19LCJ1dGlsaXRhcmlhbiI6eyJzeW4iOlsicHJhZ21hdGljIiwiZnVuY3Rpb25hbCIsInByYWN0aWNhbCIsImluc3RydW1lbnRhbCJdLCJhbnQiOlsiaWRlYWxpc3RpYyIsImFlc3RoZXRpYyIsImltcHJhY3RpY2FsIiwib3JuYW1lbnRhbCJdfSwib3NjaWxsYXRlIjp7InN5biI6WyJ2YWNpbGxhdGUiLCJ3YXZlciIsImZsdWN0dWF0ZSIsInN3YXkiXSwiYW50IjpbImNvbW1pdCIsInN0YWJpbGl6ZSIsInJlc29sdmUiLCJzdGFuZCBmaXJtIl19LCJoZWRvbmlzdGljIjp7InN5biI6WyJwbGVhc3VyZS1zZWVraW5nIiwic3liYXJpdGljIiwiZXBpY3VyZWFuIiwic2Vuc3VhbCJdLCJhbnQiOlsiYXNjZXRpYyIsInNlbGYtZGVueWluZyIsImFic3RlbWlvdXMiLCJwdXJpdGFuaWNhbCJdfSwidWJpcXVpdG91cyI6eyJzeW4iOlsib21uaXByZXNlbnQiLCJwZXJ2YXNpdmUiLCJhbGwtcGVydmFkaW5nIiwiZXZlcnl3aGVyZSJdLCJhbnQiOlsicmFyZSIsInNjYXJjZSIsImFic2VudCIsImlzb2xhdGVkIl19LCJzdWJ2ZXJzaXZlIjp7InN5biI6WyJzZWRpdGlvdXMiLCJyZXZvbHV0aW9uYXJ5IiwiZGlzcnVwdGl2ZSIsImluc3VyZ2VudCJdLCJhbnQiOlsibG95YWwiLCJjb25mb3JtaXN0Iiwib2JlZGllbnQiLCJvcnRob2RveCJdfSwibGFuZ3VvciI6eyJzeW4iOlsibGFzc2l0dWRlIiwibGV0aGFyZ3kiLCJ0b3Jwb3IiLCJsaXN0bGVzc25lc3MiXSwiYW50IjpbImVuZXJneSIsInZpZ29yIiwiYWxlcnRuZXNzIiwidml0YWxpdHkiXX0sImZsYWdlbGxhdGUiOnsic3luIjpbImZsb2ciLCJzY291cmdlIiwibGFzaCIsImNhc3RpZ2F0ZSJdLCJhbnQiOlsic29vdGhlIiwiY29tZm9ydCIsIm51cnR1cmUiLCJjb2RkbGUiXX0sInN0b2ljIjp7InN5biI6WyJpbXBhc3NpdmUiLCJ1bmVtb3Rpb25hbCIsImZvcmJlYXJpbmciLCJyZXNpZ25lZCJdLCJhbnQiOlsiZW1vdGlvbmFsIiwic2Vuc2l0aXZlIiwiZXhwcmVzc2l2ZSIsInJlYWN0aXZlIl19LCJzdHVsdGlmeWluZyI6eyJzeW4iOlsic3VmZm9jYXRpbmciLCJkZWFkZW5pbmciLCJudW1iaW5nIiwic3R1cGVmeWluZyJdLCJhbnQiOlsic3RpbXVsYXRpbmciLCJlbmxpdmVuaW5nIiwiaW5zcGlyaW5nIiwibGliZXJhdGluZyJdfSwiZGlzY29uc29sYXRlIjp7InN5biI6WyJpbmNvbnNvbGFibGUiLCJkZXNwYWlyaW5nIiwiZGVzb2xhdGUiLCJ3b2VmdWwiXSwiYW50IjpbImNoZWVyZnVsIiwiY29udGVudCIsImNvbnNvbGVkIiwiaGVhcnRlbmVkIl19LCJkZXByZWNhdGluZyI6eyJzeW4iOlsiYmVsaXR0bGluZyIsImRpc3BhcmFnaW5nIiwiZGVuaWdyYXRpbmciLCJzZWxmLWVmZmFjaW5nIl0sImFudCI6WyJwcmFpc2luZyIsImFwcHJlY2lhdGluZyIsImFmZmlybWluZyIsImNlbGVicmF0aW5nIl19LCJsYWNvbmljIjp7InN5biI6WyJ0ZXJzZSIsImNvbmNpc2UiLCJicmllZiIsInN1Y2NpbmN0Il0sImFudCI6WyJ2ZXJib3NlIiwibG9xdWFjaW91cyIsImdhcnJ1bG91cyIsIndvcmR5Il19LCJwdWVyaWxlIjp7InN5biI6WyJjaGlsZGlzaCIsImltbWF0dXJlIiwidHJpdmlhbCIsImp1dmVuaWxlIl0sImFudCI6WyJtYXR1cmUiLCJzb3BoaXN0aWNhdGVkIiwiYWR1bHQiLCJzZXJpb3VzIl19LCJvYmR1cmF0ZSI6eyJzeW4iOlsic3R1YmJvcm4iLCJ1bnlpZWxkaW5nIiwiaW50cmFuc2lnZW50IiwiaW5mbGV4aWJsZSJdLCJhbnQiOlsieWllbGRpbmciLCJmbGV4aWJsZSIsIm9wZW4tbWluZGVkIiwicGVyc3VhZGFibGUiXX0sInJldnVsc2lvbiI6eyJzeW4iOlsiZGlzZ3VzdCIsImxvYXRoaW5nIiwiYWJob3JyZW5jZSIsIm5hdXNlYSJdLCJhbnQiOlsiYXR0cmFjdGlvbiIsImRlbGlnaHQiLCJmb25kbmVzcyIsImVudGh1c2lhc20iXX0sImNvbXB1bmN0aW9uIjp7InN5biI6WyJyZW1vcnNlIiwiZ3VpbHQiLCJzY3J1cGxlIiwicmVncmV0Il0sImFudCI6WyJjYWxsb3VzbmVzcyIsImluZGlmZmVyZW5jZSIsInNoYW1lbGVzc25lc3MiLCJyZW1vcnNlbGVzc25lc3MiXX0sInJlcGxldGUiOnsic3luIjpbImZ1bGwiLCJzYXRlZCIsImFidW5kYW50Iiwib3ZlcmZsb3dpbmciXSwiYW50IjpbImVtcHR5IiwiZGVwbGV0ZWQiLCJodW5ncnkiLCJzcGFyc2UiXX0sInRyZW11bG91cyI6eyJzeW4iOlsidHJlbWJsaW5nIiwicXVpdmVyaW5nIiwidGVudGF0aXZlIiwid2F2ZXJpbmciXSwiYW50IjpbInN0ZWFkeSIsImZpcm0iLCJyZXNvbHV0ZSIsInVud2F2ZXJpbmciXX0sImFzc2lkdW91c2x5Ijp7InN5biI6WyJkaWxpZ2VudGx5IiwiaW5kdXN0cmlvdXNseSIsInBlcnNpc3RlbnRseSIsImNvbnNjaWVudGlvdXNseSJdLCJhbnQiOlsibGF6aWx5IiwiY2FyZWxlc3NseSIsIm5lZ2xpZ2VudGx5IiwiaGFwaGF6YXJkbHkiXX0sImNvbXBsYWNlbnQiOnsic3luIjpbInNlbGYtc2F0aXNmaWVkIiwic211ZyIsInVuY3JpdGljYWwiLCJjb250ZW50ZWQiXSwiYW50IjpbInZpZ2lsYW50IiwiZGlzY29udGVudCIsInNlbGYtY3JpdGljYWwiLCJyZXN0bGVzcyJdfSwib2Rpb3VzIjp7InN5biI6WyJkZXNwaWNhYmxlIiwiYWJob3JyZW50IiwibG9hdGhzb21lIiwiZGV0ZXN0YWJsZSJdLCJhbnQiOlsiYWRtaXJhYmxlIiwibG92YWJsZSIsInBsZWFzYW50IiwiYWdyZWVhYmxlIl19LCJyYXB0dXJvdXMiOnsic3luIjpbImVjc3RhdGljIiwiZXVwaG9yaWMiLCJlbnJhcHR1cmVkIiwiZWxhdGVkIl0sImFudCI6WyJqb3lsZXNzIiwiZGVzcG9uZGVudCIsInVubW92ZWQiLCJpbmRpZmZlcmVudCJdfSwiaW5zYXRpYWJsZSI6eyJzeW4iOlsidW5xdWVuY2hhYmxlIiwidm9yYWNpb3VzIiwicmF2ZW5vdXMiLCJpbmV4aGF1c3RpYmxlIl0sImFudCI6WyJzYXRpc2ZpZWQiLCJmdWxmaWxsZWQiLCJjb250ZW50Iiwic2F0ZWQiXX0sImVwaGVtZXJhbCI6eyJzeW4iOlsidHJhbnNpdG9yeSIsImZsZWV0aW5nIiwibW9tZW50YXJ5IiwiaW1wZXJtYW5lbnQiXSwiYW50IjpbInBlcm1hbmVudCIsImVuZHVyaW5nIiwibGFzdGluZyIsImV0ZXJuYWwiXX0sIm1vcmRhbnQiOnsic3luIjpbImJpdGluZyIsImNhdXN0aWMiLCJhY2VyYmljIiwiaW5jaXNpdmUiXSwiYW50IjpbImdlbnRsZSIsImJsYW5kIiwiY29tcGxpbWVudGFyeSIsIm1pbGQiXX0sInN0dXBlZmllZCI6eyJzeW4iOlsiZGF6ZWQiLCJzdHVwaWZpZWQiLCJiZW51bWJlZCIsImR1bWJmb3VuZGVkIl0sImFudCI6WyJhbGVydCIsInNoYXJwIiwiY2xlYXItaGVhZGVkIiwiYXN0dXRlIl19LCJyZWNvaWwiOnsic3luIjpbImZsaW5jaCIsInNocmluayIsIndpbmNlIiwid2l0aGRyYXciXSwiYW50IjpbImFkdmFuY2UiLCJlbWJyYWNlIiwid2VsY29tZSIsImFwcHJvYWNoIl19LCJwbGVuaXR1ZGUiOnsic3luIjpbImFidW5kYW5jZSIsImNvcGlvdXNuZXNzIiwicHJvZnVzaW9uIiwiZnVsbG5lc3MiXSwiYW50IjpbInNjYXJjaXR5IiwiZGVhcnRoIiwiZGVmaWNpZW5jeSIsImRlcHJpdmF0aW9uIl19LCJpbnZpb2xhYmxlIjp7InN5biI6WyJzYWNyZWQiLCJzYWNyb3NhbmN0IiwidW5hc3NhaWxhYmxlIiwiYWJzb2x1dGUiXSwiYW50IjpbInZpb2xhYmxlIiwibmVnb3RpYWJsZSIsImNvbmRpdGlvbmFsIiwiYnJlYWthYmxlIl19LCJkZXJpc2l2ZSI6eyJzeW4iOlsiY29udGVtcHR1b3VzIiwic2Nvcm5mdWwiLCJ0YXVudGluZyIsImplZXJpbmciXSwiYW50IjpbInJlc3BlY3RmdWwiLCJhZG1pcmluZyIsInJldmVyZW50aWFsIiwiYXBwbGF1ZGluZyJdfSwiYWNxdWllc2NlIjp7InN5biI6WyJjb21wbHkiLCJjb25jZWRlIiwiZGVmZXIiLCJjb25zZW50Il0sImFudCI6WyJyZXNpc3QiLCJyZWZ1c2UiLCJkZWZ5IiwicHJvdGVzdCJdfSwiZXF1YW5pbWl0eSI6eyJzeW4iOlsiY29tcG9zdXJlIiwic2VyZW5pdHkiLCJzdGVhZGluZXNzIiwiY2FsbSJdLCJhbnQiOlsiYWdpdGF0aW9uIiwiYW54aWV0eSIsInZvbGF0aWxpdHkiLCJkaXN0dXJiYW5jZSJdfSwidGVtZXJpdHkiOnsic3luIjpbImF1ZGFjaXR5IiwiYm9sZG5lc3MiLCJyYXNobmVzcyIsImVmZnJvbnRlcnkiXSwiYW50IjpbInRpbWlkaXR5IiwiY2F1dGlvbiIsInBydWRlbmNlIiwicmVzdHJhaW50Il19LCJpbnNpZGlvdXMiOnsic3luIjpbInN0ZWFsdGh5IiwidHJlYWNoZXJvdXMiLCJzdWJ0bGUiLCJwZXJuaWNpb3VzIl0sImFudCI6WyJvdmVydCIsImJlbmlnbiIsImhhcm1sZXNzIiwidHJhbnNwYXJlbnQiXX0sImNhdGhhcnNpcyI6eyJzeW4iOlsicHVyZ2luZyIsInJlbGVhc2UiLCJjbGVhbnNpbmciLCJwdXJnYXRpb24iXSwiYW50IjpbInJlcHJlc3Npb24iLCJzdXBwcmVzc2lvbiIsImFjY3VtdWxhdGlvbiIsImJvdHRsaW5nIHVwIl19LCJ0cmFuc2NlbmQiOnsic3luIjpbInN1cnBhc3MiLCJleGNlZWQiLCJyaXNlIGFib3ZlIiwib3ZlcmNvbWUiXSwiYW50IjpbInN1Y2N1bWIiLCJzdWJtaXQiLCJmYWxsIGJlbG93IiwiYmUgY29uZmluZWQgYnkiXX0sImludXJlIjp7InN5biI6WyJhY2N1c3RvbSIsImhhYml0dWF0ZSIsImRlc2Vuc2l0aXplIiwiaGFyZGVuIl0sImFudCI6WyJzZW5zaXRpemUiLCJhd2FrZW4iLCJmZWVsIGFmcmVzaCIsInJlbWFpbiBhbGVydCJdfSwiZm9ybG9ybiI6eyJzeW4iOlsiZGVzb2xhdGUiLCJhYmFuZG9uZWQiLCJiZXJlZnQiLCJ3cmV0Y2hlZCJdLCJhbnQiOlsiY2hlcmlzaGVkIiwiaG9wZWZ1bCIsImNvbWZvcnRlZCIsImJlbG9uZ2luZyJdfSwidG9ycG9yIjp7InN5biI6WyJsZXRoYXJneSIsInNsdWdnaXNobmVzcyIsImluZXJ0aWEiLCJhcGF0aHkiXSwiYW50IjpbImFsZXJ0bmVzcyIsInZpdmFjaXR5IiwiZW5lcmd5IiwiYW5pbWF0aW9uIl19LCJpbXBvdGVudCI6eyJzeW4iOlsicG93ZXJsZXNzIiwiaGVscGxlc3MiLCJpbmVmZmVjdHVhbCIsImZlZWJsZSJdLCJhbnQiOlsicG93ZXJmdWwiLCJlZmZlY3RpdmUiLCJjYXBhYmxlIiwicG90ZW50Il19LCJwZW5pdGVuY2UiOnsic3luIjpbInJlbW9yc2UiLCJyZXBlbnRhbmNlIiwiY29udHJpdGlvbiIsInJlZ3JldCJdLCJhbnQiOlsiaW1wZW5pdGVuY2UiLCJkZWZpYW5jZSIsInByaWRlIiwic3R1YmJvcm5uZXNzIl19LCJpbmRvY3RyaW5hdGUiOnsic3luIjpbImJyYWlud2FzaCIsImNvbmRpdGlvbiIsInByb2dyYW0iLCJpbnN0aWxsIl0sImFudCI6WyJlbmxpZ2h0ZW4iLCJlZHVjYXRlIGZyZWVseSIsImxpYmVyYXRlIiwicXVlc3Rpb24iXX0sImRlc29sYXRpb24iOnsic3luIjpbImJhcnJlbm5lc3MiLCJlbXB0aW5lc3MiLCJibGVha25lc3MiLCJkZXNwYWlyIl0sImFudCI6WyJhYnVuZGFuY2UiLCJ2aXRhbGl0eSIsIndhcm10aCIsImhvcGUiXX0sInByZWNpcGl0YXRlIjp7InN5biI6WyJoYXN0ZW4iLCJ0cmlnZ2VyIiwicHJvdm9rZSIsImNhdGFseXplIl0sImFudCI6WyJkZWxheSIsInByZXZlbnQiLCJhdmVydCIsImltcGVkZSJdfSwiaW1wdW5pdHkiOnsic3luIjpbImV4ZW1wdGlvbiIsImltbXVuaXR5IiwiaW52dWxuZXJhYmlsaXR5IiwiZnJlZWRvbSBmcm9tIGNvbnNlcXVlbmNlIl0sImFudCI6WyJhY2NvdW50YWJpbGl0eSIsImxpYWJpbGl0eSIsInB1bmlzaG1lbnQiLCJjb25zZXF1ZW5jZSJdfSwiaW5zY3J1dGFibGUiOnsic3luIjpbImVuaWdtYXRpYyIsImltcGVuZXRyYWJsZSIsIm15c3RlcmlvdXMiLCJ1bnJlYWRhYmxlIl0sImFudCI6WyJ0cmFuc3BhcmVudCIsIm9idmlvdXMiLCJsZWdpYmxlIiwiY2xlYXIiXX0sImF1c3RlcmUiOnsic3luIjpbInNwYXJ0YW4iLCJzZXZlcmUiLCJhc2NldGljIiwiZnJ1Z2FsIl0sImFudCI6WyJsdXh1cmlvdXMiLCJpbmR1bGdlbnQiLCJsYXZpc2giLCJleHRyYXZhZ2FudCJdfSwiY2FwaXR1bGF0ZSI6eyJzeW4iOlsic3VycmVuZGVyIiwieWllbGQiLCJzdWJtaXQiLCJjb25jZWRlIl0sImFudCI6WyJyZXNpc3QiLCJwZXJzZXZlcmUiLCJkZWZ5Iiwic3RhbmQgZmlybSJdfSwic3F1YWxvciI6eyJzeW4iOlsiZmlsdGgiLCJkZWdyYWRhdGlvbiIsIndyZXRjaGVkbmVzcyIsInBvdmVydHkiXSwiYW50IjpbImNsZWFubGluZXNzIiwiY29tZm9ydCIsIm9yZGVyIiwicHJvc3Blcml0eSJdfSwicHJvZGlnaW91cyI6eyJzeW4iOlsiZXh0cmFvcmRpbmFyeSIsInJlbWFya2FibGUiLCJwaGVub21lbmFsIiwiaW1tZW5zZSJdLCJhbnQiOlsib3JkaW5hcnkiLCJtZWRpb2NyZSIsImluc2lnbmlmaWNhbnQiLCJtb2Rlc3QiXX0sImFiamVjdCI6eyJzeW4iOlsiZGVncmFkZWQiLCJ3cmV0Y2hlZCIsInBpdGlhYmxlIiwic2VydmlsZSJdLCJhbnQiOlsiZGlnbmlmaWVkIiwicHJvdWQiLCJhZG1pcmFibGUiLCJlbGV2YXRlZCJdfSwic3VycmVwdGl0aW91cyI6eyJzeW4iOlsiZnVydGl2ZSIsImNvdmVydCIsInN0ZWFsdGh5IiwiY2xhbmRlc3RpbmUiXSwiYW50IjpbIm9wZW4iLCJvYnZpb3VzIiwidHJhbnNwYXJlbnQiLCJkZWNsYXJlZCJdfSwibWFnbmFuaW1vdXMiOnsic3luIjpbImdlbmVyb3VzIiwibm9ibGUiLCJiaWctaGVhcnRlZCIsImZvcmdpdmluZyJdLCJhbnQiOlsicGV0dHkiLCJtZWFuLXNwaXJpdGVkIiwidmVuZ2VmdWwiLCJ1bmdlbmVyb3VzIl19LCJkZXByYXZpdHkiOnsic3luIjpbImNvcnJ1cHRpb24iLCJ3aWNrZWRuZXNzIiwiZGVnZW5lcmFjeSIsImltbW9yYWxpdHkiXSwiYW50IjpbInZpcnR1ZSIsIm1vcmFsaXR5IiwiZ29vZG5lc3MiLCJwdXJpdHkiXX0sImluZWZmYWJsZSI6eyJzeW4iOlsiaW5leHByZXNzaWJsZSIsInVuc3BlYWthYmxlIiwiaW5kZXNjcmliYWJsZSIsImJleW9uZCB3b3JkcyJdLCJhbnQiOlsiZXhwcmVzc2libGUiLCJhcnRpY3VsYWJsZSIsImRlc2NyaWJhYmxlIiwib3JkaW5hcnkiXX0sImluZGVsaWJsZSI6eyJzeW4iOlsicGVybWFuZW50IiwibGFzdGluZyIsInVuZm9yZ2V0dGFibGUiLCJlbmR1cmluZyJdLCJhbnQiOlsiZXJhc2FibGUiLCJ0ZW1wb3JhcnkiLCJmb3JnZXR0YWJsZSIsImZsZWV0aW5nIl19LCJwZXJ2YXNpdmUiOnsic3luIjpbInViaXF1aXRvdXMiLCJvbW5pcHJlc2VudCIsImFsbC1wZXJ2YWRpbmciLCJ3aWRlc3ByZWFkIl0sImFudCI6WyJsb2NhbGl6ZWQiLCJpc29sYXRlZCIsImNvbnRhaW5lZCIsInNwYXJzZSJdfSwibW9yaWJ1bmQiOnsic3luIjpbImR5aW5nIiwiZGVjbGluaW5nIiwic3RhZ25hbnQiLCJleHBpcmluZyJdLCJhbnQiOlsidGhyaXZpbmciLCJ2aXRhbCIsImZsb3VyaXNoaW5nIiwidmlnb3JvdXMiXX19"))));
 
 // ============================================================
 // REST OF THE JAVASCRIPT (DO NOT MODIFY)
@@ -2629,6 +2642,7 @@ function renderQuestion() {
 
     document.getElementById('quizSentence').innerHTML = blankWord(entry.quote_en, entry.word);
 
+    const group = GROUPS[S.gIdx];
     const distractors = shuffle(group.map(w => w.word).filter(w => w !== entry.word)).slice(0, 3);
     const choices = shuffle([entry.word, ...distractors]);
     const labels = ['A', 'B', 'C', 'D'];
@@ -2986,6 +3000,209 @@ document.addEventListener('keydown', e => {
   }
 });
 
+// ── Print functions ───────────────────────────────────────────
+function openPrintModal() {
+  const grp = GROUPS[S.gIdx];
+  document.getElementById('printGroupLabel').textContent = 'Group ' + (S.gIdx + 1);
+  document.getElementById('printGroupCount').textContent = grp.length;
+  document.getElementById('printAllCount').textContent = VOCAB.length;
+  document.getElementById('printModal').style.display = 'block';
+}
+
+function closePrintModal() {
+  document.getElementById('printModal').style.display = 'none';
+}
+
+function doPrint() {
+  const scope = document.querySelector('input[name="printScope"]:checked').value;
+  const words = scope === 'group' ? GROUPS[S.gIdx] : VOCAB;
+  const groupLabel = scope === 'group' ? 'Group ' + (S.gIdx + 1) : 'All Words';
+
+  const rows = words.map((entry, i) => {
+    const sa = SYNAN[entry.word] || { syn: [], ant: [] };
+    const synText = sa.syn.length ? sa.syn.join(', ') : '—';
+    const antText = sa.ant.length ? sa.ant.join(', ') : '—';
+    return `
+      <div class="pe">
+        <div class="pe-head">
+          <span class="pe-num">${i + 1}</span>
+          <span class="pe-word">${entry.word}</span>
+          <span class="pe-pron">${entry.pron}</span>
+          <span class="pe-ch">${entry.chapter}</span>
+        </div>
+        <div class="pe-def">${entry.def_en}</div>
+        <div class="pe-def zh">${entry.def_zh}</div>
+        <div class="pe-synan">
+          <span class="pe-label syn">SYN</span>${synText}
+          &nbsp;&nbsp;<span class="pe-label ant">ANT</span>${antText}
+        </div>
+        <div class="pe-sent">
+          <span class="pe-sent-label">📖</span>
+          <span>${entry.quote_en}</span>
+        </div>
+        <div class="pe-sent zh">
+          <span class="pe-sent-label"></span>
+          <span>${entry.quote_zh}</span>
+        </div>
+        <div class="pe-sent ex">
+          <span class="pe-sent-label">💡</span>
+          <span>${entry.ex_en}</span>
+        </div>
+        <div class="pe-sent zh">
+          <span class="pe-sent-label"></span>
+          <span>${entry.ex_zh}</span>
+        </div>
+      </div>`;
+  }).join('');
+
+  const html = `<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>${BOOK_CONFIG.bookName} — Vocabulary (${groupLabel})</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Songti SC', 'SimSun', serif;
+    font-size: 9.5pt;
+    color: #111;
+    background: white;
+    padding: 14mm 12mm;
+  }
+  h1 {
+    font-size: 15pt;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3pt;
+    letter-spacing: .02em;
+  }
+  .subtitle {
+    text-align: center;
+    font-size: 9pt;
+    color: #555;
+    margin-bottom: 12pt;
+    padding-bottom: 8pt;
+    border-bottom: 1.5pt solid #333;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 14pt;
+  }
+  .pe {
+    border-bottom: .5pt solid #ccc;
+    padding: 7pt 0 6pt;
+    break-inside: avoid;
+  }
+  .pe-head {
+    display: flex;
+    align-items: baseline;
+    gap: 5pt;
+    margin-bottom: 2pt;
+    flex-wrap: wrap;
+  }
+  .pe-num {
+    font-size: 7.5pt;
+    color: #888;
+    min-width: 16pt;
+  }
+  .pe-word {
+    font-size: 12pt;
+    font-weight: 700;
+    color: #111;
+    letter-spacing: .01em;
+  }
+  .pe-pron {
+    font-size: 8pt;
+    color: #555;
+    font-style: italic;
+  }
+  .pe-ch {
+    font-size: 7.5pt;
+    color: #888;
+    margin-left: auto;
+  }
+  .pe-def {
+    font-size: 8.5pt;
+    color: #222;
+    margin-bottom: 1.5pt;
+    line-height: 1.4;
+  }
+  .pe-def.zh {
+    color: #444;
+    font-size: 8pt;
+    margin-bottom: 3pt;
+  }
+  .pe-synan {
+    font-size: 8pt;
+    margin-bottom: 3.5pt;
+    color: #333;
+    line-height: 1.5;
+  }
+  .pe-label {
+    font-size: 7pt;
+    font-weight: 700;
+    padding: 1pt 4pt;
+    border-radius: 3pt;
+    margin-right: 3pt;
+    letter-spacing: .04em;
+  }
+  .pe-label.syn {
+    background: #e6faf4;
+    color: #1a7a55;
+    border: .5pt solid #aadec8;
+  }
+  .pe-label.ant {
+    background: #fef0f2;
+    color: #a02040;
+    border: .5pt solid #f0b0bc;
+  }
+  .pe-sent {
+    font-size: 8pt;
+    line-height: 1.45;
+    color: #333;
+    display: flex;
+    gap: 4pt;
+    margin-top: 1.5pt;
+  }
+  .pe-sent.ex { color: #1a4a70; }
+  .pe-sent.zh { color: #555; margin-top: 1pt; }
+  .pe-sent-label {
+    font-size: 8pt;
+    min-width: 12pt;
+    flex-shrink: 0;
+  }
+  .footer {
+    position: running(footer);
+    font-size: 7.5pt;
+    color: #888;
+    text-align: center;
+  }
+  @page {
+    margin: 14mm 12mm 18mm;
+    @bottom-center { content: element(footer); }
+  }
+  @media print {
+    .footer { display: block; }
+  }
+</style>
+</head>
+<body>
+<h1>${BOOK_CONFIG.bookName} Vocabulary</h1>
+<div class="subtitle">${BOOK_CONFIG.author} &nbsp;·&nbsp; ${groupLabel} &nbsp;·&nbsp; ${words.length} words &nbsp;·&nbsp; 📖 Novel sentence &nbsp; 💡 AI example sentence</div>
+<div class="footer">${BOOK_CONFIG.bookName} — ${BOOK_CONFIG.author} &nbsp;|&nbsp; ${groupLabel}</div>
+<div class="grid">${rows}</div>
+</body>
+</html>`;
+
+  closePrintModal();
+  const win = window.open('', '_blank');
+  win.document.write(html);
+  win.document.close();
+  win.focus();
+  setTimeout(() => win.print(), 400);
+}
+
 // Initialize
 if (VOCAB.length > 1) {
   render();
@@ -2994,5 +3211,27 @@ if (VOCAB.length > 1) {
   document.getElementById('defEn').textContent = 'Please paste your 100 vocabulary words into the VOCAB array.';
 }
 </script>
+
+<!-- Print Modal -->
+<div id="printModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.75); z-index:9999; overflow-y:auto; padding:20px;">
+  <div style="max-width:520px; margin:0 auto; background:var(--panel); border:1px solid var(--s35); border-radius:16px; padding:28px 24px;">
+    <h2 style="font-family:Georgia,serif; color:var(--good); margin-bottom:6px; font-size:1.3rem;">🖨️ Print Vocabulary</h2>
+    <p style="color:var(--muted); font-size:.85rem; margin-bottom:20px;">Each entry includes word, pronunciation, definitions, synonyms &amp; antonyms, and both sentences.</p>
+    <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:22px;">
+      <label style="display:flex; align-items:center; gap:10px; cursor:pointer; color:var(--text); font-weight:600; font-size:.95rem;">
+        <input type="radio" name="printScope" value="group" checked style="accent-color:var(--good); width:16px; height:16px;">
+        Current group only (<span id="printGroupLabel">Group 1</span> · <span id="printGroupCount">10</span> words)
+      </label>
+      <label style="display:flex; align-items:center; gap:10px; cursor:pointer; color:var(--text); font-weight:600; font-size:.95rem;">
+        <input type="radio" name="printScope" value="all" style="accent-color:var(--good); width:16px; height:16px;">
+        All words (<span id="printAllCount">100</span> words)
+      </label>
+    </div>
+    <div style="display:flex; gap:10px;">
+      <button onclick="doPrint()" style="flex:1; background:var(--good); color:#06131a; border:none; border-radius:10px; padding:11px; font-weight:800; font-size:.95rem; cursor:pointer;">Print / Save PDF</button>
+      <button onclick="closePrintModal()" style="flex:1; background:var(--panel2); color:var(--muted); border:1px solid var(--s35); border-radius:10px; padding:11px; font-weight:700; font-size:.95rem; cursor:pointer;">Cancel</button>
+    </div>
+  </div>
+</div>
 </body>
 </html>
